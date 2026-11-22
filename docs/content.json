@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-11-21T00:05:08.498Z",
-  "contentUpdatedAt": "2026-11-21T08:05:07+08:00",
+  "syncedAt": "2026-11-22T00:06:09.958Z",
+  "contentUpdatedAt": "2026-11-22T08:06:05+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-11-21",
+    "requestedThrough": "2026-11-22",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,7 +48,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1208,
+      "Codex GitHub Releases": 1209,
       "NVIDIA 官方博客": 368,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
@@ -83,10 +83,10 @@
       "OpenAI 官方部署指南": 1
     },
     "excludedNonAINews": 33,
-    "total": 4227,
+    "total": 4228,
     "byMonth": {
       "2026-11": {
-        "codex": 58,
+        "codex": 59,
         "chatgpt": 18,
         "news": 152
       },
@@ -165,46 +165,38 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-11-21T08:05:07+08:00",
+    "lastCheckedAt": "2026-11-22T08:06:05+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-11-21T08:05:07+08:00",
-      "addedArticles": 12,
-      "addedHistoricalArticles": 1,
-      "recommendationsAdded": 1,
+      "checkedAt": "2026-11-22T08:06:05+08:00",
+      "addedArticles": 1,
+      "addedHistoricalArticles": 0,
+      "recommendationsAdded": 0,
       "checks": [
         {
           "source": "ChatGPT release notes / Learn",
-          "result": "核实11月20日Space向成年Plus全球灰度；分享需有权限及Space资格，Free不可打开且无公开链接。Learn交叉核查CLI 0.171.0正式版。"
+          "result": "Help最新仍为11月20日Space，Learn最新可读CLI 0.171.0；已有条目保留，不把页面更新时间当新发布。"
         },
         {
           "source": "Codex GitHub",
-          "result": "昨日仅标签的0.171.0现有正式发布正文，使用11月20日00:44:47Z真实发布时间。3个alpha已发布仅版本号；0.173.0-alpha.4仍仅标签页，未视作已发布版本。"
+          "result": "0.173.0-alpha.4从昨日标签变为已发布测试版，核实发布时间2026-11-21T00:35:19Z；正文仅版本号，未猜测功能。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍为7e1ed90ac5a666f1bbecb22027387c4ad79e9d03；保留724篇既有论文、英文摘要、分类与ID。"
+          "result": "原始目录blob仍为7e1ed90ac5a666f1bbecb22027387c4ad79e9d03；724篇既有论文及摘要、ID完整保留。"
         },
         {
-          "source": "OpenAI research / business",
-          "result": "核实恶意蒸馏防护内部测试、Hebbia客户测试及MedChemBench回溯基准；基准分数不是新药获批率。另按11月19日原日期补Daybreak Red指南，不填入今日推荐。"
+          "source": "OpenAI / Anthropic / Google / DeepMind / Hugging Face / NVIDIA",
+          "result": "刷新官方RSS、Anthropic及Google AI索引比对。无新的缺失可读条目；Businesses旧消息已有对应条目，不重复。不用历史消息补今日推荐。"
         },
         {
-          "source": "Anthropic",
-          "result": "官方ipo-close全文核实IPO及私募已交割、公司与售股股东所得、毛收入及已交易日期；日期未详到小时，不混入24小时推荐。"
-        },
-        {
-          "source": "Hugging Face",
-          "result": "补Inkling 2 Mini及harness adapters原文；独立审校并补硬件、推理设置、跨框架不可横比及部分token不下降的条件。"
-        },
-        {
-          "source": "Google / DeepMind / NVIDIA / Microsoft / Meta / DeepSeek",
-          "result": "重新刷新RSS及Google AI索引，无新的缺失可读RSS条目。Microsoft Research索引最新11月16日，Meta首页7月27日、DeepSeek更新页11月13日内容已归档；不据此声称全站无更新。"
+          "source": "Microsoft / Meta / DeepSeek",
+          "result": "核查可读官方页面：Research最新11月16日、Meta首页7月27日、DeepSeek更新页11月13日，既有内容已收录；未对不可读分页声称无更新。"
         }
       ],
       "partialSources": [
         {
           "url": "https://qwen.ai/research",
-          "result": "无可读正文，无法确认完整更新。"
+          "result": "无可读正文，不能确认完整更新。"
         },
         {
           "url": "https://www.minimax.io/news",
@@ -216,9 +208,9 @@
         }
       ],
       "limitations": [
-        "保留2025-09-01起全部历史及稳定ID，持续补漏，不宣称穷尽全网。",
-        "Meta分页、微软其他企业频道、中文厂商历史仍有缺口。",
-        "仅日期及午夜RSS不推造具体小时；无合格内容时今日推荐可空。"
+        "保留2025-09-01起历史与稳定ID，持续补漏，不宣称全网穷尽。",
+        "Meta分页、微软其他企业频道与中文厂商完整历史仍有缺口。",
+        "今日推荐仅确切滚动24小时资讯；没有合格消息允许为空。"
       ]
     }
   },
@@ -103097,6 +103089,29 @@
           "三个rank32适配器沿rank拼接为rank96，各更新缩放一半；该缩放先用step120选择，最终检查点不同。非思考轨迹中短文本后调用工具的现象被列为待研究问题。"
         ]
       },
+      "interest": []
+    },
+    {
+      "id": "6db228678571568d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.173.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4",
+      "date": "2026-11-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.173.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.173.0-alpha.4 alpha测试版已发布，原始发布正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.173.0-alpha.4 alpha测试版已发布，原始发布正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布的测试版本，归入功能更新。",
+          "官方未提供详细变更说明，不猜测新增能力或修复；发布时间取发布页，非昨日标签时间。"
+        ]
+      },
+      "publishedAt": "2026-11-21T00:35:19Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
       "interest": []
     }
   ]
