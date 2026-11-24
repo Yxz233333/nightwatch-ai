@@ -1,0 +1,27 @@
+{
+  "id": "7138eee97dbbe80f",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Richpanel 帮助企业在 30 天内自动化 50% 的客服工作",
+  "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+  "date": "2026-11-23",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publishedAt": "2026-11-23T08:00:00+00:00",
+  "recommendedOn": "2026-11-24",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Richpanel helps companies automate 50% of support in 30 days",
+  "titleZh": "Richpanel 帮助企业在 30 天内自动化 50% 的客服工作",
+  "summary": "这是 OpenAI 发布的一则创业公司案例。",
+  "details": {
+    "overview": "这是 OpenAI 发布的一则创业公司案例。Richpanel 利用 OpenAI 的 GPT‑6 Astra 与 GPT‑6.1 Sol 构建名为 Boss AI 的“AI 经理”，由它编写流程并配置工具，让一线客服、copilot 与质检智能体能够调用所需工具执行解决方案；对话环节则使用 GPT‑6 Luna 等模型以平衡成本与智能。CEO Amit RG 称，截至 2026 年 10 月访谈时，公司过去六个月完成约 300 次 AI 客服部署，并承诺 30 天内达到 50% 自动化率，否则退款，且称全部部署均达标。上述效果均为公司自述，材料未提供独立验证。",
+    "keyPoints": [
+      "Boss AI 由 GPT‑6 Astra 与 GPT‑6.1 Sol 驱动，负责编写流程并定义其他智能体如何调用工具。",
+      "对话环节采用 GPT‑6 Luna 等模型，按成本与智能平衡选型，以应对海量会话。",
+      "公司称过去六个月约 300 次部署均达 30 天 50% 自动化承诺，属自述未独立验证。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

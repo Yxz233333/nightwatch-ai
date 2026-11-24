@@ -1,0 +1,30 @@
+{
+  "id": "7c0e20fbb7422aec",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "路径、树与网格分离Valiant层级",
+  "url": "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Paths, trees and grids separate Valiant’s hierarchy",
+  "abstractEnglish": "We prove that $`\\mathsf{VP}\\ne\\mathsf{VNP}`$ over every field. Our witness is the state sum on an $`n\\times n`$ square grid. It belongs to $`\\mathsf{VNP}`$ and requires arithmetic circuits of size $`n^{\\Omega((\\log n)^{1/12})}`$. On binary trees and paths, the same construction separates arithmetic circuits from algebraic branching programs and branching programs from formulas, respectively. All three lower bounds hold in degree-component border complexity. We also characterize the graph families whose state sums have polynomial size in each model.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "路径、树与网格分离Valiant层级",
+  "details": {
+    "overview": "该稿件声称证明了任意域上VP≠VNP，所用见证是n×n方格网格上的态和，属于VNP，并声称其需要规模为n^{Ω((log n)^{1/12})}的算术电路。摘要还表示，在二叉树与路径上同一构造分别分离算术电路与代数分支程序、分支程序与公式，三个下界均在度数分量边界复杂性下成立，并刻画了各模型中态和具有多项式规模的图族。需注意：这是AI产生的数学研究手稿，作者声称的结果尚未经本站独立验证，也未表明已同行评议。",
+    "keyPoints": [
+      "稿件以n×n方格网格上的态和作为见证，声称证明任意域上VP≠VNP。",
+      "摘要称该态和需要规模n^{Ω((log n)^{1/12})}的算术电路。",
+      "同一构造在二叉树和路径上分别分离电路与代数分支程序、分支程序与公式。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件声称证明了任意域上VP≠VNP，所用见证是n×n方格网格上的态和，属于VNP，并声称其需要规模为n^{Ω((log n)^{1/12})}的算术电路。",
+  "interest": []
+}

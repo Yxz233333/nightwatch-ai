@@ -1,0 +1,30 @@
+{
+  "id": "576494b0ef0c1d7c",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "纸带上的整数乘法的对数指数",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The logarithmic exponent of integer multiplication on tapes",
+  "abstractEnglish": "A single deterministic multitape Turing machine multiplies two $`n`$-bit integers exactly in $`n(1+\\log n)^{1/2+o(1)}`$ time and visits $`O(n)`$ tape cells. Under the variable-count Weak Exponential Time Hypothesis for 3-SAT, every deterministic multitape multiplier requires $`\\Omega(n\\sqrt{\\log n})`$ steps in the worst case at each sufficiently large length. Under this hypothesis the optimal logarithmic exponent is therefore $`1/2`$. Exact integer division and integer square root have the same upper and conditional lower bounds.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "纸带上的整数乘法的对数指数",
+  "details": {
+    "overview": "该稿件研究多带图灵机上精确整数乘法的复杂度。作者声称给出一个确定性算法，在n(1+log n)^{1/2+o(1)}时间内完成两个n位整数的乘法，且只访问O(n)个纸带格。摘要进一步表示，在针对3-SAT的变量数量版弱指数时间假设下，任意确定性多带乘法器在最坏情况下都需要Ω(n√log n)步，因此最优对数指数为1/2；精确整数除法与整数平方根具有相同的上界与条件下界。这些结果尚未经独立验证。",
+    "keyPoints": [
+      "作者声称构造了时间n(1+log n)^{1/2+o(1)}、访问O(n)格的多带图灵机乘法算法。",
+      "在变量数量版弱指数时间假设下，摘要给出Ω(n√log n)步的条件下界，并称最优对数指数为1/2。",
+      "整数除法与整数平方根被声称具有相同的上界和条件下界。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究多带图灵机上精确整数乘法的复杂度。",
+  "interest": []
+}

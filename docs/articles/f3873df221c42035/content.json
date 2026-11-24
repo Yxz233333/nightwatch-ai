@@ -1,0 +1,30 @@
+{
+  "id": "f3873df221c42035",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "张量渐近谱中的欧几里得几何",
+  "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Euclidean geometry in the asymptotic spectrum of tensors",
+  "abstractEnglish": "Over any field, we assign costs to tensors with indices placed in a real Hilbert space so that a bit shared by two sites costs exactly their distance. On each finite set of two or more sites, the costs are scaled logarithms of invariants that add under direct sums, multiply under tensor products, and cannot increase under local linear maps. In every such system, a bit shared among finitely many sites costs the mean width of their convex hull, normalized to give a segment its length. For a triangle this is half its perimeter. Companion papers use these costs to compare tensors with the networks that produce them, yielding lower bounds for arithmetic circuits and an exponential bound on the size of sunflower-free set families.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "张量渐近谱中的欧几里得几何",
+  "details": {
+    "overview": "该稿件研究张量渐近谱中的成本度量问题。作者在任意域上为指标置于实希尔伯特空间的张量分配成本，使两个站点共享的一个比特恰好等于它们之间的距离。作者声称，在每类有限站点集合上，这些成本是某些不变量的对数缩放，这些不变量在直和下相加、在张量积下相乘，且在当地线性映射下不增；多个站点共享比特的成本等于其凸包的平均宽度（归一化使线段长度为其长度），三角形情形为半周长。配套稿件用这些成本比较张量与生成它们的网络，给出算术电路下界及无向日葵集族的指数上界。",
+    "keyPoints": [
+      "为张量分配成本，使两站点共享比特的成本等于其距离",
+      "成本为不变量的对数缩放，直和相加、张量积相乘、局部线性映射下不增",
+      "多站点共享比特成本等于凸包平均宽度，三角形为半周长",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究张量渐近谱中的成本度量问题。",
+  "interest": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "78f316eefc8594f1",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+  "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1117",
+  "date": "2026-11-19",
+  "source": "ChatGPT Learn 官方变更日志",
+  "recommended": false,
+  "titleZh": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+  "summary": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+  "details": {
+    "overview": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+    "keyPoints": [
+      "发布日志日期为11月19日，按原日期补漏。",
+      "11月20日后续修复本地长聊天仍在工作时近期活动消失的问题。"
+    ]
+  },
+  "status": "已发布桌面更新；按具体更新日期归档。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

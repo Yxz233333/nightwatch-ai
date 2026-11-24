@@ -1,0 +1,22 @@
+{
+  "id": "c19c1d5894526971",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex 桌面版本地聊天分叉功能",
+  "url": "https://learn.chatgpt.com/docs/changelog#codex-app-local-fork-20261117",
+  "date": "2026-11-17",
+  "source": "ChatGPT Learn 官方变更日志",
+  "recommended": false,
+  "titleZh": "Codex 桌面版本地聊天分叉功能",
+  "summary": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+  "details": {
+    "overview": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+    "keyPoints": [
+      "Git项目可把聊天分叉到新工作树。",
+      "以更新实际日期归档，不把原版本11月12日当这项功能发布时间。"
+    ]
+  },
+  "status": "已发布桌面更新；按具体更新日期归档。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

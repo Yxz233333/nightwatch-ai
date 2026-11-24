@@ -1,0 +1,30 @@
+{
+  "id": "6568667430a62542",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "哈密顿回路与积和式的电路下界",
+  "url": "https://github.com/openai/math/blob/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Circuit lower bounds for Hamiltonian cycle and the permanent",
+  "abstractEnglish": "We prove that over every field, arithmetic circuits for the directed Hamiltonian cycle polynomial of order $`N`$ require at least $`\\exp\\!\\bigl(c(\\log N)^2/(\\log\\log N)^2\\bigr)`$ gates for all sufficiently large $`N`$. The constant $`c>0`$ is absolute, and the threshold depends only on the characteristic. The same lower bound holds for the permanent outside characteristic two. Both bounds hold even when a circuit need only approximate the coefficients of degree $`N`$.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "哈密顿回路与积和式的电路下界",
+  "details": {
+    "overview": "该稿件研究算术电路计算有向哈密顿回路多项式和积和式所需门数下界。作者声称：在任意域上，N阶有向哈密顿回路多项式的算术电路至少需要 exp(c(log N)^2/(log log N)^2) 个门（c为绝对常数，阈值仅依赖域的特征）；在特征二之外，积和式也满足同一下界。作者还声称，即使电路只需近似次数为N的系数，这两个下界仍成立。该结果若成立，将为算术电路复杂性中的经典对象提供强下界，但尚未经独立验证或同行评议。",
+    "keyPoints": [
+      "作者声称任意域上哈密顿回路多项式需 exp(c(log N)^2/(log log N)^2) 个门。",
+      "特征二之外，积和式也获得同一下界。",
+      "下界对仅近似次数N系数的电路仍成立。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究算术电路计算有向哈密顿回路多项式和积和式所需门数下界。",
+  "interest": []
+}

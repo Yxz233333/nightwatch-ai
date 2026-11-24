@@ -1,0 +1,27 @@
+{
+  "id": "b1e256f9c95fcf4f",
+  "section": "news",
+  "category": "工具动态",
+  "title": "节日动手乐：用NVIDIA技术畅玩、创作与搭建",
+  "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+  "date": "2026-11-24",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publishedAt": "2026-11-23T17:00:08+00:00",
+  "recommendedOn": "2026-11-24",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+  "titleZh": "节日动手乐：用NVIDIA技术畅玩、创作与搭建",
+  "summary": "这是NVIDIA发布的节日主题产品推介文章，面向玩家、创作者和机器人爱好者介绍其技术组合。",
+  "details": {
+    "overview": "这是NVIDIA发布的节日主题产品推介文章，面向玩家、创作者和机器人爱好者介绍其技术组合。文中提到GeForce RTX 50系列笔记本与台式机、RTX Spark PC、DLSS 5及其3D-Guided Neural Rendering功能、Reflex与G-SYNC，以及GeForce NOW云游戏服务；创作方面介绍Studio工具与Studio Drivers；机器人方面介绍Jetson边缘AI平台、JetPack开发套件及多个示例项目。文章属于厂商宣传性质，未给出独立评测或性能数据。",
+    "keyPoints": [
+      "介绍GeForce RTX 50系列与RTX Spark PC，面向游戏与本地AI工作流",
+      "提及DLSS 5的3D-Guided Neural Rendering及Reflex、G-SYNC等游戏技术",
+      "Jetson平台搭配JetPack，用于机器人、计算机视觉与生成式AI项目"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

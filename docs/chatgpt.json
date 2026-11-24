@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-22T00:06:09.958Z",
+  "syncedAt": "2026-11-24T03:51:19.353Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5476,6 +5476,29 @@
         ]
       },
       "status": "全球成年Plus用户逐步推出；分享仍需账号及权限，无公开链接。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "3bf858cac49b5ef5",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "GPT-6.2 开始在 ChatGPT 聊天标签页推出",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-6-2-chat-tab",
+      "date": "2026-11-23",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "GPT-6.2 开始在 ChatGPT 聊天标签页推出",
+      "summary": "OpenAI向Plus、Pro、Business和Enterprise逐步推出针对日常聊天优化的GPT-6.2 Sol版本，用于Chat标签页。",
+      "details": {
+        "overview": "OpenAI向Plus、Pro、Business和Enterprise逐步推出针对日常聊天优化的GPT-6.2 Sol版本，用于Chat标签页。",
+        "keyPoints": [
+          "此次更新面向Chat体验；Work和Codex使用的模型不随这次发布改变，Enterprise受管理员设置影响。",
+          "官方内部测试显示图像理解由GPT-6的47.4%至71.7%，复杂指令遵循62.5%至78.1%；这些是指定评测结果，不是所有问题正确率。",
+          "内部BrowseComp在Extra high设置为64.5%对54.4%，约高10个百分点；全球逐步推出不等于所有账号立即可见。"
+        ]
+      },
+      "status": "向指定付费套餐逐步推出；Enterprise依管理员设置。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

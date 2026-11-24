@@ -1,0 +1,27 @@
+{
+  "id": "ab06b41377145b01",
+  "section": "news",
+  "category": "工具动态",
+  "title": "用智能体与形式化验证寻找更快的量子算法",
+  "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+  "date": "2026-11-24",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publishedAt": "2026-11-23T16:59:40+00:00",
+  "recommendedOn": "2026-11-24",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Finding faster quantum algorithms with agents and formal verification",
+  "titleZh": "用智能体与形式化验证寻找更快的量子算法",
+  "summary": "该文介绍Google DeepMind与Google Quantum AI的一项工作：作者用Gemini 4智能体团队改进已知量子算法，生成更高效的量子电路，并用Lean定理证明器对结果做形式化验证。",
+  "details": {
+    "overview": "该文介绍Google DeepMind与Google Quantum AI的一项工作：作者用Gemini 4智能体团队改进已知量子算法，生成更高效的量子电路，并用Lean定理证明器对结果做形式化验证。摘要表示，在惯性约束聚变相关计算上，所需计算成本降低11.8倍，纠错量子比特从5650降至4338；在药物代谢分子与光化学反应模拟、细胞色素P450相关模拟上也有成本下降。作者还称Grover算法某实现提速2.57倍、arcsin提速290倍，并开源Lean库、问题规格与已验证解。",
+    "keyPoints": [
+      "作者用多支独立Gemini 4智能体团队搜索量子算法改进，每四小时开会交换与辩论思路。",
+      "所有结果用Lean形式化定理证明器验证，因资源密集电路无法在经典计算机或现有小处理器上实测。",
+      "作者声称聚变应用计算成本降11.8倍、纠错量子比特由5650降至4338，并开源Lean库与已验证解。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

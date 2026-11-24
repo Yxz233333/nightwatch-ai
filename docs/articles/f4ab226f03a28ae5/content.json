@@ -1,0 +1,30 @@
+{
+  "id": "f4ab226f03a28ae5",
+  "section": "papers",
+  "category": "几何与拓扑",
+  "title": "简单多面体的超多项式图直径",
+  "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Superpolynomial graph diameter of simple polytopes",
+  "abstractEnglish": "We disprove the polynomial Hirsch conjecture. For every sufficiently large $`n`$, we construct a bounded simple rational polytope with exactly $`n`$ facets whose graph diameter grows faster than every fixed power of $`n`$. Its dimension grows more slowly than every positive power of $`n`$. For any prescribed subpolynomial $`s(n)`$, two vertices can remain superpolynomially far apart even when a single step may cross any face of dimension at most $`s(n)`$.",
+  "subjectDetail": "几何与拓扑",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "简单多面体的超多项式图直径",
+  "details": {
+    "overview": "该稿件针对多项式Hirsch猜想提出反例。摘要表示，作者对每个充分大的n构造了一个有界、简单、有理的多面体，恰有n个余维一面，其图直径增长快于n的任意固定幂，而维数增长慢于n的任意正幂。摘要还称，对任意给定的次多项式s(n)，即使单步可跨越维数不超过s(n)的任意面，两顶点仍可相距超多项式远。若成立，这将否定多项式Hirsch猜想并给出更强的距离下界；但结果尚未经本站独立验证或同行评议。",
+    "keyPoints": [
+      "构造恰有n个余维一面的有界简单有理多面体，图直径快于n的任意固定幂。",
+      "该族多面体的维数增长慢于n的任意正幂。",
+      "即使允许单步跨越维数至多s(n)的面，两顶点仍可超多项式远。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件针对多项式Hirsch猜想提出反例。",
+  "interest": []
+}

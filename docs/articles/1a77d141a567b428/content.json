@@ -1,0 +1,22 @@
+{
+  "id": "1a77d141a567b428",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+  "url": "https://learn.chatgpt.com/docs/changelog#codex-app-bedrock-gpt62-20261118",
+  "date": "2026-11-18",
+  "source": "ChatGPT Learn 官方变更日志",
+  "recommended": false,
+  "titleZh": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+  "summary": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+  "details": {
+    "overview": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+    "keyPoints": [
+      "仅适用于支持的AWS区域及符合条件的配置。",
+      "保留11月18日实际日期，不把它描述成所有云提供商统一开放。"
+    ]
+  },
+  "status": "已发布桌面更新；按具体更新日期归档。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

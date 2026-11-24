@@ -1,0 +1,24 @@
+{
+  "id": "2c7d23f5f69f51f4",
+  "section": "news",
+  "category": "工具动态",
+  "title": "困惑度与智能",
+  "url": "https://openai.com/index/perplexity-and-intelligence",
+  "date": "2026-11-22",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Perplexity and Intelligence",
+  "titleZh": "困惑度与智能",
+  "summary": "Jakub Pachocki讨论如何以困惑度等测量促进跨实验室能力比较与共享安全标准，并公布OpenAI内部测量。",
+  "details": {
+    "overview": "Jakub Pachocki讨论如何以困惑度等测量促进跨实验室能力比较与共享安全标准，并公布OpenAI内部测量。文章中的模型能力与数值是作者经验观察，不是可普遍外推的能力阈值定律。",
+    "keyPoints": [
+      "作者分别给出GPT-3.5约0.99、GPT-4约0.91的log困惑度，并讨论后续更低损失模型的能力变化。",
+      "文章主张行业设立基于困惑度等测量的共同限制，理解和监测能力达到具体里程碑前不越过。",
+      "这是作者对发展与治理的论述，不是宣布所有开发者已经接受统一限制或新产品上线。"
+    ]
+  },
+  "interest": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "c84bc5799e8f8091",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "矩阵乘法指数为四分之九",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The matrix multiplication exponent is nine fourths",
+  "abstractEnglish": "We prove that the exponent of square matrix multiplication is $`9/4`$ over every field. The upper bound was known. For each $`n\\ge2`$, a formal arithmetic circuit multiplying two $`n\\times n`$ matrices needs at least $`n^{9/4}/2`$ multiplication or division gates. The proof shows that a smaller exponent would compress tensor networks enough to violate a lower bound for testing whether the entries in each of several independent lists are distinct.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "矩阵乘法指数为四分之九",
+  "details": {
+    "overview": "该稿件声称在任意域上方阵乘法指数为9/4。摘要称上界此前已知，并给出计算两个n×n矩阵乘积的形式算术电路门数下界。此处仅归档作者主张，未由本站独立验证，不能当作已获数学界确认。",
+    "keyPoints": [
+      "稿件声称方阵乘法指数为9/4，即四分之九。",
+      "对每个n≥2，计算两个n×n矩阵乘积的形式算术电路至少需n^{9/4}/2个乘法或除法门。",
+      "摘要将更小指数与张量网络压缩及若干独立列表元素互异判定下界相联系。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ]
+  },
+  "summary": "该稿件声称在任意域上方阵乘法指数为9/4。",
+  "interest": []
+}

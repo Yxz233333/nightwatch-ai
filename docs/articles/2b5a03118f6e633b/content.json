@@ -1,0 +1,25 @@
+{
+  "id": "2b5a03118f6e633b",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.172.0 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+  "date": "2026-11-24",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.172.0 正式版发布",
+  "summary": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+  "details": {
+    "overview": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+    "keyPoints": [
+      "可从搜索及记录中的线程链接打开已保存聊天或嵌套智能体；Tab补全支持的斜杠命令参数。",
+      "已缓存工具列表的可选stdio MCP服务器默认在首次工具调用时启动；可给单个连接应用工具设置审批审查器。",
+      "恢复非交互会话时保留沙箱权限、工作目录和工作区根目录，除非明确覆盖；跨系统远程会话保留路径配置。",
+      "修复提供商错误报告、子智能体排队回复保留及云端记录顺序；Code Mode主机连接统一gRPC，原配置项废弃。"
+    ]
+  },
+  "publishedAt": "2026-11-24T00:03:55Z",
+  "releaseChannel": "stable",
+  "status": "已发布正式版；适用条件见详情。",
+  "interest": []
+}

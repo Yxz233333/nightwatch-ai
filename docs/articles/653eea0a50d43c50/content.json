@@ -1,0 +1,27 @@
+{
+  "id": "653eea0a50d43c50",
+  "section": "news",
+  "category": "工具动态",
+  "title": "OpenAI 与思科推出 Shirudo",
+  "url": "https://openai.com/index/introducing-shirudo",
+  "date": "2026-11-24",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publishedAt": "2026-11-23T21:20:00+00:00",
+  "recommendedOn": "2026-11-24",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "OpenAI and Cisco introduce Shirudo",
+  "titleZh": "OpenAI 与思科推出 Shirudo",
+  "summary": "OpenAI 与思科发布开源运行时 Shirudo，用于在 Linux 系统等待补丁期间提供临时防护。",
+  "details": {
+    "overview": "OpenAI 与思科发布开源运行时 Shirudo，用于在 Linux 系统等待补丁期间提供临时防护。它基于 eBPF 在运行中的系统上观察并拦截可疑操作，团队可先测试“盾牌”是否阻断漏洞利用行为且不影响正常请求，经批准后无需重启即可部署。稿件称在一次受控测试中，Codex 生成的盾牌阻止了针对运行中 Elasticsearch 服务的 Java4Shell 利用尝试。项目以 BSD 2-Clause 开源，目标是让经过测试的盾牌能随漏洞披露一并提供。",
+    "keyPoints": [
+      "Shirudo 基于 eBPF，可在不重启系统的情况下拦截易受攻击的代码路径。",
+      "盾牌部署前可先测试对应用的影响，并经加密签名与验证后加载。",
+      "使用 TPM 记录防护加载或移除，供运营方核查系统是否满足安全要求。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

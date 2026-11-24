@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-22T00:06:09.958Z",
+  "syncedAt": "2026-11-24T03:51:19.353Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -31471,6 +31471,188 @@
       "publishedAt": "2026-11-21T00:35:19Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "706bf8974a753ab5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1120",
+      "date": "2026-11-23",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+      "summary": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+      "details": {
+        "overview": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+        "keyPoints": [
+          "修复Windows长路径且多文件时分支审查文件数和行数统计。",
+          "修复部分含大型内嵌图片或视频的HTML无法预览。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "78f316eefc8594f1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1117",
+      "date": "2026-11-19",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+      "summary": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+      "details": {
+        "overview": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+        "keyPoints": [
+          "发布日志日期为11月19日，按原日期补漏。",
+          "11月20日后续修复本地长聊天仍在工作时近期活动消失的问题。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "c19c1d5894526971",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版本地聊天分叉功能",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-local-fork-20261117",
+      "date": "2026-11-17",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版本地聊天分叉功能",
+      "summary": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+      "details": {
+        "overview": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+        "keyPoints": [
+          "Git项目可把聊天分叉到新工作树。",
+          "以更新实际日期归档，不把原版本11月12日当这项功能发布时间。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "1a77d141a567b428",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-bedrock-gpt62-20261118",
+      "date": "2026-11-18",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+      "summary": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+      "details": {
+        "overview": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+        "keyPoints": [
+          "仅适用于支持的AWS区域及符合条件的配置。",
+          "保留11月18日实际日期，不把它描述成所有云提供商统一开放。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "dc0e11b2ec6239f7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.1 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.1 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T01:46:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "6b437a28120e0d6e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.171.0-alpha.13.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.171.0-alpha.13.2 测试版发布",
+      "summary": "Codex CLI 0.171.0-alpha.13.2 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.171.0-alpha.13.2 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-23T19:38:30Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f6e4feb914d4d01d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.172.0-alpha.2.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.172.0-alpha.2.1 测试版发布",
+      "summary": "Codex CLI 0.172.0-alpha.2.1 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.172.0-alpha.2.1 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-23T18:02:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "2b5a03118f6e633b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.172.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.172.0 正式版发布",
+      "summary": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+      "details": {
+        "overview": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+        "keyPoints": [
+          "可从搜索及记录中的线程链接打开已保存聊天或嵌套智能体；Tab补全支持的斜杠命令参数。",
+          "已缓存工具列表的可选stdio MCP服务器默认在首次工具调用时启动；可给单个连接应用工具设置审批审查器。",
+          "恢复非交互会话时保留沙箱权限、工作目录和工作区根目录，除非明确覆盖；跨系统远程会话保留路径配置。",
+          "修复提供商错误报告、子智能体排队回复保留及云端记录顺序；Code Mode主机连接统一gRPC，原配置项废弃。"
+        ]
+      },
+      "publishedAt": "2026-11-24T00:03:55Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；适用条件见详情。",
       "interest": []
     }
   ]

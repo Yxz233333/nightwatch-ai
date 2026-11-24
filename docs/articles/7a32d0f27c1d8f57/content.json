@@ -1,0 +1,25 @@
+{
+  "id": "7a32d0f27c1d8f57",
+  "section": "news",
+  "category": "工具动态",
+  "title": "iFood 如何在 15,000 个代码仓库中规模化部署编码智能体",
+  "url": "https://openai.com/business/customer-stories/ifood",
+  "date": "2026-11-24",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "How iFood scales coding agents across 15,000 repositories",
+  "titleZh": "iFood 如何在 15,000 个代码仓库中规模化部署编码智能体",
+  "summary": "该材料介绍 iFood 构建的 Remote Agents Platform：团队通过 REST API 提交编码任务，平台在隔离沙箱中调用 GPT‑5.6 Luna 执行，并以合并请求形式返回结果。",
+  "details": {
+    "overview": "该材料介绍 iFood 构建的 Remote Agents Platform：团队通过 REST API 提交编码任务，平台在隔离沙箱中调用 GPT‑5.6 Luna 执行，并以合并请求形式返回结果。作者称平台已完成 2.5 万多次运行、消耗超 270 亿 token，平均每次运行推理成本约 0.04 美元；首个主要用户是内部安全平台，用于扫描并修复脆弱依赖，迁移后修复准确率和已解决漏洞数量均翻倍以上。其意义在于把智能体执行能力做成内部基础设施，供多个团队复用。",
+    "keyPoints": [
+      "平台以 REST API 为入口，在隔离沙箱中异步执行编码任务并返回合并请求。",
+      "工作流由克隆仓库、发布合并请求等确定性步骤包裹中间的智能体执行。",
+      "作者称安全平台迁移后修复准确率与已解决漏洞数均翻倍以上。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

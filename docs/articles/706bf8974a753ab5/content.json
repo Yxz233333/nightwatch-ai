@@ -1,0 +1,22 @@
+{
+  "id": "706bf8974a753ab5",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+  "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1120",
+  "date": "2026-11-23",
+  "source": "ChatGPT Learn 官方变更日志",
+  "recommended": false,
+  "titleZh": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+  "summary": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+  "details": {
+    "overview": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+    "keyPoints": [
+      "修复Windows长路径且多文件时分支审查文件数和行数统计。",
+      "修复部分含大型内嵌图片或视频的HTML无法预览。"
+    ]
+  },
+  "status": "已发布桌面更新；按具体更新日期归档。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

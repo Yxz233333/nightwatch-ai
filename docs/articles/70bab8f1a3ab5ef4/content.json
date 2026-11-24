@@ -1,0 +1,30 @@
+{
+  "id": "70bab8f1a3ab5ef4",
+  "section": "papers",
+  "category": "理论计算机科学",
+  "title": "有限傅里叶变换的对数指数",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+  "date": "2026-11-24",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The logarithmic exponent of finite Fourier transforms",
+  "abstractEnglish": "The minimum number of binary linear gates for a finite abelian Fourier transform of order $`N`$ is $`N(\\log N)^{1/2+o(1)}`$. This holds over every field in which $`N`$ is invertible and which contains the required roots of unity. The same cost per transform holds for any number of independent inputs, even when gates can mix them. Formal polynomial multiplication has the same logarithmic exponent over every field, including for batches of independent products.",
+  "subjectDetail": "理论计算机科学",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "有限傅里叶变换的对数指数",
+  "details": {
+    "overview": "该稿件研究有限阿贝尔傅里叶变换所需二元线性门的最少数量，作者声称其量级为 N(log N)^{1/2+o(1)}，并称在 N 可逆且含所需单位根的任何域上成立。摘要还表示，对任意数量的独立输入（即使门可混合它们）每次变换成本相同，形式多项式乘法在各域上具有相同对数指数，包括批量独立乘积。材料未给出证明细节，结果尚未经独立验证或同行评议。",
+    "keyPoints": [
+      "作者声称有限阿贝尔傅里叶变换的二元线性门数为 N(log N)^{1/2+o(1)}。",
+      "该结论声称适用于 N 可逆且含所需单位根的任何域。",
+      "摘要表示形式多项式乘法具有相同对数指数，并覆盖批量独立乘积。",
+      "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究有限阿贝尔傅里叶变换所需二元线性门的最少数量，作者声称其量级为 N(log N)^{1/2+o(1)}，并称在 N 可逆且含所需单位根的任何域上成立。",
+  "interest": []
+}
