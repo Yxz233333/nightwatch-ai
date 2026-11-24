@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-22T08:06:05+08:00",
+  "updatedAt": "2026-11-24T11:51:09+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-11-22",
+    "requestedThrough": "2026-11-24",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,27 +45,27 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1209,
-      "NVIDIA 官方博客": 368,
+      "Codex GitHub Releases": 1213,
+      "NVIDIA 官方博客": 369,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 221,
+      "ChatGPT 官方发布说明": 222,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 4,
+      "OpenAI 数学仓库": 13,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 10,
+      "Google DeepMind 官方博客": 11,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 4,
-      "ChatGPT Learn 官方变更日志": 7,
+      "ChatGPT Learn 官方变更日志": 11,
       "OpenAI 官方新闻与帮助中心": 1,
       "DeepSeek 官方API变更日志": 1,
       "OpenAI 官方客户案例": 2,
@@ -77,15 +77,19 @@
       "Google 官方博客": 12,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
-      "OpenAI 官方部署指南": 1
+      "OpenAI 官方部署指南": 1,
+      "OpenAI 官方发布": 6,
+      "Hugging Face 原作者博客": 1,
+      "OpenAI 官方法务指南": 1
     },
     "excludedNonAINews": 33,
-    "total": 4228,
+    "total": 4256,
     "byMonth": {
       "2026-11": {
-        "codex": 59,
-        "chatgpt": 18,
-        "news": 152
+        "codex": 67,
+        "chatgpt": 19,
+        "news": 162,
+        "papers": 9
       },
       "2026-10": {
         "news": 209,
@@ -162,52 +166,52 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-11-22T08:06:05+08:00",
+    "lastCheckedAt": "2026-11-24T11:51:09+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-11-22T08:06:05+08:00",
-      "addedArticles": 1,
-      "addedHistoricalArticles": 0,
-      "recommendationsAdded": 0,
+      "checkedAt": "2026-11-24T11:51:09+08:00",
+      "addedArticles": 28,
+      "addedHistoricalArticles": 4,
+      "recommendationsAdded": 5,
       "checks": [
         {
-          "source": "ChatGPT release notes / Learn",
-          "result": "Help最新仍为11月20日Space，Learn最新可读CLI 0.171.0；已有条目保留，不把页面更新时间当新发布。"
+          "source": "ChatGPT / Learn",
+          "result": "新增11月23日Chat标签GPT-6.2，与11月17日Work/Codex发布严格区分；新增26.1120及26.1117桌面记录，按11月17/18日补分叉和Bedrock模型选择器后续更新。"
         },
         {
           "source": "Codex GitHub",
-          "result": "0.173.0-alpha.4从昨日标签变为已发布测试版，核实发布时间2026-11-21T00:35:19Z；正文仅版本号，未猜测功能。"
+          "result": "核实0.172.0正式版与截至当前时刻已发布的alpha；检查第2页补漏。页面中晚于当前时刻的alpha和新闻暂缓，未用未来消息填推荐。"
         },
         {
           "source": "OpenAI math",
-          "result": "原始目录blob仍为7e1ed90ac5a666f1bbecb22027387c4ad79e9d03；724篇既有论文及摘要、ID完整保留。"
+          "result": "目录更新到730篇仓库手稿、375个结果族；新增9篇，逐一回读原始PDF头成功。主要为张量复杂性及线性规划等作者声称结果，明确待独立核验。族109新增Lean文档链接，此为目录修订，不更改原条目ID和日期。"
         },
         {
-          "source": "OpenAI / Anthropic / Google / DeepMind / Hugging Face / NVIDIA",
-          "result": "刷新官方RSS、Anthropic及Google AI索引比对。无新的缺失可读条目；Businesses旧消息已有对应条目，不重复。不用历史消息补今日推荐。"
+          "source": "OpenAI / DeepMind / HF / NVIDIA",
+          "result": "读取当前可读原稿，中文补齐并独立审校；9/4译题校正为四分之九。法务入口正文有限单独说明；蛋白设计、系外行星及晚于当前时刻的RSS暂缓发布。"
         },
         {
-          "source": "Microsoft / Meta / DeepSeek",
-          "result": "核查可读官方页面：Research最新11月16日、Meta首页7月27日、DeepSeek更新页11月13日，既有内容已收录；未对不可读分页声称无更新。"
+          "source": "Anthropic / Microsoft / Meta / DeepSeek",
+          "result": "官方索引重新核查；Anthropic头部显示未来日期不作为文章日期。Research可读最新11月16日、Meta首页7月27日、DeepSeek11月13日，已有内容保留；未知分页不声称完整。"
         }
       ],
       "partialSources": [
         {
           "url": "https://qwen.ai/research",
-          "result": "无可读正文，不能确认完整更新。"
+          "result": "无可读正文。"
         },
         {
           "url": "https://www.minimax.io/news",
-          "result": "仅导航，无带日期列表。"
+          "result": "导航及页脚，无带日期新闻列表。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403；Research另核验，企业其他频道覆盖不完整。"
+          "result": "HTTP403；Research另核查，企业其他频道不完整。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史与稳定ID，持续补漏，不宣称全网穷尽。",
-        "Meta分页、微软其他企业频道与中文厂商完整历史仍有缺口。",
-        "今日推荐仅确切滚动24小时资讯；没有合格消息允许为空。"
+        "保留2025-09-01起所有历史与稳定ID，不宣称全网穷尽。",
+        "未来时间戳不发布；日期未详到小时不补昨天推荐。",
+        "新增数学手稿的重大主张未经本站独立验证，不等于同行评议或数学界确认。"
       ]
     }
   },
@@ -98872,6 +98876,708 @@
       "publishedAt": "2026-11-21T00:35:19Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "03a67793b2b17f4d",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Intentful 如何借助 dots 为增长腾出更多时间",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How Intentful uses dots to make more time for growth",
+      "titleZh": "Intentful 如何借助 dots 为增长腾出更多时间",
+      "summary": "这篇 OpenAI 客户案例介绍小型营销公司 Intentful 的 CEO 兼联合创始人 Marina Petrova 如何使用名为 Aria 的 dot 助手。",
+      "details": {
+        "overview": "这篇 OpenAI 客户案例介绍小型营销公司 Intentful 的 CEO 兼联合创始人 Marina Petrova 如何使用名为 Aria 的 dot 助手。摘要表示，Aria查看约300个网站站点地图，并通过ChatGPT插件检索销售资料，帮助她在数小时内而非数天完成旅游客户的服务方案与定价模型；它还借助 Gmail、Slack 等插件筛选待办消息、跟进团队更新，并在共享文档中主动补充演讲备注。案例意在说明把研究、排版等事务交给助手后，创始人可把精力放在战略与增长上。",
+        "keyPoints": [
+          "Aria 按给定标准筛查约 300 个网站站点地图，并从历史协议中提取定价信息。",
+          "Aria 依据过往合作与销售数据协助搭建按页面数量分档的定价模型，并生成一页方案初稿。",
+          "通过 Gmail、Slack 等插件，Aria 提醒待处理消息，并主动更新共享演示文稿的演讲备注。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7a32d0f27c1d8f57",
+      "section": "news",
+      "category": "工具动态",
+      "title": "iFood 如何在 15,000 个代码仓库中规模化部署编码智能体",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How iFood scales coding agents across 15,000 repositories",
+      "titleZh": "iFood 如何在 15,000 个代码仓库中规模化部署编码智能体",
+      "summary": "该材料介绍 iFood 构建的 Remote Agents Platform：团队通过 REST API 提交编码任务，平台在隔离沙箱中调用 GPT‑5.6 Luna 执行，并以合并请求形式返回结果。",
+      "details": {
+        "overview": "该材料介绍 iFood 构建的 Remote Agents Platform：团队通过 REST API 提交编码任务，平台在隔离沙箱中调用 GPT‑5.6 Luna 执行，并以合并请求形式返回结果。作者称平台已完成 2.5 万多次运行、消耗超 270 亿 token，平均每次运行推理成本约 0.04 美元；首个主要用户是内部安全平台，用于扫描并修复脆弱依赖，迁移后修复准确率和已解决漏洞数量均翻倍以上。其意义在于把智能体执行能力做成内部基础设施，供多个团队复用。",
+        "keyPoints": [
+          "平台以 REST API 为入口，在隔离沙箱中异步执行编码任务并返回合并请求。",
+          "工作流由克隆仓库、发布合并请求等确定性步骤包裹中间的智能体执行。",
+          "作者称安全平台迁移后修复准确率与已解决漏洞数均翻倍以上。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "37dc829a2f61a6b5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Clay 借助 Codex 与 ChatGPT 帮助销售团队提升业绩",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Clay helps sales teams win with Codex and ChatGPT",
+      "titleZh": "Clay 借助 Codex 与 ChatGPT 帮助销售团队提升业绩",
+      "summary": "OpenAI 发布的一篇企业案例介绍，Clay 利用 GPT‑6 Astra、GPT‑6 Sol 等模型构建自学习的收入引擎，帮助用户建立公司与人员名单、用智能体丰富记录，并用于市场进入策略。",
+      "details": {
+        "overview": "OpenAI 发布的一篇企业案例介绍，Clay 利用 GPT‑6 Astra、GPT‑6 Sol 等模型构建自学习的收入引擎，帮助用户建立公司与人员名单、用智能体丰富记录，并用于市场进入策略。Clay 通过 Codex 与 ChatGPT 插件，把客户数据带入销售人员日常使用的工具中，便于研究客户与交易。Clay 的 AI 负责人 Jeff Barg 表示，Codex 集成让构建者创建并运行市场进入任务，ChatGPT 插件则让销售代表无需离开 ChatGPT 就能了解潜在客户。",
+        "keyPoints": [
+          "Clay 用 GPT‑6 Sol 作主力模型，GPT‑6 Astra 处理更难任务，GPT‑6 Luna 用于成本敏感工作。",
+          "Codex 集成让构建者创建并运行市场进入任务，销售代表可研究客户与交易。",
+          "ChatGPT 插件把客户数据带入 ChatGPT，销售代表无需切换工具即可了解潜在客户。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "653eea0a50d43c50",
+      "section": "news",
+      "category": "工具动态",
+      "title": "OpenAI 与思科推出 Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publishedAt": "2026-11-23T21:20:00+00:00",
+      "recommendedOn": "2026-11-24",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "OpenAI and Cisco introduce Shirudo",
+      "titleZh": "OpenAI 与思科推出 Shirudo",
+      "summary": "OpenAI 与思科发布开源运行时 Shirudo，用于在 Linux 系统等待补丁期间提供临时防护。",
+      "details": {
+        "overview": "OpenAI 与思科发布开源运行时 Shirudo，用于在 Linux 系统等待补丁期间提供临时防护。它基于 eBPF 在运行中的系统上观察并拦截可疑操作，团队可先测试“盾牌”是否阻断漏洞利用行为且不影响正常请求，经批准后无需重启即可部署。稿件称在一次受控测试中，Codex 生成的盾牌阻止了针对运行中 Elasticsearch 服务的 Java4Shell 利用尝试。项目以 BSD 2-Clause 开源，目标是让经过测试的盾牌能随漏洞披露一并提供。",
+        "keyPoints": [
+          "Shirudo 基于 eBPF，可在不重启系统的情况下拦截易受攻击的代码路径。",
+          "盾牌部署前可先测试对应用的影响，并经加密签名与验证后加载。",
+          "使用 TPM 记录防护加载或移除，供运营方核查系统是否满足安全要求。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7138eee97dbbe80f",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Richpanel 帮助企业在 30 天内自动化 50% 的客服工作",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "date": "2026-11-23",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "recommendedOn": "2026-11-24",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Richpanel helps companies automate 50% of support in 30 days",
+      "titleZh": "Richpanel 帮助企业在 30 天内自动化 50% 的客服工作",
+      "summary": "这是 OpenAI 发布的一则创业公司案例。",
+      "details": {
+        "overview": "这是 OpenAI 发布的一则创业公司案例。Richpanel 利用 OpenAI 的 GPT‑6 Astra 与 GPT‑6.1 Sol 构建名为 Boss AI 的“AI 经理”，由它编写流程并配置工具，让一线客服、copilot 与质检智能体能够调用所需工具执行解决方案；对话环节则使用 GPT‑6 Luna 等模型以平衡成本与智能。CEO Amit RG 称，截至 2026 年 10 月访谈时，公司过去六个月完成约 300 次 AI 客服部署，并承诺 30 天内达到 50% 自动化率，否则退款，且称全部部署均达标。上述效果均为公司自述，材料未提供独立验证。",
+        "keyPoints": [
+          "Boss AI 由 GPT‑6 Astra 与 GPT‑6.1 Sol 驱动，负责编写流程并定义其他智能体如何调用工具。",
+          "对话环节采用 GPT‑6 Luna 等模型，按成本与智能平衡选型，以应对海量会话。",
+          "公司称过去六个月约 300 次部署均达 30 天 50% 自动化承诺，属自述未独立验证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "2c7d23f5f69f51f4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "困惑度与智能",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "date": "2026-11-22",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Perplexity and Intelligence",
+      "titleZh": "困惑度与智能",
+      "summary": "Jakub Pachocki讨论如何以困惑度等测量促进跨实验室能力比较与共享安全标准，并公布OpenAI内部测量。",
+      "details": {
+        "overview": "Jakub Pachocki讨论如何以困惑度等测量促进跨实验室能力比较与共享安全标准，并公布OpenAI内部测量。文章中的模型能力与数值是作者经验观察，不是可普遍外推的能力阈值定律。",
+        "keyPoints": [
+          "作者分别给出GPT-3.5约0.99、GPT-4约0.91的log困惑度，并讨论后续更低损失模型的能力变化。",
+          "文章主张行业设立基于困惑度等测量的共同限制，理解和监测能力达到具体里程碑前不越过。",
+          "这是作者对发展与治理的论述，不是宣布所有开发者已经接受统一限制或新产品上线。"
+        ]
+      }
+    },
+    {
+      "id": "ab06b41377145b01",
+      "section": "news",
+      "category": "工具动态",
+      "title": "用智能体与形式化验证寻找更快的量子算法",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "date": "2026-11-24",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publishedAt": "2026-11-23T16:59:40+00:00",
+      "recommendedOn": "2026-11-24",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Finding faster quantum algorithms with agents and formal verification",
+      "titleZh": "用智能体与形式化验证寻找更快的量子算法",
+      "summary": "该文介绍Google DeepMind与Google Quantum AI的一项工作：作者用Gemini 4智能体团队改进已知量子算法，生成更高效的量子电路，并用Lean定理证明器对结果做形式化验证。",
+      "details": {
+        "overview": "该文介绍Google DeepMind与Google Quantum AI的一项工作：作者用Gemini 4智能体团队改进已知量子算法，生成更高效的量子电路，并用Lean定理证明器对结果做形式化验证。摘要表示，在惯性约束聚变相关计算上，所需计算成本降低11.8倍，纠错量子比特从5650降至4338；在药物代谢分子与光化学反应模拟、细胞色素P450相关模拟上也有成本下降。作者还称Grover算法某实现提速2.57倍、arcsin提速290倍，并开源Lean库、问题规格与已验证解。",
+        "keyPoints": [
+          "作者用多支独立Gemini 4智能体团队搜索量子算法改进，每四小时开会交换与辩论思路。",
+          "所有结果用Lean形式化定理证明器验证，因资源密集电路无法在经典计算机或现有小处理器上实测。",
+          "作者声称聚变应用计算成本降11.8倍、纠错量子比特由5650降至4338，并开源Lean库与已验证解。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "07419067c72ded29",
+      "section": "news",
+      "category": "工具动态",
+      "title": "如何构建与维护智能体评测",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "date": "2026-11-23",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How to build and maintain an agentic evaluation",
+      "titleZh": "如何构建与维护智能体评测",
+      "summary": "该文由Hugging Face团队撰写，讨论智能体评测的构建与维护方法。",
+      "details": {
+        "overview": "该文由Hugging Face团队撰写，讨论智能体评测的构建与维护方法。文章梳理评测从问答、智能体到多智能体团队的演变，拆解一次智能体评测的组成：任务、智能体框架、环境、评测框架、验证器与轨迹。作者以物理实验室拉曼光谱拟合为例，从开源任务出发改编出八条合成光谱任务，并测试参考解、空操作智能体和走捷径方案，发现只检查缺陷比值的验证器会被绕过，随后补充拟合检查。文章还讨论基准出错、污染与饱和，以及按组件有策略地开源。",
+        "keyPoints": [
+          "评测由任务、参考解、环境、智能体框架、评测框架、验证器及轨迹等可分别检查复用的组件组成。",
+          "作者改编拉曼光谱拟合任务时，走捷径方案在八条任务上给出正确比值却未真正拟合，促使验证器增加拟合检查。",
+          "作者建议按组件决定开源范围，公开基础设施与评分方法，对活跃测试项采取受控访问与复核。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "b1e256f9c95fcf4f",
+      "section": "news",
+      "category": "工具动态",
+      "title": "节日动手乐：用NVIDIA技术畅玩、创作与搭建",
+      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+      "date": "2026-11-24",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、资格及计划条件见详情。",
+      "publishedAt": "2026-11-23T17:00:08+00:00",
+      "recommendedOn": "2026-11-24",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+      "titleZh": "节日动手乐：用NVIDIA技术畅玩、创作与搭建",
+      "summary": "这是NVIDIA发布的节日主题产品推介文章，面向玩家、创作者和机器人爱好者介绍其技术组合。",
+      "details": {
+        "overview": "这是NVIDIA发布的节日主题产品推介文章，面向玩家、创作者和机器人爱好者介绍其技术组合。文中提到GeForce RTX 50系列笔记本与台式机、RTX Spark PC、DLSS 5及其3D-Guided Neural Rendering功能、Reflex与G-SYNC，以及GeForce NOW云游戏服务；创作方面介绍Studio工具与Studio Drivers；机器人方面介绍Jetson边缘AI平台、JetPack开发套件及多个示例项目。文章属于厂商宣传性质，未给出独立评测或性能数据。",
+        "keyPoints": [
+          "介绍GeForce RTX 50系列与RTX Spark PC，面向游戏与本地AI工作流",
+          "提及DLSS 5的3D-Guided Neural Rendering及Reflex、G-SYNC等游戏技术",
+          "Jetson平台搭配JetPack，用于机器人、计算机视觉与生成式AI项目"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3bf858cac49b5ef5",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "GPT-6.2 开始在 ChatGPT 聊天标签页推出",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-6-2-chat-tab",
+      "date": "2026-11-23",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "GPT-6.2 开始在 ChatGPT 聊天标签页推出",
+      "summary": "OpenAI向Plus、Pro、Business和Enterprise逐步推出针对日常聊天优化的GPT-6.2 Sol版本，用于Chat标签页。",
+      "details": {
+        "overview": "OpenAI向Plus、Pro、Business和Enterprise逐步推出针对日常聊天优化的GPT-6.2 Sol版本，用于Chat标签页。",
+        "keyPoints": [
+          "此次更新面向Chat体验；Work和Codex使用的模型不随这次发布改变，Enterprise受管理员设置影响。",
+          "官方内部测试显示图像理解由GPT-6的47.4%至71.7%，复杂指令遵循62.5%至78.1%；这些是指定评测结果，不是所有问题正确率。",
+          "内部BrowseComp在Extra high设置为64.5%对54.4%，约高10个百分点；全球逐步推出不等于所有账号立即可见。"
+        ]
+      },
+      "status": "向指定付费套餐逐步推出；Enterprise依管理员设置。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "706bf8974a753ab5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1120",
+      "date": "2026-11-23",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 26.1120：CSV 表格预览及编辑偏好",
+      "summary": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+      "details": {
+        "overview": "Codex桌面版新增CSV表格预览，可切换源代码在同一标签编辑；打开其他Markdown文件时记住上次源代码或预览偏好。",
+        "keyPoints": [
+          "修复Windows长路径且多文件时分支审查文件数和行数统计。",
+          "修复部分含大型内嵌图片或视频的HTML无法预览。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "78f316eefc8594f1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-26.1117",
+      "date": "2026-11-19",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 26.1117：免解压浏览 ZIP",
+      "summary": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+      "details": {
+        "overview": "Codex文件查看器支持打开ZIP、浏览目录并直接预览PDF或图片，无需先解压。",
+        "keyPoints": [
+          "发布日志日期为11月19日，按原日期补漏。",
+          "11月20日后续修复本地长聊天仍在工作时近期活动消失的问题。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "c19c1d5894526971",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版本地聊天分叉功能",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-local-fork-20261117",
+      "date": "2026-11-17",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版本地聊天分叉功能",
+      "summary": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+      "details": {
+        "overview": "官方在26.1111版本条目中补充11月17日更新：本地聊天标题菜单增加分叉入口。",
+        "keyPoints": [
+          "Git项目可把聊天分叉到新工作树。",
+          "以更新实际日期归档，不把原版本11月12日当这项功能发布时间。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "1a77d141a567b428",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+      "url": "https://learn.chatgpt.com/docs/changelog#codex-app-bedrock-gpt62-20261118",
+      "date": "2026-11-18",
+      "source": "ChatGPT Learn 官方变更日志",
+      "recommended": false,
+      "titleZh": "Codex 桌面版 Bedrock 模型选择器补充 GPT-6.2",
+      "summary": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+      "details": {
+        "overview": "官方日志补充11月18日更新：Amazon Bedrock模型选择器加入GPT-6.2 Sol及Astra。",
+        "keyPoints": [
+          "仅适用于支持的AWS区域及符合条件的配置。",
+          "保留11月18日实际日期，不把它描述成所有云提供商统一开放。"
+        ]
+      },
+      "status": "已发布桌面更新；按具体更新日期归档。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "dc0e11b2ec6239f7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.1 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.1 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T01:46:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "6b437a28120e0d6e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.171.0-alpha.13.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.171.0-alpha.13.2 测试版发布",
+      "summary": "Codex CLI 0.171.0-alpha.13.2 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.171.0-alpha.13.2 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-23T19:38:30Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "f6e4feb914d4d01d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.172.0-alpha.2.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.172.0-alpha.2.1 测试版发布",
+      "summary": "Codex CLI 0.172.0-alpha.2.1 测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.172.0-alpha.2.1 测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方未提供详细说明，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-23T18:02:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "2b5a03118f6e633b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.172.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.172.0 正式版发布",
+      "summary": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+      "details": {
+        "overview": "Codex CLI 0.172.0正式版改善终端导航、MCP延迟启动及远程会话。",
+        "keyPoints": [
+          "可从搜索及记录中的线程链接打开已保存聊天或嵌套智能体；Tab补全支持的斜杠命令参数。",
+          "已缓存工具列表的可选stdio MCP服务器默认在首次工具调用时启动；可给单个连接应用工具设置审批审查器。",
+          "恢复非交互会话时保留沙箱权限、工作目录和工作区根目录，除非明确覆盖；跨系统远程会话保留路径配置。",
+          "修复提供商错误报告、子智能体排队回复保留及云端记录顺序；Code Mode主机连接统一gRPC，原配置项废弃。"
+        ]
+      },
+      "publishedAt": "2026-11-24T00:03:55Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；适用条件见详情。"
+    },
+    {
+      "id": "f3873df221c42035",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "张量渐近谱中的欧几里得几何",
+      "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Euclidean geometry in the asymptotic spectrum of tensors",
+      "abstractEnglish": "Over any field, we assign costs to tensors with indices placed in a real Hilbert space so that a bit shared by two sites costs exactly their distance. On each finite set of two or more sites, the costs are scaled logarithms of invariants that add under direct sums, multiply under tensor products, and cannot increase under local linear maps. In every such system, a bit shared among finitely many sites costs the mean width of their convex hull, normalized to give a segment its length. For a triangle this is half its perimeter. Companion papers use these costs to compare tensors with the networks that produce them, yielding lower bounds for arithmetic circuits and an exponential bound on the size of sunflower-free set families.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "张量渐近谱中的欧几里得几何",
+      "details": {
+        "overview": "该稿件研究张量渐近谱中的成本度量问题。作者在任意域上为指标置于实希尔伯特空间的张量分配成本，使两个站点共享的一个比特恰好等于它们之间的距离。作者声称，在每类有限站点集合上，这些成本是某些不变量的对数缩放，这些不变量在直和下相加、在张量积下相乘，且在当地线性映射下不增；多个站点共享比特的成本等于其凸包的平均宽度（归一化使线段长度为其长度），三角形情形为半周长。配套稿件用这些成本比较张量与生成它们的网络，给出算术电路下界及无向日葵集族的指数上界。",
+        "keyPoints": [
+          "为张量分配成本，使两站点共享比特的成本等于其距离",
+          "成本为不变量的对数缩放，直和相加、张量积相乘、局部线性映射下不增",
+          "多站点共享比特成本等于凸包平均宽度，三角形为半周长",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究张量渐近谱中的成本度量问题。"
+    },
+    {
+      "id": "7c0e20fbb7422aec",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "路径、树与网格分离Valiant层级",
+      "url": "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Paths, trees and grids separate Valiant’s hierarchy",
+      "abstractEnglish": "We prove that $`\\mathsf{VP}\\ne\\mathsf{VNP}`$ over every field. Our witness is the state sum on an $`n\\times n`$ square grid. It belongs to $`\\mathsf{VNP}`$ and requires arithmetic circuits of size $`n^{\\Omega((\\log n)^{1/12})}`$. On binary trees and paths, the same construction separates arithmetic circuits from algebraic branching programs and branching programs from formulas, respectively. All three lower bounds hold in degree-component border complexity. We also characterize the graph families whose state sums have polynomial size in each model.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "路径、树与网格分离Valiant层级",
+      "details": {
+        "overview": "该稿件声称证明了任意域上VP≠VNP，所用见证是n×n方格网格上的态和，属于VNP，并声称其需要规模为n^{Ω((log n)^{1/12})}的算术电路。摘要还表示，在二叉树与路径上同一构造分别分离算术电路与代数分支程序、分支程序与公式，三个下界均在度数分量边界复杂性下成立，并刻画了各模型中态和具有多项式规模的图族。需注意：这是AI产生的数学研究手稿，作者声称的结果尚未经本站独立验证，也未表明已同行评议。",
+        "keyPoints": [
+          "稿件以n×n方格网格上的态和作为见证，声称证明任意域上VP≠VNP。",
+          "摘要称该态和需要规模n^{Ω((log n)^{1/12})}的算术电路。",
+          "同一构造在二叉树和路径上分别分离电路与代数分支程序、分支程序与公式。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称证明了任意域上VP≠VNP，所用见证是n×n方格网格上的态和，属于VNP，并声称其需要规模为n^{Ω((log n)^{1/12})}的算术电路。"
+    },
+    {
+      "id": "6568667430a62542",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "哈密顿回路与积和式的电路下界",
+      "url": "https://github.com/openai/math/blob/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Circuit lower bounds for Hamiltonian cycle and the permanent",
+      "abstractEnglish": "We prove that over every field, arithmetic circuits for the directed Hamiltonian cycle polynomial of order $`N`$ require at least $`\\exp\\!\\bigl(c(\\log N)^2/(\\log\\log N)^2\\bigr)`$ gates for all sufficiently large $`N`$. The constant $`c>0`$ is absolute, and the threshold depends only on the characteristic. The same lower bound holds for the permanent outside characteristic two. Both bounds hold even when a circuit need only approximate the coefficients of degree $`N`$.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "哈密顿回路与积和式的电路下界",
+      "details": {
+        "overview": "该稿件研究算术电路计算有向哈密顿回路多项式和积和式所需门数下界。作者声称：在任意域上，N阶有向哈密顿回路多项式的算术电路至少需要 exp(c(log N)^2/(log log N)^2) 个门（c为绝对常数，阈值仅依赖域的特征）；在特征二之外，积和式也满足同一下界。作者还声称，即使电路只需近似次数为N的系数，这两个下界仍成立。该结果若成立，将为算术电路复杂性中的经典对象提供强下界，但尚未经独立验证或同行评议。",
+        "keyPoints": [
+          "作者声称任意域上哈密顿回路多项式需 exp(c(log N)^2/(log log N)^2) 个门。",
+          "特征二之外，积和式也获得同一下界。",
+          "下界对仅近似次数N系数的电路仍成立。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究算术电路计算有向哈密顿回路多项式和积和式所需门数下界。"
+    },
+    {
+      "id": "70bab8f1a3ab5ef4",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "有限傅里叶变换的对数指数",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The logarithmic exponent of finite Fourier transforms",
+      "abstractEnglish": "The minimum number of binary linear gates for a finite abelian Fourier transform of order $`N`$ is $`N(\\log N)^{1/2+o(1)}`$. This holds over every field in which $`N`$ is invertible and which contains the required roots of unity. The same cost per transform holds for any number of independent inputs, even when gates can mix them. Formal polynomial multiplication has the same logarithmic exponent over every field, including for batches of independent products.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "有限傅里叶变换的对数指数",
+      "details": {
+        "overview": "该稿件研究有限阿贝尔傅里叶变换所需二元线性门的最少数量，作者声称其量级为 N(log N)^{1/2+o(1)}，并称在 N 可逆且含所需单位根的任何域上成立。摘要还表示，对任意数量的独立输入（即使门可混合它们）每次变换成本相同，形式多项式乘法在各域上具有相同对数指数，包括批量独立乘积。材料未给出证明细节，结果尚未经独立验证或同行评议。",
+        "keyPoints": [
+          "作者声称有限阿贝尔傅里叶变换的二元线性门数为 N(log N)^{1/2+o(1)}。",
+          "该结论声称适用于 N 可逆且含所需单位根的任何域。",
+          "摘要表示形式多项式乘法具有相同对数指数，并覆盖批量独立乘积。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究有限阿贝尔傅里叶变换所需二元线性门的最少数量，作者声称其量级为 N(log N)^{1/2+o(1)}，并称在 N 可逆且含所需单位根的任何域上成立。"
+    },
+    {
+      "id": "576494b0ef0c1d7c",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "纸带上的整数乘法的对数指数",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The logarithmic exponent of integer multiplication on tapes",
+      "abstractEnglish": "A single deterministic multitape Turing machine multiplies two $`n`$-bit integers exactly in $`n(1+\\log n)^{1/2+o(1)}`$ time and visits $`O(n)`$ tape cells. Under the variable-count Weak Exponential Time Hypothesis for 3-SAT, every deterministic multitape multiplier requires $`\\Omega(n\\sqrt{\\log n})`$ steps in the worst case at each sufficiently large length. Under this hypothesis the optimal logarithmic exponent is therefore $`1/2`$. Exact integer division and integer square root have the same upper and conditional lower bounds.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "纸带上的整数乘法的对数指数",
+      "details": {
+        "overview": "该稿件研究多带图灵机上精确整数乘法的复杂度。作者声称给出一个确定性算法，在n(1+log n)^{1/2+o(1)}时间内完成两个n位整数的乘法，且只访问O(n)个纸带格。摘要进一步表示，在针对3-SAT的变量数量版弱指数时间假设下，任意确定性多带乘法器在最坏情况下都需要Ω(n√log n)步，因此最优对数指数为1/2；精确整数除法与整数平方根具有相同的上界与条件下界。这些结果尚未经独立验证。",
+        "keyPoints": [
+          "作者声称构造了时间n(1+log n)^{1/2+o(1)}、访问O(n)格的多带图灵机乘法算法。",
+          "在变量数量版弱指数时间假设下，摘要给出Ω(n√log n)步的条件下界，并称最优对数指数为1/2。",
+          "整数除法与整数平方根被声称具有相同的上界和条件下界。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究多带图灵机上精确整数乘法的复杂度。"
+    },
+    {
+      "id": "c84bc5799e8f8091",
+      "section": "papers",
+      "category": "理论计算机科学",
+      "title": "矩阵乘法指数为四分之九",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The matrix multiplication exponent is nine fourths",
+      "abstractEnglish": "We prove that the exponent of square matrix multiplication is $`9/4`$ over every field. The upper bound was known. For each $`n\\ge2`$, a formal arithmetic circuit multiplying two $`n\\times n`$ matrices needs at least $`n^{9/4}/2`$ multiplication or division gates. The proof shows that a smaller exponent would compress tensor networks enough to violate a lower bound for testing whether the entries in each of several independent lists are distinct.",
+      "subjectDetail": "理论计算机科学",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "矩阵乘法指数为四分之九",
+      "details": {
+        "overview": "该稿件声称在任意域上方阵乘法指数为9/4。摘要称上界此前已知，并给出计算两个n×n矩阵乘积的形式算术电路门数下界。此处仅归档作者主张，未由本站独立验证，不能当作已获数学界确认。",
+        "keyPoints": [
+          "稿件声称方阵乘法指数为9/4，即四分之九。",
+          "对每个n≥2，计算两个n×n矩阵乘积的形式算术电路至少需n^{9/4}/2个乘法或除法门。",
+          "摘要将更小指数与张量网络压缩及若干独立列表元素互异判定下界相联系。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ]
+      },
+      "summary": "该稿件声称在任意域上方阵乘法指数为9/4。"
+    },
+    {
+      "id": "46561fdeac662234",
+      "section": "papers",
+      "category": "组合数学与图论",
+      "title": "向日葵的指数上界",
+      "url": "https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "An exponential bound for sunflowers",
+      "abstractEnglish": "We prove the fixed-petal sunflower conjecture of Erdős and Rado. For every $`r\\ge3`$, a family of more than $`B_r^k`$ distinct sets of size at most $`k`$ contains $`r`$ sets whose pairwise intersections are all the same. The base depends only on $`r`$ and satisfies $`\\log B_r=O((\\log r)^4(\\log\\log(2r))^{5/2})`$.",
+      "subjectDetail": "组合数学与图论",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "向日葵的指数上界",
+      "details": {
+        "overview": "该稿件研究组合数学中Erdős与Rado提出的固定花瓣向日葵猜想。摘要表示，作者声称证明了：对每个r≥3，任何由超过B_r^k个大小不超过k的不同集合组成的族，都包含r个两两交集完全相同的集合，即一个r瓣向日葵；底数B_r只依赖r，并满足log B_r=O((log r)^4(log log(2r))^{5/2})。若成立，这为向日葵问题给出指数型上界。需注意该结果尚未经本站独立验证或同行评议。",
+        "keyPoints": [
+          "稿件声称证明Erdős–Rado固定花瓣向日葵猜想，给出集合族规模的指数上界B_r^k。",
+          "底数B_r仅依赖花瓣数r，其对数满足(log r)^4(log log(2r))^{5/2}量级的上界。",
+          "结论针对大小不超过k的不同集合组成的族，保证存在r个两两交集相同的集合。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究组合数学中Erdős与Rado提出的固定花瓣向日葵猜想。"
+    },
+    {
+      "id": "729a8079ae18a374",
+      "section": "papers",
+      "category": "优化与控制",
+      "title": "强多项式线性规划",
+      "url": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Strongly polynomial linear programming",
+      "abstractEnglish": "We give a deterministic strongly polynomial algorithm for linear programming, answering Smale’s ninth problem. For arbitrary real coefficients, the number of steps is bounded by a polynomial in the numbers of variables and constraints. For rational data, every intermediate number has bit length polynomial in the binary input length. The method also gives a strongly polynomial algorithm for convex quadratic programming. For finite turn-based mean-payoff games with perfect information, it gives strongly polynomial time for deterministic games and polynomial bit time for stochastic games with binary rational data.",
+      "subjectDetail": "优化与控制",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "强多项式线性规划",
+      "details": {
+        "overview": "该稿件提出一种确定性强多项式线性规划算法，作者声称由此回答了Smale第九问题。摘要表示，对任意实系数，算法步数由变量数与约束数的多项式界定；对有理数据，每个中间数的比特长度是二进制输入长度的多项式。作者还声称该方法可给出凸二次规划的强多项式算法，并对有限回合完美信息平均收益博弈给出确定性博弈的强多项式时间与二进制有理数据随机博弈的多项式比特时间。上述结果尚未经本站独立验证。",
+        "keyPoints": [
+          "稿件提出确定性强多项式线性规划算法，作者声称回答Smale第九问题。",
+          "对任意实系数，步数由变量数与约束数的多项式界定。",
+          "作者还声称可推广至凸二次规划与平均收益博弈。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件提出一种确定性强多项式线性规划算法，作者声称由此回答了Smale第九问题。"
+    },
+    {
+      "id": "f4ab226f03a28ae5",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "简单多面体的超多项式图直径",
+      "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+      "date": "2026-11-24",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Superpolynomial graph diameter of simple polytopes",
+      "abstractEnglish": "We disprove the polynomial Hirsch conjecture. For every sufficiently large $`n`$, we construct a bounded simple rational polytope with exactly $`n`$ facets whose graph diameter grows faster than every fixed power of $`n`$. Its dimension grows more slowly than every positive power of $`n`$. For any prescribed subpolynomial $`s(n)`$, two vertices can remain superpolynomially far apart even when a single step may cross any face of dimension at most $`s(n)`$.",
+      "subjectDetail": "几何与拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "简单多面体的超多项式图直径",
+      "details": {
+        "overview": "该稿件针对多项式Hirsch猜想提出反例。摘要表示，作者对每个充分大的n构造了一个有界、简单、有理的多面体，恰有n个余维一面，其图直径增长快于n的任意固定幂，而维数增长慢于n的任意正幂。摘要还称，对任意给定的次多项式s(n)，即使单步可跨越维数不超过s(n)的任意面，两顶点仍可相距超多项式远。若成立，这将否定多项式Hirsch猜想并给出更强的距离下界；但结果尚未经本站独立验证或同行评议。",
+        "keyPoints": [
+          "构造恰有n个余维一面的有界简单有理多面体，图直径快于n的任意固定幂。",
+          "该族多面体的维数增长慢于n的任意正幂。",
+          "即使允许单步跨越维数至多s(n)的面，两顶点仍可超多项式远。",
+          "该AI研究手稿的结论需独立专家核验；仓库收录或Lean链接不等于全部证明已确认。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件针对多项式Hirsch猜想提出反例。"
+    },
+    {
+      "id": "e853b5860e8825d2",
+      "section": "news",
+      "category": "工具动态",
+      "title": "OpenAI 发布企业内部法务连接智能指南",
+      "titleZh": "OpenAI 发布企业内部法务连接智能指南",
+      "titleEn": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T08:00:00Z",
+      "source": "OpenAI 官方法务指南",
+      "recommended": true,
+      "recommendedOn": "2026-11-24",
+      "status": "官方资源入口；可读文字有限，未据此认定功能首次上线。",
+      "summary": "OpenAI发布面向企业内部法务的连接智能资源页面。",
+      "details": {
+        "overview": "OpenAI发布面向企业内部法务的连接智能资源页面。当前可读文字有限，保留原始入口，不补写未核验的产品能力或使用步骤。",
+        "keyPoints": [
+          "原页面向企业内部法务的连接智能主题。",
+          "详细材料以原始入口为准；公开文字不足以确认套餐、权限及具体工作流，不推断开放范围。"
+        ]
+      }
     }
   ]
 }
