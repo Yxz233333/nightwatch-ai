@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-11-24T03:51:19.353Z",
-  "contentUpdatedAt": "2026-11-24T11:51:09+08:00",
+  "syncedAt": "2026-11-28T13:33:27.448Z",
+  "contentUpdatedAt": "2026-11-28T21:33:13+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-11-24",
+    "requestedThrough": "2026-11-28",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,7 +48,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1213,
+      "Codex GitHub Releases": 1222,
       "NVIDIA 官方博客": 369,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
@@ -65,7 +65,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 11,
+      "Google DeepMind 官方博客": 12,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 4,
       "ChatGPT Learn 官方变更日志": 11,
@@ -81,17 +81,17 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 6,
-      "Hugging Face 原作者博客": 1,
+      "OpenAI 官方发布": 8,
+      "Hugging Face 原作者博客": 8,
       "OpenAI 官方法务指南": 1
     },
     "excludedNonAINews": 33,
-    "total": 4256,
+    "total": 4275,
     "byMonth": {
       "2026-11": {
-        "codex": 67,
+        "codex": 76,
         "chatgpt": 19,
-        "news": 162,
+        "news": 172,
         "papers": 9
       },
       "2026-10": {
@@ -169,32 +169,32 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-11-24T11:51:09+08:00",
+    "lastCheckedAt": "2026-11-28T21:33:13+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-11-24T11:51:09+08:00",
-      "addedArticles": 28,
-      "addedHistoricalArticles": 4,
-      "recommendationsAdded": 5,
+      "checkedAt": "2026-11-28T21:33:13+08:00",
+      "addedArticles": 19,
+      "addedHistoricalArticles": 16,
+      "recommendationsAdded": 0,
       "checks": [
         {
           "source": "ChatGPT / Learn",
-          "result": "新增11月23日Chat标签GPT-6.2，与11月17日Work/Codex发布严格区分；新增26.1120及26.1117桌面记录，按11月17/18日补分叉和Bedrock模型选择器后续更新。"
+          "result": "最新可读Chat更新仍为11月23日、Learn为已归档0.172.0及桌面记录；不把页面刷新当新发布。"
         },
         {
           "source": "Codex GitHub",
-          "result": "核实0.172.0正式版与截至当前时刻已发布的alpha；检查第2页补漏。页面中晚于当前时刻的alpha和新闻暂缓，未用未来消息填推荐。"
+          "result": "补入此前因未来时间戳暂缓的9个alpha，保留精确发布页时间；正文仅版本号，不猜测变更。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录更新到730篇仓库手稿、375个结果族；新增9篇，逐一回读原始PDF头成功。主要为张量复杂性及线性规划等作者声称结果，明确待独立核验。族109新增Lean文档链接，此为目录修订，不更改原条目ID和日期。"
+          "result": "目录blob仍为7d4a8770643439016a70f23a4524d0ebacc78900，与11月24日730篇仓库手稿相同；全库733篇论文及旧ID保留。"
         },
         {
-          "source": "OpenAI / DeepMind / HF / NVIDIA",
-          "result": "读取当前可读原稿，中文补齐并独立审校；9/4译题校正为四分之九。法务入口正文有限单独说明；蛋白设计、系外行星及晚于当前时刻的RSS暂缓发布。"
+          "source": "OpenAI / DeepMind / Hugging Face",
+          "result": "补入此前暂缓的蛋白质、天文候选、质谱技能与7篇HF原稿，独立审校实验筛选流程、候选状态、每次尝试口径、训练/留出及推理基线。历史不补今日推荐。"
         },
         {
-          "source": "Anthropic / Microsoft / Meta / DeepSeek",
-          "result": "官方索引重新核查；Anthropic头部显示未来日期不作为文章日期。Research可读最新11月16日、Meta首页7月27日、DeepSeek11月13日，已有内容保留；未知分页不声称完整。"
+          "source": "Anthropic / Google / NVIDIA / Microsoft / Meta / DeepSeek",
+          "result": "刷新官方索引与RSS比对；Anthropic最新可读公告11月20日、Research11月16日、Meta首页7月27日、DeepSeek11月13日均已归档，未知分页不声称完整。"
         }
       ],
       "partialSources": [
@@ -204,17 +204,17 @@
         },
         {
           "url": "https://www.minimax.io/news",
-          "result": "导航及页脚，无带日期新闻列表。"
+          "result": "仅导航和页脚，无日期列表。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403；Research另核查，企业其他频道不完整。"
+          "result": "HTTP403，Research另核验，其他企业频道不完整。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起所有历史与稳定ID，不宣称全网穷尽。",
-        "未来时间戳不发布；日期未详到小时不补昨天推荐。",
-        "新增数学手稿的重大主张未经本站独立验证，不等于同行评议或数学界确认。"
+        "保留2025-09-01起历史、原文及稳定ID，不宣称全网穷尽。",
+        "此前因发布时间晚于采集时刻暂缓的条目现按真实日期入档，不以当前日期改写。",
+        "仅日期及未核实小时的旧消息不进入24小时推荐。"
       ]
     }
   },
@@ -103846,6 +103846,460 @@
           "详细材料以原始入口为准；公开文字不足以确认套餐、权限及具体工作流，不推断开放范围。"
         ]
       },
+      "interest": []
+    },
+    {
+      "id": "a89d3bae59107b44",
+      "section": "news",
+      "category": "工具动态",
+      "title": "GPT-6 模型展现内在蛋白质设计能力",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-24T13:00:00+00:00",
+      "titleEn": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "titleZh": "GPT-6 模型展现内在蛋白质设计能力",
+      "summary": "OpenAI报告GPT-6系列在蛋白质设计任务中的初步能力。",
+      "details": {
+        "overview": "OpenAI报告GPT-6系列在蛋白质设计任务中的初步能力。计算设计阶段可使用通用推理与代码，但实验室候选的序列补全和筛选仍依赖专用模型，不能据此宣称零样本端到端设计已实现。",
+        "keyPoints": [
+          "实验1由GPT-6.2提供三维设计，SolubleMPNN补序列并经其他专用模型筛选；322个minibinder中35个（10.9%）显示结合迹象。",
+          "五个测试靶点各至少有一个经该流程产生的蛋白质显示结合证据，不等于已证明治疗有效。",
+          "完整结构预测仍明显落后于专用模型ESMFold2；这些是特定任务与早期实验结果。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "4ac27f887728a959",
+      "section": "news",
+      "category": "工具动态",
+      "title": "用 Astra 搜寻遥远行星",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "date": "2026-11-24",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-24T11:00:00+00:00",
+      "titleEn": "Searching for distant planets with Astra",
+      "titleZh": "用 Astra 搜寻遥远行星",
+      "summary": "OpenAI 介绍两位天文爱好者借助 Codex 与 Astra 分析公开望远镜数据寻找系外行星迹象。",
+      "details": {
+        "overview": "OpenAI 介绍两位天文爱好者借助 Codex 与 Astra 分析公开望远镜数据寻找系外行星迹象。工程师 Kevin Bond 用 Codex 检索开普勒望远镜约10万颗恒星的观测，发现200多个信号，其中两颗星（KIC 5689121、KIC 6691030）的周期性变暗被 SETI 研究所天文学家独立搜索复现；创业者 Ethan Byrd 用 Astra 分析约1900万颗恒星数据，首轮得到49个候选，其中一个排队等待进一步分析，另两个等待提交。原文强调这些只是候选线索，确认成因可能需数月甚至数年。",
+        "keyPoints": [
+          "Bond 用 Codex 检索开普勒约10万颗恒星，标记200多个信号，含10个已知行星信号。",
+          "SETI 研究所天文学家独立搜索复现了 KIC 5689121 与 KIC 6691030 两个信号。",
+          "Byrd分析约1900万颗恒星，首轮49个候选；一个等待进一步分析，另两个等待提交，尚非确认行星。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2fede019b45e7ba8",
+      "section": "news",
+      "category": "工具动态",
+      "title": "从谱图到结构：用 Mass Spec Skills 在 Google Antigravity 中鉴定分子",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "date": "2026-11-24",
+      "source": "Google DeepMind 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-24T13:07:53+00:00",
+      "titleEn": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "titleZh": "从谱图到结构：用 Mass Spec Skills 在 Google Antigravity 中鉴定分子",
+      "summary": "Google推出Antigravity的Mass Spec Skills，把Gemini与质谱工具、数据库检索结合。",
+      "details": {
+        "overview": "Google推出Antigravity的Mass Spec Skills，把Gemini与质谱工具、数据库检索结合。评测取MoNA中Enamine REAL MS/MS的100个化合物，每谱多次尝试；作者称约97%的尝试鉴定并核对到精确分子，不能写成所有化合物层面的成功率。",
+        "keyPoints": [
+          "三种模型结合Skills后，在该评测约97%的尝试精确匹配；不能外推到未知新分子。",
+          "无联网及Skills时三模型准确率均低于4%；镜像分子及某些异构体仍需其他测量或人工判断。",
+          "Flash生成token约降至四分之一的比较基线是联网Gemini 4 Argon，并非无Skills的Flash本身。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "122ca8dbac1589b0",
+      "section": "news",
+      "category": "工具动态",
+      "title": "把 Trainium3 开上赛道：用 LTX-2.5 生成视频",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "titleZh": "把 Trainium3 开上赛道：用 LTX-2.5 生成视频",
+      "summary": "作者借助与 AWS 的合作，获得一台 trn3.48xlarge（64 个 NeuronCore）一个月的使用权，在最后五天尝试用 diffusers 在 Trainium3 上运行 Lightricks 的 LTX-2.5，同时生成视频与声音。",
+      "details": {
+        "overview": "作者借助与 AWS 的合作，获得一台 trn3.48xlarge（64 个 NeuronCore）一个月的使用权，在最后五天尝试用 diffusers 在 Trainium3 上运行 Lightricks 的 LTX-2.5，同时生成视频与声音。作者称，模型加载后，在半台机器上生成 10 秒带声片段需 22 至 23 秒，与 LTX 在线 API 宣称的 23.7 秒相当。文章详述张量并行、序列并行及主机侧优化，并演示按分镜 JSON 串联镜头、以真实机器人视频首秒续写等用法。",
+        "keyPoints": [
+          "作者称模型加载后，半台机器生成 10 秒 2048×1024 带声片段约 22 至 23 秒。",
+          "通过张量并行 4 路与序列并行 8 路，把单个片段分摊到 32 个 NeuronCore 上。",
+          "分镜以 JSON 描述，镜头可用 from/to 衔接前后帧，以保持主体与运动连续。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "9d36b322dcdc81a0",
+      "section": "news",
+      "category": "工具动态",
+      "title": "推出面向 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试仪表板",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "date": "2026-11-26",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-26T11:37:17+00:00",
+      "titleEn": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "titleZh": "推出面向 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试仪表板",
+      "summary": "llama.cpp与AMD推出本地推理基准仪表板，当前可选硬件为Radeon 8060S（gfx1151）和Radeon AI Pro R9700S（gfx1201）。",
+      "details": {
+        "overview": "llama.cpp与AMD推出本地推理基准仪表板，当前可选硬件为Radeon 8060S（gfx1151）和Radeon AI Pro R9700S（gfx1201）。Build history按所选硬件、模型及量化追踪PP512和TG128吞吐，其他页分别比较量化和上下文规模。工作流及原始数据公开。",
+        "keyPoints": [
+          "仪表板提供 PP512 与 TG128 两项测试，均以每秒 token 数衡量吞吐量。",
+          "公开的 gfx1151 和 gfx1201 工作流每周运行，使用 llama-bench 并开关 Flash Attention，每配置重复 10 次。",
+          "结果数据存于公开存储桶，可按构建、硬件、模型、量化路径获取并自行绘图。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f7cd74589e6bf61d",
+      "section": "news",
+      "category": "工具动态",
+      "title": "基于 Nemotron 3.5 Parse 的扩展：开放数据、微调与更快推理",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "date": "2026-11-26",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-26T05:05:36+00:00",
+      "titleEn": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "titleZh": "基于 Nemotron 3.5 Parse 的扩展：开放数据、微调与更快推理",
+      "summary": "英伟达团队在发布紧凑文档模型 Nemotron 3.5 Parse 后，进一步公开三个合成训练数据集（图表、表格、多语言 OCR），并给出微调配方与 DFlash2 推测解码方案。",
+      "details": {
+        "overview": "英伟达团队在发布紧凑文档模型 Nemotron 3.5 Parse 后，进一步公开三个合成训练数据集（图表、表格、多语言 OCR），并给出微调配方与 DFlash2 推测解码方案。文章称 Parse 3.5 经监督微调后再用可验证奖励强化学习（GRPO）训练，在匹配对比中循环输出从 126 页降至 29 页，总分由 66.24 升至 71.38。作者还报告在单张 H200 上 DFlash2 使吞吐量在并发 1 时提升 7.62 倍、并发 512 时提升 1.52 倍。文中致谢另有独立性能验证工作；本站未复测这些配置。",
+        "keyPoints": [
+          "开放三个合成数据集：图表 998 万例、表格 100 万例、多语言 OCR 790 万例，含图像、标注与生成文档。",
+          "训练分两阶段：先监督微调建立文档理解能力，再用 GRPO 强化学习提升准确性与完成度。",
+          "DFlash2最多预拟32个token；相对于同一Parse 3.5禁用推测解码，并发1吞吐提升7.62倍，并非相对于Parse 2.0。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0cbfd2cb1b93fd33",
+      "section": "news",
+      "category": "工具动态",
+      "title": "群体、集群与帮派：如何构建、训练和评估多智能体系统",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "date": "2026-11-26",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "titleZh": "群体、集群与帮派：如何构建、训练和评估多智能体系统",
+      "summary": "Hugging Face介绍四智能体共享Qwen3-0.6B策略的训练示例，各持私有数字、通过消息协作排序。",
+      "details": {
+        "overview": "Hugging Face介绍四智能体共享Qwen3-0.6B策略的训练示例，各持私有数字、通过消息协作排序。文章强调合作效果需在同等预算下对比，训练指标不能混同留出集表现。",
+        "keyPoints": [
+          "训练窗口更新1–5至71–75，团队成功率从6.6%至82.3%，每训练团队生成token下降37.4%。",
+          "检查点75在留出问题上解出26/32（81.25%）；未保留训练后检查点的留出token效率测量。",
+          "提供可复现TRL示例，并区分通信收益与增加尝试次数的收益。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "501a0b8729e11bb2",
+      "section": "news",
+      "category": "工具动态",
+      "title": "科学家为AI智能体划定的边界",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "date": "2026-11-26",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-25T18:52:55+00:00",
+      "titleEn": "Where scientists draw the line on AI agents",
+      "titleZh": "科学家为AI智能体划定的边界",
+      "summary": "Ai2研究人员访谈了17位自然科学、应用科学和社会科学领域的科学家，探讨在科研中负责任地开发和使用AI智能体。",
+      "details": {
+        "overview": "Ai2研究人员访谈了17位自然科学、应用科学和社会科学领域的科学家，探讨在科研中负责任地开发和使用AI智能体。文章归纳出科学信任的五个维度：验证、隐私、客观性、问责和透明，并指出科学家应参与决定智能体承担哪些任务、如何运行以及如何评估其表现。受访者对AI推动科研进步感到兴奋，但也担忧人类科学家的角色被削弱。作者强调该研究属探索性访谈，并非代表性调查或对具体智能体的实证评估，相关评测方案仍属待与科学家共同开发的提议。",
+        "keyPoints": [
+          "访谈识别出验证、隐私、客观性、问责、透明五个科学信任维度，关注点超出答案是否正确。",
+          "作者建议让科学家参与界定智能体任务范围、运行方式与评测标准，并提出参与式基准的设想。",
+          "受访者对AI加速科研与人类科学家角色存在分歧，呼吁开展AI使用培训并制定执行规范。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "5c32fcf5c7513878",
+      "section": "news",
+      "category": "工具动态",
+      "title": "基于CUGA的印度语言语音智能体",
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "date": "2026-11-25",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publishedAt": "2026-11-25T10:22:09+00:00",
+      "titleEn": "An Indic Voice Agent with CUGA",
+      "titleZh": "基于CUGA的印度语言语音智能体",
+      "summary": "IBM Research团队发布文章，介绍用开源智能体框架CUGA搭建的农场助手语音智能体。",
+      "details": {
+        "overview": "IBM Research团队发布文章，介绍用开源智能体框架CUGA搭建的农场助手语音智能体。农民用印地语、泰米尔语等本地语言口头提问，系统先转写为文本，再检索一份154页英文农业手册，用提问语言以2至4句口语作答并展示来源页；遇到无关问题会礼貌引导回农业话题。作者指出难点不在语音层，而在跨语言检索：CUGA默认英文嵌入模型会让印地语问题检索到错误段落，改用多语言嵌入模型后一份英文文档即可服务多语言。",
+        "keyPoints": [
+          "语音只是CUGA文本大脑外的两层薄封装，可先纯文本构建测试，再接入语音识别与合成。",
+          "默认英文嵌入模型导致跨语言检索失败，换用多语言嵌入模型后同一英文文档可服务各语言。",
+          "提示词要求口语化输出并去除Markdown等标记，输入检查加OFF_TOPIC前缀实现低成本护栏。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d696ecc755ff245a",
+      "section": "news",
+      "category": "工具动态",
+      "title": "在单张 RTX PRO 6000 上对 Inkling 2 Mini 推理进行爬山调优",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "date": "2026-11-25",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "titleZh": "在单张 RTX PRO 6000 上对 Inkling 2 Mini 推理进行爬山调优",
+      "summary": "作者在单张RTX PRO 6000 96GB上调优Inkling 2 Mini推理。",
+      "details": {
+        "overview": "作者在单张RTX PRO 6000 96GB上调优Inkling 2 Mini推理。结果受模型、精度、软件版本、上下文和用户并发影响，不应当作所有本地部署的统一速度。",
+        "keyPoints": [
+          "SGLang无推测解码基线单用户134–139 tok/s、八用户543–598 tok/s；vLLM+DSpark对应190.6与716 tok/s。",
+          "获胜配置使用vLLM nightly、DSpark及降低上下文与内存利用率的配置以适配96GB。",
+          "作者称贪心输出逐字节一致；249970 token附近检索3/3通过，只证明该测试长度与样例，不是所有250K以内任务。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "76a6656272fc1254",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
+      "date": "2026-11-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.2 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.2 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.2 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T16:14:14Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "8f82e3f17512ef70",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
+      "date": "2026-11-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.3 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.3 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T20:14:27Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "8c846f32a7067d05",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
+      "date": "2026-11-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.4 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.4 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T23:01:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "5bc3e1c269c7d19f",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
+      "date": "2026-11-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.5 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.5 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.5 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-25T01:11:35Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "523f86043a071785",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.6 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
+      "date": "2026-11-26",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.6 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.6 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.6 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-25T19:35:37Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "6dc8c968a0349d7a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.7 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
+      "date": "2026-11-26",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.7 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.7 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.7 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-26T04:36:47Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "eeccecd2d6f10740",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.8 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
+      "date": "2026-11-27",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.8 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.8 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.8 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-26T21:56:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "40bb2b7c036c0e75",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.9 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+      "date": "2026-11-28",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.9 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.9 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.9 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-27T16:56:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "90bff6134dbdad21",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.173.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5",
+      "date": "2026-11-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.173.0-alpha.5 测试版发布",
+      "summary": "Codex CLI 0.173.0-alpha.5 测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.173.0-alpha.5 测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "按发布页精确时间归入已发布功能更新。",
+          "官方未提供具体功能变更，不猜测能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-24T06:44:18Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
       "interest": []
     }
   ]

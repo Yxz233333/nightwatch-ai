@@ -1,0 +1,25 @@
+{
+  "id": "122ca8dbac1589b0",
+  "section": "news",
+  "category": "工具动态",
+  "title": "把 Trainium3 开上赛道：用 LTX-2.5 生成视频",
+  "url": "https://huggingface.co/blog/video-trainium3",
+  "date": "2026-11-27",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "titleZh": "把 Trainium3 开上赛道：用 LTX-2.5 生成视频",
+  "summary": "作者借助与 AWS 的合作，获得一台 trn3.48xlarge（64 个 NeuronCore）一个月的使用权，在最后五天尝试用 diffusers 在 Trainium3 上运行 Lightricks 的 LTX-2.5，同时生成视频与声音。",
+  "details": {
+    "overview": "作者借助与 AWS 的合作，获得一台 trn3.48xlarge（64 个 NeuronCore）一个月的使用权，在最后五天尝试用 diffusers 在 Trainium3 上运行 Lightricks 的 LTX-2.5，同时生成视频与声音。作者称，模型加载后，在半台机器上生成 10 秒带声片段需 22 至 23 秒，与 LTX 在线 API 宣称的 23.7 秒相当。文章详述张量并行、序列并行及主机侧优化，并演示按分镜 JSON 串联镜头、以真实机器人视频首秒续写等用法。",
+    "keyPoints": [
+      "作者称模型加载后，半台机器生成 10 秒 2048×1024 带声片段约 22 至 23 秒。",
+      "通过张量并行 4 路与序列并行 8 路，把单个片段分摊到 32 个 NeuronCore 上。",
+      "分镜以 JSON 描述，镜头可用 from/to 衔接前后帧，以保持主体与运动连续。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

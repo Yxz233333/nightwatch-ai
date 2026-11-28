@@ -1,0 +1,25 @@
+{
+  "id": "5c32fcf5c7513878",
+  "section": "news",
+  "category": "工具动态",
+  "title": "基于CUGA的印度语言语音智能体",
+  "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+  "date": "2026-11-25",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publishedAt": "2026-11-25T10:22:09+00:00",
+  "titleEn": "An Indic Voice Agent with CUGA",
+  "titleZh": "基于CUGA的印度语言语音智能体",
+  "summary": "IBM Research团队发布文章，介绍用开源智能体框架CUGA搭建的农场助手语音智能体。",
+  "details": {
+    "overview": "IBM Research团队发布文章，介绍用开源智能体框架CUGA搭建的农场助手语音智能体。农民用印地语、泰米尔语等本地语言口头提问，系统先转写为文本，再检索一份154页英文农业手册，用提问语言以2至4句口语作答并展示来源页；遇到无关问题会礼貌引导回农业话题。作者指出难点不在语音层，而在跨语言检索：CUGA默认英文嵌入模型会让印地语问题检索到错误段落，改用多语言嵌入模型后一份英文文档即可服务多语言。",
+    "keyPoints": [
+      "语音只是CUGA文本大脑外的两层薄封装，可先纯文本构建测试，再接入语音识别与合成。",
+      "默认英文嵌入模型导致跨语言检索失败，换用多语言嵌入模型后同一英文文档可服务各语言。",
+      "提示词要求口语化输出并去除Markdown等标记，输入检查加OFF_TOPIC前缀实现低成本护栏。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

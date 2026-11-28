@@ -1,0 +1,24 @@
+{
+  "id": "d696ecc755ff245a",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在单张 RTX PRO 6000 上对 Inkling 2 Mini 推理进行爬山调优",
+  "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "date": "2026-11-25",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "titleZh": "在单张 RTX PRO 6000 上对 Inkling 2 Mini 推理进行爬山调优",
+  "summary": "作者在单张RTX PRO 6000 96GB上调优Inkling 2 Mini推理。",
+  "details": {
+    "overview": "作者在单张RTX PRO 6000 96GB上调优Inkling 2 Mini推理。结果受模型、精度、软件版本、上下文和用户并发影响，不应当作所有本地部署的统一速度。",
+    "keyPoints": [
+      "SGLang无推测解码基线单用户134–139 tok/s、八用户543–598 tok/s；vLLM+DSpark对应190.6与716 tok/s。",
+      "获胜配置使用vLLM nightly、DSpark及降低上下文与内存利用率的配置以适配96GB。",
+      "作者称贪心输出逐字节一致；249970 token附近检索3/3通过，只证明该测试长度与样例，不是所有250K以内任务。"
+    ]
+  },
+  "interest": []
+}

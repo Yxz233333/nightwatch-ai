@@ -1,0 +1,25 @@
+{
+  "id": "f7cd74589e6bf61d",
+  "section": "news",
+  "category": "工具动态",
+  "title": "基于 Nemotron 3.5 Parse 的扩展：开放数据、微调与更快推理",
+  "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+  "date": "2026-11-26",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publishedAt": "2026-11-26T05:05:36+00:00",
+  "titleEn": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+  "titleZh": "基于 Nemotron 3.5 Parse 的扩展：开放数据、微调与更快推理",
+  "summary": "英伟达团队在发布紧凑文档模型 Nemotron 3.5 Parse 后，进一步公开三个合成训练数据集（图表、表格、多语言 OCR），并给出微调配方与 DFlash2 推测解码方案。",
+  "details": {
+    "overview": "英伟达团队在发布紧凑文档模型 Nemotron 3.5 Parse 后，进一步公开三个合成训练数据集（图表、表格、多语言 OCR），并给出微调配方与 DFlash2 推测解码方案。文章称 Parse 3.5 经监督微调后再用可验证奖励强化学习（GRPO）训练，在匹配对比中循环输出从 126 页降至 29 页，总分由 66.24 升至 71.38。作者还报告在单张 H200 上 DFlash2 使吞吐量在并发 1 时提升 7.62 倍、并发 512 时提升 1.52 倍。文中致谢另有独立性能验证工作；本站未复测这些配置。",
+    "keyPoints": [
+      "开放三个合成数据集：图表 998 万例、表格 100 万例、多语言 OCR 790 万例，含图像、标注与生成文档。",
+      "训练分两阶段：先监督微调建立文档理解能力，再用 GRPO 强化学习提升准确性与完成度。",
+      "DFlash2最多预拟32个token；相对于同一Parse 3.5禁用推测解码，并发1吞吐提升7.62倍，并非相对于Parse 2.0。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

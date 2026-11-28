@@ -1,0 +1,25 @@
+{
+  "id": "2fede019b45e7ba8",
+  "section": "news",
+  "category": "工具动态",
+  "title": "从谱图到结构：用 Mass Spec Skills 在 Google Antigravity 中鉴定分子",
+  "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+  "date": "2026-11-24",
+  "source": "Google DeepMind 官方博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publishedAt": "2026-11-24T13:07:53+00:00",
+  "titleEn": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+  "titleZh": "从谱图到结构：用 Mass Spec Skills 在 Google Antigravity 中鉴定分子",
+  "summary": "Google推出Antigravity的Mass Spec Skills，把Gemini与质谱工具、数据库检索结合。",
+  "details": {
+    "overview": "Google推出Antigravity的Mass Spec Skills，把Gemini与质谱工具、数据库检索结合。评测取MoNA中Enamine REAL MS/MS的100个化合物，每谱多次尝试；作者称约97%的尝试鉴定并核对到精确分子，不能写成所有化合物层面的成功率。",
+    "keyPoints": [
+      "三种模型结合Skills后，在该评测约97%的尝试精确匹配；不能外推到未知新分子。",
+      "无联网及Skills时三模型准确率均低于4%；镜像分子及某些异构体仍需其他测量或人工判断。",
+      "Flash生成token约降至四分之一的比较基线是联网Gemini 4 Argon，并非无Skills的Flash本身。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

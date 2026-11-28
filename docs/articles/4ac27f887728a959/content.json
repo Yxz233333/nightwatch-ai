@@ -1,0 +1,25 @@
+{
+  "id": "4ac27f887728a959",
+  "section": "news",
+  "category": "工具动态",
+  "title": "用 Astra 搜寻遥远行星",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "date": "2026-11-24",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publishedAt": "2026-11-24T11:00:00+00:00",
+  "titleEn": "Searching for distant planets with Astra",
+  "titleZh": "用 Astra 搜寻遥远行星",
+  "summary": "OpenAI 介绍两位天文爱好者借助 Codex 与 Astra 分析公开望远镜数据寻找系外行星迹象。",
+  "details": {
+    "overview": "OpenAI 介绍两位天文爱好者借助 Codex 与 Astra 分析公开望远镜数据寻找系外行星迹象。工程师 Kevin Bond 用 Codex 检索开普勒望远镜约10万颗恒星的观测，发现200多个信号，其中两颗星（KIC 5689121、KIC 6691030）的周期性变暗被 SETI 研究所天文学家独立搜索复现；创业者 Ethan Byrd 用 Astra 分析约1900万颗恒星数据，首轮得到49个候选，其中一个排队等待进一步分析，另两个等待提交。原文强调这些只是候选线索，确认成因可能需数月甚至数年。",
+    "keyPoints": [
+      "Bond 用 Codex 检索开普勒约10万颗恒星，标记200多个信号，含10个已知行星信号。",
+      "SETI 研究所天文学家独立搜索复现了 KIC 5689121 与 KIC 6691030 两个信号。",
+      "Byrd分析约1900万颗恒星，首轮49个候选；一个等待进一步分析，另两个等待提交，尚非确认行星。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "0cbfd2cb1b93fd33",
+  "section": "news",
+  "category": "工具动态",
+  "title": "群体、集群与帮派：如何构建、训练和评估多智能体系统",
+  "url": "https://huggingface.co/blog/training-swarms",
+  "date": "2026-11-26",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；评测条件、验证范围及部署要求见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+  "titleZh": "群体、集群与帮派：如何构建、训练和评估多智能体系统",
+  "summary": "Hugging Face介绍四智能体共享Qwen3-0.6B策略的训练示例，各持私有数字、通过消息协作排序。",
+  "details": {
+    "overview": "Hugging Face介绍四智能体共享Qwen3-0.6B策略的训练示例，各持私有数字、通过消息协作排序。文章强调合作效果需在同等预算下对比，训练指标不能混同留出集表现。",
+    "keyPoints": [
+      "训练窗口更新1–5至71–75，团队成功率从6.6%至82.3%，每训练团队生成token下降37.4%。",
+      "检查点75在留出问题上解出26/32（81.25%）；未保留训练后检查点的留出token效率测量。",
+      "提供可复现TRL示例，并区分通信收益与增加尝试次数的收益。"
+    ]
+  },
+  "interest": []
+}
