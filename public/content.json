@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T21:33:13+08:00",
+  "updatedAt": "2026-11-29T07:59:06+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-11-28",
+    "requestedThrough": "2026-11-29",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -166,32 +166,28 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-11-28T21:33:13+08:00",
+    "lastCheckedAt": "2026-11-29T07:59:06+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-11-28T21:33:13+08:00",
-      "addedArticles": 19,
-      "addedHistoricalArticles": 16,
+      "checkedAt": "2026-11-29T07:59:06+08:00",
+      "addedArticles": 0,
+      "addedHistoricalArticles": 0,
       "recommendationsAdded": 0,
       "checks": [
         {
-          "source": "ChatGPT / Learn",
-          "result": "最新可读Chat更新仍为11月23日、Learn为已归档0.172.0及桌面记录；不把页面刷新当新发布。"
-        },
-        {
-          "source": "Codex GitHub",
-          "result": "补入此前因未来时间戳暂缓的9个alpha，保留精确发布页时间；正文仅版本号，不猜测变更。"
+          "source": "ChatGPT / Learn / Codex",
+          "result": "Help最新可读仍11月23日Chat GPT-6.2，Learn仍0.172.0与已归档桌面记录；最新GitHub Atom各版本均已收录，无重复新建。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍为7d4a8770643439016a70f23a4524d0ebacc78900，与11月24日730篇仓库手稿相同；全库733篇论文及旧ID保留。"
+          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿和全库733篇论文保留；未发现目录变化。"
         },
         {
-          "source": "OpenAI / DeepMind / Hugging Face",
-          "result": "补入此前暂缓的蛋白质、天文候选、质谱技能与7篇HF原稿，独立审校实验筛选流程、候选状态、每次尝试口径、训练/留出及推理基线。历史不补今日推荐。"
+          "source": "OpenAI / Anthropic / Google / DeepMind / HF / NVIDIA",
+          "result": "重新获取官方RSS、Anthropic及Google AI索引去重；2026年缺失RSS仅Businesses旧公告，已有对应内容不重复。没有合格24小时资讯，不用历史内容补位。"
         },
         {
-          "source": "Anthropic / Google / NVIDIA / Microsoft / Meta / DeepSeek",
-          "result": "刷新官方索引与RSS比对；Anthropic最新可读公告11月20日、Research11月16日、Meta首页7月27日、DeepSeek11月13日均已归档，未知分页不声称完整。"
+          "source": "Microsoft / Meta / DeepSeek",
+          "result": "核查可读页面最新分别Research11月16日、Meta首页7月27日、DeepSeek11月13日，既有内容保留；不把索引未列出等同全站无更新。"
         }
       ],
       "partialSources": [
@@ -201,17 +197,17 @@
         },
         {
           "url": "https://www.minimax.io/news",
-          "result": "仅导航和页脚，无日期列表。"
+          "result": "仅导航及页脚，无带日期新闻列表。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403，Research另核验，其他企业频道不完整。"
+          "result": "HTTP403；Research另核查，企业其他频道不完整。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史、原文及稳定ID，不宣称全网穷尽。",
-        "此前因发布时间晚于采集时刻暂缓的条目现按真实日期入档，不以当前日期改写。",
-        "仅日期及未核实小时的旧消息不进入24小时推荐。"
+        "保留2025-09-01起历史及全部稳定ID，不宣称全网穷尽。",
+        "今日未新增条目；所有文章、日期、来源及详情保持不变。",
+        "Meta分页、微软其他企业频道、中文厂商完整历史仍有缺口。"
       ]
     }
   },
