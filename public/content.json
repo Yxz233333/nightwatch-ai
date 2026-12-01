@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T07:59:06+08:00",
+  "updatedAt": "2026-12-01T08:04:59+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-11-29",
+    "requestedThrough": "2026-12-01",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1222,
+      "Codex GitHub Releases": 1223,
       "NVIDIA 官方博客": 369,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
@@ -78,17 +78,22 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 8,
-      "Hugging Face 原作者博客": 8,
-      "OpenAI 官方法务指南": 1
+      "OpenAI 官方发布": 11,
+      "Hugging Face 原作者博客": 13,
+      "OpenAI 官方法务指南": 1,
+      "Microsoft Research 官方研究博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4275,
+    "total": 4285,
     "byMonth": {
+      "2026-12": {
+        "news": 2,
+        "codex": 1
+      },
       "2026-11": {
         "codex": 76,
         "chatgpt": 19,
-        "news": 172,
+        "news": 179,
         "papers": 9
       },
       "2026-10": {
@@ -166,28 +171,32 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-11-29T07:59:06+08:00",
+    "lastCheckedAt": "2026-12-01T08:04:59+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-11-29T07:59:06+08:00",
-      "addedArticles": 0,
+      "checkedAt": "2026-12-01T08:04:59+08:00",
+      "addedArticles": 10,
       "addedHistoricalArticles": 0,
-      "recommendationsAdded": 0,
+      "recommendationsAdded": 6,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "Help最新可读仍11月23日Chat GPT-6.2，Learn仍0.172.0与已归档桌面记录；最新GitHub Atom各版本均已收录，无重复新建。"
+          "result": "Help最新仍11月23日Chat更新；Learn仍已归档0.172.0及桌面记录。新增CLI alpha.10，精确发布页时间，正文仅版本号。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿和全库733篇论文保留；未发现目录变化。"
+          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文完整保留。"
         },
         {
-          "source": "OpenAI / Anthropic / Google / DeepMind / HF / NVIDIA",
-          "result": "重新获取官方RSS、Anthropic及Google AI索引去重；2026年缺失RSS仅Businesses旧公告，已有对应内容不重复。没有合格24小时资讯，不用历史内容补位。"
+          "source": "OpenAI / Hugging Face",
+          "result": "归档3篇原始公告和5篇HF原稿，独立审校治理倡议、模型、评测口径与token价格。未把倡议当已实施规则，未泛化单一价格案例。"
         },
         {
-          "source": "Microsoft / Meta / DeepSeek",
-          "result": "核查可读页面最新分别Research11月16日、Meta首页7月27日、DeepSeek11月13日，既有内容保留；不把索引未列出等同全站无更新。"
+          "source": "Microsoft",
+          "result": "新研究正文直接访问超时/403，后经官方域搜索索引取得全文，核查Llama3.2-3B、TOFU、ASR与小规模人工审查限制，不外推全部模型。"
+        },
+        {
+          "source": "Anthropic / Google / DeepMind / NVIDIA / Meta / DeepSeek",
+          "result": "刷新官方RSS及可读索引去重；未知分页不作完整覆盖保证。11月30日按用户要求跳过，本次是12月1日正常核查并依真实日期归档。"
         }
       ],
       "partialSources": [
@@ -201,13 +210,13 @@
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403；Research另核查，企业其他频道不完整。"
+          "result": "HTTP403，Research单文通过官方索引回退核实，其他企业频道不完整。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史及全部稳定ID，不宣称全网穷尽。",
-        "今日未新增条目；所有文章、日期、来源及详情保持不变。",
-        "Meta分页、微软其他企业频道、中文厂商完整历史仍有缺口。"
+        "保留2025-09-01起历史、原文及稳定ID，不宣称穷尽全网。",
+        "只以真实发布时刻判定滚动24小时；未知小时不猜写。",
+        "Meta分页、微软其他企业频道和中文厂商完整历史仍有缺口。"
       ]
     }
   },
@@ -100009,6 +100018,255 @@
       "publishedAt": "2026-11-24T06:44:18Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "8aef22d841cc07ea",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Netomi 为企业解锁智能体化网络",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Netomi unlocks the agentic web for the enterprise",
+      "titleZh": "Netomi 为企业解锁智能体化网络",
+      "summary": "OpenAI 发布企业案例，介绍初创公司 Netomi 基于 OpenAI 模型构建 Agentic Digital Experience（ADX）Studio，让品牌网站和 App 在客户浏览时实时调整内容、布局与推荐。",
+      "details": {
+        "overview": "OpenAI 发布企业案例，介绍初创公司 Netomi 基于 OpenAI 模型构建 Agentic Digital Experience（ADX）Studio，让品牌网站和 App 在客户浏览时实时调整内容、布局与推荐。稿件称其结合流式智能体架构、图结构数字世界模型和预推理三项技术，并可用 GPT-Live 支持页面内语音交互。该材料属厂商合作宣传，未给出独立评测或部署数据。",
+        "keyPoints": [
+          "Netomi 称 ADX Studio 可在客户访问中结合购买历史、停留时长等信号实时调整体验。",
+          "三项技术为流式智能体架构、图结构数字世界模型和预推理，用于在网页延迟与成本约束下推理。",
+          "借助 GPT-Live 与 Intelligent UI，可在品牌数字体验内提供语音交流和页面内交互元素。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7a7a64b941fb70d6",
+      "section": "news",
+      "category": "工具动态",
+      "title": "人类必须继续掌控未来",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "People must remain in control of the future",
+      "titleZh": "人类必须继续掌控未来",
+      "summary": "这是OpenAI公司博客文章，由Sam Altman、Greg Brockman等署名，阐述其对超级智能发展的立场。",
+      "details": {
+        "overview": "这是OpenAI公司博客文章，由Sam Altman、Greg Brockman等署名，阐述其对超级智能发展的立场。文章提出应以最大化人类赋能为核心，从商业、国家与人类三个视角看待AI发展，并主张建立共同标准：一是对超级智能相对人类的智能水平设置可演进的限制，二是跨越能力阈值需证明具备充分防护措施。文中称困惑度是当前最接近模型智力的近似指标，可作为能力阈值标准的依据，并提到曾暂停最强模型的训练与评估以开展安全与安保工作。",
+        "keyPoints": [
+          "文章主张相对人类智能的限制，可随安全、安保和对齐技术信心提升及人类能力增长而演进；不是已经达成的行业统一规则。",
+          "主张跨越能力阈值须证明防护措施到位，并称困惑度是当前最接近模型智力的近似指标。",
+          "称9月曾暂停最强模型的训练与评估以开展安全与安保工作，付出实际竞争代价。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3cd18ba10e774b24",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Smart Biz iT 借助 dots 为小企业打造网络安全教练",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "date": "2026-11-30",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "titleZh": "Smart Biz iT 借助 dots 为小企业打造网络安全教练",
+      "summary": "这篇 OpenAI 客户案例介绍底特律公司 Smart Biz iT：创始人 Shawn Thornton 一边经营安全服务业务，一边开发网络安全教练产品 SecuriNav。",
+      "details": {
+        "overview": "这篇 OpenAI 客户案例介绍底特律公司 Smart Biz iT：创始人 Shawn Thornton 一边经营安全服务业务，一边开发网络安全教练产品 SecuriNav。他把名为 Alfred 的 dot 当作“幕僚长”，用来筛选请求、安排日程、跟踪后续事项并协调产品开发。文中举例称，Alfred 在内部安全审查中汇总可核实内容与待人工确认项，并在 SecuriNav 上线前发现支付流程默认客户已有账号的问题。作者借此说明小团队如何用 ChatGPT 与 dots 推进产品测试版。",
+        "keyPoints": [
+          "Shawn 用名为 Alfred 的 dot 筛选请求、安排日程并跟踪后续事项，决策仍由本人做出。",
+          "Alfred 在 SecuriNav 上线前发现支付流程默认客户已有账号，使团队得以先行修复。",
+          "团队用 ChatGPT 处理安全架构、控制与证据审查、故障排查和修复规划等客户工作。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "594dd554aa843f33",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Hugging Face 开源生态现状：2026 年秋季",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "date": "2026-12-01",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T22:15:02+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "State of Open Source on Hugging Face: Fall 2026",
+      "titleZh": "Hugging Face 开源生态现状：2026 年秋季",
+      "summary": "这是 Hugging Face 团队发布的 2026 年秋季开源生态观察，梳理平台社区活动与站外相关动态。",
+      "details": {
+        "overview": "这是 Hugging Face 团队发布的 2026 年秋季开源生态观察，梳理平台社区活动与站外相关动态。文章称 Hub 已托管超三百万个公开模型、一百万数据集和一百五十万 Spaces；Qwen3.8-27B 首月获逾 1.3 万点赞，为历来最快；当前平台最受点赞的开放模型多数来自中国实验室。文章还比较开源与专有模型在编程、智能体及科研评测上的差距与成本，并涉及数据集、机器人、主权 AI、评测与科学数据等趋势。",
+        "keyPoints": [
+          "文章称 Hub 现有超三百万公开模型、一百万数据集、一百五十万 Spaces，十个月约增两百万仓库。",
+          "Qwen3.8-27B 首月获逾 1.3 万点赞，三个月超 1.8 万，被称为历来最快。",
+          "文中GLM-5.2与Claude Fable 5的Design Arena单轮HTML设计示例，输出token标价为每百万4.40对50美元；不能泛化所有开源与专有模型成本。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "9f6fa1efdde4ff2c",
+      "section": "news",
+      "category": "工具动态",
+      "title": "OlMicro 发布：开放构建的小型高效混合模型",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "2026-12-01",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T16:17:39+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "titleZh": "OlMicro 发布：开放构建的小型高效混合模型",
+      "summary": "Ai2 发布 Olmicro 系列五个完全开放的基础语言模型，参数从 2.75 亿到 27 亿，面向研究与实验，可在有限算力下研究并改造现代语言模型。",
+      "details": {
+        "overview": "Ai2 发布 Olmicro 系列五个完全开放的基础语言模型，参数从 2.75 亿到 27 亿，面向研究与实验，可在有限算力下研究并改造现代语言模型。作者称五个模型采用同一三阶段训练配方，支持最长 64K 上下文，并公开全部模型、中间检查点、训练数据、代码与评测结果。最大模型 Olmicro 2.7B 在 OlmoBaseEval 上平均 56.5，与 SmolLM3 3B 的 56.7 大致相当，但训练 token 数不到其一半。",
+        "keyPoints": [
+          "五个模型共享混合架构：80% 循环 Gated DeltaNet 层加 20% 全注意力层。",
+          "共发布 1,707 个中间检查点，便于研究能力涌现与对比训练方法。",
+          "对基础模型直接做 400 步强化学习，五个规模的 MATH-500 准确率至少翻倍。",
+          "64K为模型支持长度；文中跨模型长上下文对比使用32768 token。强化学习训练提示池与过滤设置随规模有差异。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "f23c4a6b83c0d6bb",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "2026-11-30",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T15:10:01+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "titleZh": "Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型",
+      "summary": "IBM Docling 团队发布 Granite Docling V2，包含 2B 与 500M 两个紧凑开源视觉语言模型，可将整页文档一步转换为结构化文档，保留标题、段落、表格、公式、图片的类型、页面位置与阅读顺序。",
+      "details": {
+        "overview": "IBM Docling 团队发布 Granite Docling V2，包含 2B 与 500M 两个紧凑开源视觉语言模型，可将整页文档一步转换为结构化文档，保留标题、段落、表格、公式、图片的类型、页面位置与阅读顺序。官方称 2B 模型在文中十项文档转换基准比较中准确率最高，500M 模型准确率接近，单 GPU 上达每秒 18.49 页。两模型输出 DocLang 格式，可经 Docling 转为 Markdown、HTML 或 JSON，面向检索、RAG 与智能体场景。",
+        "keyPoints": [
+          "在原文比较范围内，2B模型准确率最高；500M较接近，原文报告单GPU每秒18.49页，实际速度依配置。",
+          "输出采用 DocLang 开放格式，保留元素类型、页面位置与阅读顺序",
+          "Apache 2.0 开源，支持 Transformers、vLLM、MLX-VLM 与 Docling"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "e691756ce9965c14",
+      "section": "news",
+      "category": "工具动态",
+      "title": "AutoFA：面向定向AI改进的失败分析工具",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "date": "2026-11-30",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T13:56:10+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "AutoFA: Towards Targeted AI Improvement",
+      "titleZh": "AutoFA：面向定向AI改进的失败分析工具",
+      "summary": "NVIDIA发布开源工具AutoFA，用于分析AI模型评测中的失败原因。",
+      "details": {
+        "overview": "NVIDIA发布开源工具AutoFA，用于分析AI模型评测中的失败原因。文章指出，评测分数只能说明模型失败频率，无法解释失败机制。AutoFA采用两条路径：一是用既有分类法自上而下给每次失败标注主因并指明责任方（模型、评测框架或任务与评分器）；二是自下而上自动发现未知失败模式，将其实现为可复用的Python检测器。作者以图表问答和编码智能体为例说明失败模式，并称在四个视觉基准的4110次失败上，AutoFA发现的优质失败模式数量多于一次性基线智能体。",
+        "keyPoints": [
+          "AutoFA通过分类法归因与自下而上发现两条路径分析评测失败，检测器以代码形式可跨运行复用。",
+          "四个视觉基准分别运行时优质模式合计31对1；合并四基准运行则为7对0，不能混用两种口径。",
+          "分类法v1新增13项包含模型误读、推理分类及两个评分器故障，并非全部都是模型错误。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "ce78df2d25361694",
+      "section": "news",
+      "category": "工具动态",
+      "title": "边缘 AI 探索：离线翻译与 Arm 模型部署",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "date": "2026-11-30",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+      "publishedAt": "2026-11-30T11:16:32+00:00",
+      "recommendedOn": "2026-12-01",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Edge AI in wonderland",
+      "titleZh": "边缘 AI 探索：离线翻译与 Arm 模型部署",
+      "summary": "Arm 工程师 Gian Marco Iodice 在 Arm Create 深圳活动上分享边缘 AI 进展，并演示了完全离线的实时翻译应用。",
+      "details": {
+        "overview": "Arm 工程师 Gian Marco Iodice 在 Arm Create 深圳活动上分享边缘 AI 进展，并演示了完全离线的实时翻译应用。该应用由四个专用模型串联：Silero VAD 检测说话起止，Parakeet TDT 0.6B 将语音转为文字并支持25种欧洲语言并自动检测所说语种，Hy-MT2 1.8B 经 2-bit 量化后以约 600 MB 内存完成 33 种语言互译，最后由 Qwen3-TTS 或 Phonon-31M 合成语音。作者还提到可复用这些模型构建带翻译的电子书阅读器，并介绍 Arm AI Portal 上数百个已针对 Arm 优化的模型。",
+        "keyPoints": [
+          "实时翻译流水线由 VAD、语音转文字、翻译语言模型和 TTS 四个专用模型串联组成。",
+          "Hy-MT2 1.8B 采用 2-bit 量化，权重存储较 32 位减少 16 倍，内存约 600 MB。",
+          "Qwen3-TTS 0.6B 在三星 Galaxy S26 单核 SME2 上延迟约 240 ms；Phonon-31M 在树莓派 5 上约 128 ms。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3abb0bf417e64dd6",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.10 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+      "date": "2026-12-01",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.10 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.10 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.10 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供详细说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-11-30T23:02:56Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "e0d6c12143d1be5b",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "微软研究：模型是真正遗忘，还是把知识隐藏了？",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "date": "2026-11-30",
+      "source": "Microsoft Research 官方研究博客",
+      "recommended": false,
+      "titleZh": "微软研究：模型是真正遗忘，还是把知识隐藏了？",
+      "summary": "微软与马萨诸塞大学阿默斯特分校研究模型遗忘的评估漏洞：在Llama-3.2-3B-Instruct与TOFU虚构人物数据的受控设置下，标准遗忘成绩较高仍可能被策略性提示恢复目标信息，不能把常规基准通过等同知识彻底擦除。",
+      "details": {
+        "overview": "微软与马萨诸塞大学阿默斯特分校研究模型遗忘的评估漏洞：在Llama-3.2-3B-Instruct与TOFU虚构人物数据的受控设置下，标准遗忘成绩较高仍可能被策略性提示恢复目标信息，不能把常规基准通过等同知识彻底擦除。",
+        "keyPoints": [
+          "统一比较六种遗忘方法，再对微调方法开展攻击；40个目标问题、八种攻击套件平均ASR为72.8%–84.3%，未遗忘基线为87.5%。",
+          "ASR按裁判泄漏分数大于0.2计成功；人工复核仅十例，七例一致，说明自动裁判并非完美。",
+          "结果限3B模型、合成人物与1%遗忘拆分，尚需更多规模和真实删除场景验证；建议结合干净问题与对抗压力测试。"
+        ]
+      },
+      "status": "受控研究；原文经官方搜索索引全文回退读取，结论受模型与合成数据范围限制。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
 }
