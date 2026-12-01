@@ -1,0 +1,23 @@
+{
+  "id": "e0d6c12143d1be5b",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "微软研究：模型是真正遗忘，还是把知识隐藏了？",
+  "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "date": "2026-11-30",
+  "source": "Microsoft Research 官方研究博客",
+  "recommended": false,
+  "titleZh": "微软研究：模型是真正遗忘，还是把知识隐藏了？",
+  "summary": "微软与马萨诸塞大学阿默斯特分校研究模型遗忘的评估漏洞：在Llama-3.2-3B-Instruct与TOFU虚构人物数据的受控设置下，标准遗忘成绩较高仍可能被策略性提示恢复目标信息，不能把常规基准通过等同知识彻底擦除。",
+  "details": {
+    "overview": "微软与马萨诸塞大学阿默斯特分校研究模型遗忘的评估漏洞：在Llama-3.2-3B-Instruct与TOFU虚构人物数据的受控设置下，标准遗忘成绩较高仍可能被策略性提示恢复目标信息，不能把常规基准通过等同知识彻底擦除。",
+    "keyPoints": [
+      "统一比较六种遗忘方法，再对微调方法开展攻击；40个目标问题、八种攻击套件平均ASR为72.8%–84.3%，未遗忘基线为87.5%。",
+      "ASR按裁判泄漏分数大于0.2计成功；人工复核仅十例，七例一致，说明自动裁判并非完美。",
+      "结果限3B模型、合成人物与1%遗忘拆分，尚需更多规模和真实删除场景验证；建议结合干净问题与对抗压力测试。"
+    ]
+  },
+  "status": "受控研究；原文经官方搜索索引全文回退读取，结论受模型与合成数据范围限制。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

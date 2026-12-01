@@ -1,0 +1,27 @@
+{
+  "id": "ce78df2d25361694",
+  "section": "news",
+  "category": "工具动态",
+  "title": "边缘 AI 探索：离线翻译与 Arm 模型部署",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "date": "2026-11-30",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+  "publishedAt": "2026-11-30T11:16:32+00:00",
+  "recommendedOn": "2026-12-01",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Edge AI in wonderland",
+  "titleZh": "边缘 AI 探索：离线翻译与 Arm 模型部署",
+  "summary": "Arm 工程师 Gian Marco Iodice 在 Arm Create 深圳活动上分享边缘 AI 进展，并演示了完全离线的实时翻译应用。",
+  "details": {
+    "overview": "Arm 工程师 Gian Marco Iodice 在 Arm Create 深圳活动上分享边缘 AI 进展，并演示了完全离线的实时翻译应用。该应用由四个专用模型串联：Silero VAD 检测说话起止，Parakeet TDT 0.6B 将语音转为文字并支持25种欧洲语言并自动检测所说语种，Hy-MT2 1.8B 经 2-bit 量化后以约 600 MB 内存完成 33 种语言互译，最后由 Qwen3-TTS 或 Phonon-31M 合成语音。作者还提到可复用这些模型构建带翻译的电子书阅读器，并介绍 Arm AI Portal 上数百个已针对 Arm 优化的模型。",
+    "keyPoints": [
+      "实时翻译流水线由 VAD、语音转文字、翻译语言模型和 TTS 四个专用模型串联组成。",
+      "Hy-MT2 1.8B 采用 2-bit 量化，权重存储较 32 位减少 16 倍，内存约 600 MB。",
+      "Qwen3-TTS 0.6B 在三星 Galaxy S26 单核 SME2 上延迟约 240 ms；Phonon-31M 在树莓派 5 上约 128 ms。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

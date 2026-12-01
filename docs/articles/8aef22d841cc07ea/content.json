@@ -1,0 +1,27 @@
+{
+  "id": "8aef22d841cc07ea",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Netomi 为企业解锁智能体化网络",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "date": "2026-11-30",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；范围、评测条件及部署要求见详情。",
+  "publishedAt": "2026-11-30T08:00:00+00:00",
+  "recommendedOn": "2026-12-01",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Netomi unlocks the agentic web for the enterprise",
+  "titleZh": "Netomi 为企业解锁智能体化网络",
+  "summary": "OpenAI 发布企业案例，介绍初创公司 Netomi 基于 OpenAI 模型构建 Agentic Digital Experience（ADX）Studio，让品牌网站和 App 在客户浏览时实时调整内容、布局与推荐。",
+  "details": {
+    "overview": "OpenAI 发布企业案例，介绍初创公司 Netomi 基于 OpenAI 模型构建 Agentic Digital Experience（ADX）Studio，让品牌网站和 App 在客户浏览时实时调整内容、布局与推荐。稿件称其结合流式智能体架构、图结构数字世界模型和预推理三项技术，并可用 GPT-Live 支持页面内语音交互。该材料属厂商合作宣传，未给出独立评测或部署数据。",
+    "keyPoints": [
+      "Netomi 称 ADX Studio 可在客户访问中结合购买历史、停留时长等信号实时调整体验。",
+      "三项技术为流式智能体架构、图结构数字世界模型和预推理，用于在网页延迟与成本约束下推理。",
+      "借助 GPT-Live 与 Intelligent UI，可在品牌数字体验内提供语音交流和页面内交互元素。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
