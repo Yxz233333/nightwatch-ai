@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T08:04:59+08:00",
+  "updatedAt": "2026-12-02T08:00:45+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-01",
+    "requestedThrough": "2026-12-02",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,14 +45,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1223,
-      "NVIDIA 官方博客": 369,
+      "Codex GitHub Releases": 1231,
+      "NVIDIA 官方博客": 382,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 222,
+      "ChatGPT 官方发布说明": 225,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -62,7 +62,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 12,
+      "Google DeepMind 官方博客": 14,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 4,
       "ChatGPT Learn 官方变更日志": 11,
@@ -78,21 +78,22 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 11,
-      "Hugging Face 原作者博客": 13,
+      "OpenAI 官方发布": 12,
+      "Hugging Face 原作者博客": 15,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4285,
+    "total": 4314,
     "byMonth": {
       "2026-12": {
-        "news": 2,
-        "codex": 1
+        "news": 20,
+        "codex": 9,
+        "chatgpt": 2
       },
       "2026-11": {
         "codex": 76,
-        "chatgpt": 19,
+        "chatgpt": 20,
         "news": 179,
         "papers": 9
       },
@@ -171,32 +172,32 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-01T08:04:59+08:00",
+    "lastCheckedAt": "2026-12-02T08:00:45+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-01T08:04:59+08:00",
-      "addedArticles": 10,
-      "addedHistoricalArticles": 0,
-      "recommendationsAdded": 6,
+      "checkedAt": "2026-12-02T08:00:45+08:00",
+      "addedArticles": 29,
+      "addedHistoricalArticles": 1,
+      "recommendationsAdded": 18,
       "checks": [
         {
-          "source": "ChatGPT / Learn / Codex",
-          "result": "Help最新仍11月23日Chat更新；Learn仍已归档0.172.0及桌面记录。新增CLI alpha.10，精确发布页时间，正文仅版本号。"
+          "source": "ChatGPT / Learn",
+          "result": "新增12月1日电影场次、礼品卡与11月30日现场活动搜索；逐项保留美国地区、套餐排除、逐步推出及外站购票条件。Learn客户端记录已归档。"
+        },
+        {
+          "source": "Codex GitHub",
+          "result": "新增8个已发布alpha版本，逐页核实精确时间；正文仅版本号，不猜测功能。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文完整保留。"
+          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文、原文摘要、ID保留。"
         },
         {
-          "source": "OpenAI / Hugging Face",
-          "result": "归档3篇原始公告和5篇HF原稿，独立审校治理倡议、模型、评测口径与token价格。未把倡议当已实施规则，未泛化单一价格案例。"
+          "source": "OpenAI / Google / DeepMind / HF / NVIDIA",
+          "result": "补18篇一手原稿。经独立辅助审校后逐项修订CellGemma实验室范围、VAKRA样本口径、模型计划、Beta、仿真基线及机器人指标，不把计划写成已部署或早期研究写成治疗获批。"
         },
         {
-          "source": "Microsoft",
-          "result": "新研究正文直接访问超时/403，后经官方域搜索索引取得全文，核查Llama3.2-3B、TOFU、ASR与小规模人工审查限制，不外推全部模型。"
-        },
-        {
-          "source": "Anthropic / Google / DeepMind / NVIDIA / Meta / DeepSeek",
-          "result": "刷新官方RSS及可读索引去重；未知分页不作完整覆盖保证。11月30日按用户要求跳过，本次是12月1日正常核查并依真实日期归档。"
+          "source": "Anthropic / Microsoft / Meta / DeepSeek",
+          "result": "刷新官方索引；Microsoft最新11月30日研究已收录，Meta首页最新7月27日、DeepSeek11月13日已归档。未知分页不声称完整。"
         }
       ],
       "partialSources": [
@@ -206,17 +207,17 @@
         },
         {
           "url": "https://www.minimax.io/news",
-          "result": "仅导航及页脚，无带日期新闻列表。"
+          "result": "仅导航页脚，无日期列表。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403，Research单文通过官方索引回退核实，其他企业频道不完整。"
+          "result": "HTTP403；Research另核查，其他企业频道不完整。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史、原文及稳定ID，不宣称穷尽全网。",
-        "只以真实发布时刻判定滚动24小时；未知小时不猜写。",
-        "Meta分页、微软其他企业频道和中文厂商完整历史仍有缺口。"
+        "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
+        "滚动24小时推荐按精确发布时间；日期未详到小时的旧内容不补位。",
+        "Meta分页、微软其他企业频道与中文厂商历史仍有缺口。"
       ]
     }
   },
@@ -100267,6 +100268,705 @@
       },
       "status": "受控研究；原文经官方搜索索引全文回退读取，结论受模型与合成数据范围限制。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "1394949306aebaf5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "OpenAI与AWS在re:Invent上扩大合作",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-02",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T16:30:00+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "OpenAI and AWS expand partnership at re:Invent",
+      "titleZh": "OpenAI与AWS在re:Invent上扩大合作",
+      "summary": "OpenAI与AWS在re:Invent介绍扩大合作，包括Amazon Bedrock、Daybreak额度与联合工程项目。",
+      "details": {
+        "overview": "OpenAI与AWS在re:Invent介绍扩大合作，包括Amazon Bedrock、Daybreak额度与联合工程项目。客户额度有行业、资格和模型条件。",
+        "keyPoints": [
+          "双方称OpenAI模型在Bedrock运行不到六个月期间增长快于其他提供商；属发布方业务表述。",
+          "OpenAI出资的AWS credits总额最高2500万美元，面向关键服务行业符合资格的AWS客户；每家可获5万美元用于Bedrock上符合条件的Daybreak模型。",
+          "联合前置部署工程项目将工程师带入客户自己的环境，具体参加资格与实施以原文为准。"
+        ]
+      }
+    },
+    {
+      "id": "2449a349faa9fbb7",
+      "section": "news",
+      "category": "工具动态",
+      "title": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-02",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T17:01:46+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "titleZh": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "summary": "Google介绍CellGemma预测细胞干预反应的研究。",
+      "details": {
+        "overview": "Google介绍CellGemma预测细胞干预反应的研究。实验室合作检验低或检测不到GPNMB表达的甲状腺癌细胞系，不是临床疗效或普遍耐药肿瘤治愈结果。",
+        "keyPoints": [
+          "在本研究比较范围内，CellGemma在全部32项评测超过群体平均基线；不能外推所有生物任务。",
+          "研究伙伴测试模型推荐药物，提高细胞系GPNMB表达以利CAR T识别；仍为实验室研究。",
+          "Apache 2.0模型可在现代工作站GPU本地使用；患者肿瘤数据中的真实治疗记录是预测输入类别，不等于系统已进入临床治疗。"
+        ]
+      }
+    },
+    {
+      "id": "92c705167739dab4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "借助 Google Antigravity 实现精准科学数据整理与引文核验",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-02",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T16:58:29+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "titleZh": "借助 Google Antigravity 实现精准科学数据整理与引文核验",
+      "summary": "Google 在智能体科学工作台 Antigravity 中推出科学文献插件的新定制功能：Dataset Curator 可从 PDF、图表和补充材料中提取定量与定性数据，并把每个数据点链接回原文出处；Citation Checker 则对照 CrossRef、OpenAlex 等数据库核查参考文献是否存在，并判断被引文献是否在逻辑上支持正文中的论断。",
+      "details": {
+        "overview": "Google 在智能体科学工作台 Antigravity 中推出科学文献插件的新定制功能：Dataset Curator 可从 PDF、图表和补充材料中提取定量与定性数据，并把每个数据点链接回原文出处；Citation Checker 则对照 CrossRef、OpenAlex 等数据库核查参考文献是否存在，并判断被引文献是否在逻辑上支持正文中的论断。配套的 Paper Finder 负责以尊重速率限制的方式检索开放获取全文。作者称这些工具旨在减少人工翻查文献的时间，并强调结果需由研究者结合原始证据复核。",
+        "keyPoints": [
+          "Dataset Curator 跨 PDF、图表与补充材料提取数据，并标注逐字原文与页码坐标以便溯源。",
+          "Citation Checker 分两层审计：先核查文献条目是否存在，再判断被引全文是否支持对应论断。",
+          "Paper Finder 以脚本化流程检索开放获取全文，遇付费墙时提示用户而不强行访问。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "bc9b2a56162d85cd",
+      "section": "news",
+      "category": "工具动态",
+      "title": "推出 DR Tulu 2：一个在多样模拟环境中训练的开放深度研究智能体",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T15:56:55+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "titleZh": "推出 DR Tulu 2：一个在多样模拟环境中训练的开放深度研究智能体",
+      "summary": "Ai2发布DR Tulu 2开放深度研究智能体，并介绍以模拟环境训练的DR-Anything方法。",
+      "details": {
+        "overview": "Ai2发布DR Tulu 2开放深度研究智能体，并介绍以模拟环境训练的DR-Anything方法。基准表现与模拟到现实结论均限原文实验条件。",
+        "keyPoints": [
+          "DR-Tulu2-4B在十个所测基准中的九个领先开放DR智能体；例外BrowseComp-Plus上Tongyi高0.5分（53.6对53.1）。",
+          "同训练问题、200次更新的三个基准比较中，模拟训练均值38.2、实时网页训练35.4；未观察到差距仅指该实验。",
+          "DR-Anything从文档集合及姓名、事实或点击文档等种子构建问题与评分标准，使用本地BM25搜索环境。"
+        ]
+      }
+    },
+    {
+      "id": "bd952e517fb2d8bb",
+      "section": "news",
+      "category": "工具动态",
+      "title": "通过配置做Harness工程：VAKRA给CUGA的启示",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "date": "2026-12-01",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T15:50:26+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "titleZh": "通过配置做Harness工程：VAKRA给CUGA的启示",
+      "summary": "IBM Research介绍CUGA在VAKRA中的配置迭代，区分首轮任务样本和最终测试集结果，不能把不同样本直接当成同一组前后测。",
+      "details": {
+        "overview": "IBM Research介绍CUGA在VAKRA中的配置迭代，区分首轮任务样本和最终测试集结果，不能把不同样本直接当成同一组前后测。",
+        "keyPoints": [
+          "首轮样本工具选择12%、多跳19%；最终VAKRA测试集CUGA为67.9%及52.8%。",
+          "配置涉及原生函数调用、候选工具短名单与最终答案流水线，未逐项单独测试，各项增益拆分为估计。",
+          "参考智能体工具选择成绩正文50.5%、表格50.4%有差异，读取数值须核对对应表格与样本。"
+        ]
+      }
+    },
+    {
+      "id": "0d5075da7c438cb5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA 的 Kari Briski：开放模型正推动“软件开发与构建的根本性转变”",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "date": "2026-12-02",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T23:13:57+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "titleZh": "NVIDIA 的 Kari Briski：开放模型正推动“软件开发与构建的根本性转变”",
+      "summary": "在 GTC 华盛顿特区专场上，NVIDIA 开放模型与软件副总裁 Kari Briski 表示，软件开发正从编写逻辑指令转向由能推理、思考并朝目标行动的软件构成，并提出“谁拥有软件背后的智能”这一问题。",
+      "details": {
+        "overview": "在 GTC 华盛顿特区专场上，NVIDIA 开放模型与软件副总裁 Kari Briski 表示，软件开发正从编写逻辑指令转向由能推理、思考并朝目标行动的软件构成，并提出“谁拥有软件背后的智能”这一问题。她介绍 NVIDIA 以类似 CUDA-X 库的方式发布开放模型，涵盖 Earth-2、Alpamayo、GR00T、BioNeMo、Cosmos 等家族，并宣布 Nemotron 4 系列及多项面向智能体的模型与评估工具。",
+        "keyPoints": [
+          "Briski 称开发者近30年编写逻辑指令，如今软件可推理、思考并朝目标行动。",
+          "NVIDIA 以类似 CUDA-X 库方式发布开放模型，附带数据集、训练配方与框架。",
+          "宣布 Nemotron 4 面向长时编程与企业智能体，Super 版本计划2027年初推出。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7affad6218fd2800",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA的Justin Boitano：为安全、可信的智能体构建技术基础",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "date": "2026-12-02",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T22:23:50+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "titleZh": "NVIDIA的Justin Boitano：为安全、可信的智能体构建技术基础",
+      "summary": "NVIDIA的Justin Boitano介绍智能体安全与权限基础设施。",
+      "details": {
+        "overview": "NVIDIA的Justin Boitano介绍智能体安全与权限基础设施。OpenShell合作、产品评估及实际部署不是同一状态。",
+        "keyPoints": [
+          "Anthropic属于数百家正与OpenShell合作的组织之一，不据此认定全部已生产部署。",
+          "企业可配置智能体与系统、数据、外部服务交互的权限。",
+          "Groq 3 LPX安全模型性能最高20倍为相对于原文现有系统的厂商比较，不是任意工作流保证。"
+        ]
+      }
+    },
+    {
+      "id": "806c3817aae29173",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA的Ian Buck：美国超级智能基础设施正在本土建设，并将走向轨道",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "date": "2026-12-02",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T22:12:59+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "titleZh": "NVIDIA的Ian Buck：美国超级智能基础设施正在本土建设，并将走向轨道",
+      "summary": "在GTC华盛顿特区活动上，NVIDIA超大规模与高性能计算副总裁Ian Buck介绍了与SpaceX合作改造、计划2027年发射的轨道计算系统NVIDIA Kyber Galaxy，以及富士康将在休斯敦率先生产NVIDIA DSX POD集装箱。",
+      "details": {
+        "overview": "在GTC华盛顿特区活动上，NVIDIA超大规模与高性能计算副总裁Ian Buck介绍了与SpaceX合作改造、计划2027年发射的轨道计算系统NVIDIA Kyber Galaxy，以及富士康将在休斯敦率先生产NVIDIA DSX POD集装箱。他还发布面向智能体工具与数据的Vera RTX PRO Server、实时智能体安全产品Groq 3 LPX、与Cerebras的解耦推理合作、太空计算平台和聚变研究库cuPlasma，并称Vera Rubin已进入所有超大规模云厂商。",
+        "keyPoints": [
+          "Buck称NVIDIA与SpaceX为轨道计算重新设计Vera Rubin NVL72系统，计划2027年发射。",
+          "富士康休斯敦园区将率先制造NVIDIA DSX POD集装箱，交付到运行最快14天。",
+          "Buck称Groq 3 LPX已出货，将智能体安全决策从1秒缩短至50毫秒。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "ff92e0a0e541c55f",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA 与 AWS 将 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "date": "2026-12-02",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T18:00:22+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "titleZh": "NVIDIA 与 AWS 将 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI",
+      "summary": "NVIDIA 与 AWS 宣布，基于 NVIDIA Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例（含 Vera Rubin NVL72 系统）正式可用，客户可通过既有 AWS 服务使用其加速计算能力。",
+      "details": {
+        "overview": "NVIDIA 与 AWS 宣布，基于 NVIDIA Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例（含 Vera Rubin NVL72 系统）正式可用，客户可通过既有 AWS 服务使用其加速计算能力。原文称 P7-VeraRubin UltraServers 的 GPU 算力为上一代 P6e-GB300 的 2.3 倍，P7-Rubin 实例为 P6-B300 的 2.6 倍。双方还推进推理、数据处理、企业智能体与机器人方面的软件集成，并计划将 Vera CPU 基础设施引入 AWS。",
+        "keyPoints": [
+          "EC2 P7-VeraRubin UltraServers 与 P7-Rubin 实例正式可用，面向训练、推理与智能体 AI 负载。",
+          "原文称新实例 GPU 算力分别为上一代的 2.3 倍和 2.6 倍。",
+          "SageMaker HyperPod Inference 已支持 NVIDIA Dynamo，简化大模型部署与服务。",
+          "SageMaker HyperPod Inference对Dynamo的支持原文称上个月已加入，非本次首次新增；Vera CPU基础设施仍在推进引入。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "10c492b258e672e7",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA 推动无线网络成为物理 AI 平台",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:52+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "titleZh": "NVIDIA 推动无线网络成为物理 AI 平台",
+      "summary": "NVIDIA 发布开源组合 Aerial Sense，从 5G 及未来 6G 信号中提取信息，用于检测、跟踪和定位物体，无需专用雷达硬件。",
+      "details": {
+        "overview": "NVIDIA 发布开源组合 Aerial Sense，从 5G 及未来 6G 信号中提取信息，用于检测、跟踪和定位物体，无需专用雷达硬件。稿件称其含软件、开发工具、数据集与示例应用，并借助 Neural MTI 等 AI 技术，估计检测精度最高为非加速方法 1.4 倍。文中还列举 Booz Allen、DeepSig、Unikie、WNC、VIAVI 等合作方在 AI-RAN 上的试点与工具开发，以及体育场馆停车、机器人互动和工厂机器人等场景。",
+        "keyPoints": [
+          "Aerial Sense 为开源组合，含软件、工具、数据集和示例应用，从 5G/6G 信号提取感知信息。",
+          "NVIDIA 估计 Neural MTI 等 AI 技术使检测精度最高达非加速方法的 1.4 倍。",
+          "Booz Allen 在 10 个政府站点试点共享 AI-RAN，含三场安全演练。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "9b87673def8dc310",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA GeoNeMo 帮助开发者构建智能体，加速从地球到轨道的地理空间智能",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:47+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "titleZh": "NVIDIA GeoNeMo 帮助开发者构建智能体，加速从地球到轨道的地理空间智能",
+      "summary": "NVIDIA 发布开源工具包 GeoNeMo，面向地理空间基础模型与智能体的开发，目标是加快卫星数据分析，并支持在地面和轨道环境中运行。",
+      "details": {
+        "overview": "NVIDIA 发布开源工具包 GeoNeMo，面向地理空间基础模型与智能体的开发，目标是加快卫星数据分析，并支持在地面和轨道环境中运行。工具包包含智能体技能与工具、用于地理空间与雷达处理的加速库 cuGeo 和 cuRF、参考设计以及模型微调工具。NVIDIA 称，AWS 正探索在云技术中部署 GeoNeMo，Esri、Cesium、Leidos、MITRE、NCSA 和 Planet Labs 等机构正探索基于 GeoNeMo 构建的智能体与 GPU 加速卫星数据工作流，潜在应用包括环境监测、基础设施规划和灾害响应。",
+        "keyPoints": [
+          "GeoNeMo 是开源工具包，用于构建地理空间基础模型与智能体，加速卫星数据分析。",
+          "包含智能体技能与工具、cuGeo 和 cuRF 加速库、参考设计及模型微调工具。",
+          "AWS 正探索部署选项，Esri、Cesium、MITRE、Planet Labs 等正探索相关工作流。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "233772a069762a61",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA扩展Genesis Mission工作，推出聚变新技术以推进新能源探索",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:31+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "titleZh": "NVIDIA扩展Genesis Mission工作，推出聚变新技术以推进新能源探索",
+      "summary": "NVIDIA宣布推出CUDA-X库cuPlasma，用于加速等离子体在磁场与辐射下响应的模拟，并与Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室和普林斯顿等离子体物理实验室合作开发。",
+      "details": {
+        "overview": "NVIDIA宣布推出CUDA-X库cuPlasma，用于加速等离子体在磁场与辐射下响应的模拟，并与Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室和普林斯顿等离子体物理实验室合作开发。该工作属于NVIDIA对美国能源部Genesis Mission的贡献，并延续其五年10亿美元美国科学投入承诺。文章称cuPlasma在单GPU二维模拟中最高提速60倍，三维超22亿计算单元模拟由四个月缩短至四天多。",
+        "keyPoints": [
+          "cuPlasma是面向磁场与辐射等离子体模拟的新CUDA-X库，与多家聚变研究机构合作开发。",
+          "文章称单GPU二维模拟最高提速60倍，三维大模拟由四个月缩至四天多。",
+          "该工作隶属NVIDIA对美能源部Genesis Mission的贡献，并涉及多家实验室的聚变模拟项目。",
+          "三维22亿余计算单元由四个月至四天多的30倍结果，比较60块Rubin GPU与60套CPU系统；不是普遍模拟保证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3dc8f07f9a833100",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA与医疗领军者加速研究，让患者更接近更好的治疗",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:26+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "titleZh": "NVIDIA与医疗领军者加速研究，让患者更接近更好的治疗",
+      "summary": "NVIDIA介绍生命科学合作伙伴的研究与开发项目。",
+      "details": {
+        "overview": "NVIDIA介绍生命科学合作伙伴的研究与开发项目。实验室早期结果、正在开发的机器人方案与获批治疗必须区分。",
+        "keyPoints": [
+          "CodonFM早期测试中，改造免疫细胞产生更多靶向蛋白并攻击目标细胞，不代表已验证临床疗效。",
+          "Medra报告早期PCR调整实验中，一轮迭代成功率由34%至78%，适用范围限该早期结果。",
+          "ARPA-H支持的项目正在开发把专科干预带近患者的机器人方案，不能写成已普遍实现的医疗服务。"
+        ]
+      }
+    },
+    {
+      "id": "7b97c8b0e83b098e",
+      "section": "news",
+      "category": "工具动态",
+      "title": "从工厂车间到农田，机器人借助NVIDIA技术承担重体力工作",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:08+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "titleZh": "从工厂车间到农田，机器人借助NVIDIA技术承担重体力工作",
+      "summary": "NVIDIA介绍工业、物流及农业机器人的计算与仿真技术，性能与生产指标均须按具体厂商及场景阅读。",
+      "details": {
+        "overview": "NVIDIA介绍工业、物流及农业机器人的计算与仿真技术，性能与生产指标均须按具体厂商及场景阅读。",
+        "keyPoints": [
+          "IGX Thor SoC获TÜV莱茵IEC 61508符合性认证，不等同整台机器人获同项认证。",
+          "Agility使用Isaac Lab和Isaac Sim；搬运超过10万个周转箱的数字由GXO报告。",
+          "Carbon Robotics称每分钟识别并激光瞄准1万株杂草，除草成本最多降80%；识别瞄准不等于每分钟已完成去除同数杂草。"
+        ]
+      }
+    },
+    {
+      "id": "143989d74598c959",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA携手合作伙伴加速美国工业扩张，支持芯片生产、就业与本地供应商",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:05+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "titleZh": "NVIDIA携手合作伙伴加速美国工业扩张，支持芯片生产、就业与本地供应商",
+      "summary": "NVIDIA介绍与合作伙伴在美国芯片制造、仿真和供应链的项目，包含未来投资与生产计划，不代表5000亿美元基础设施已完成。",
+      "details": {
+        "overview": "NVIDIA介绍与合作伙伴在美国芯片制造、仿真和供应链的项目，包含未来投资与生产计划，不代表5000亿美元基础设施已完成。",
+        "keyPoints": [
+          "应用材料Ginestra仿真使用CUDA-X，厂商称相对纯CPU仿真计算最高快10倍。",
+          "纬创用Omniverse验证得州产线；另在PhysicsNeMo与Cadence质检仿真工作流中，把研究耗时从15小时降至数秒，二者不能混成同一因果。",
+          "最高5000亿美元在美生产是计划；就业支持属于预期影响，非已完成统计。"
+        ]
+      }
+    },
+    {
+      "id": "c0321cab4e56c7f8",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA 发布 Model Risk Bench，帮助识别并缓解安全风险",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:04+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "titleZh": "NVIDIA 发布 Model Risk Bench，帮助识别并缓解安全风险",
+      "summary": "NVIDIA 宣布推出 Model Risk Bench，这是一套建立在与微软联合开展的风险管理与评测工作、以及 Open Secure AI Alliance 伙伴和更广泛生态贡献之上的工具套件，帮助开发者与企业评估模型风险并衡量缓解措施效果。",
+      "details": {
+        "overview": "NVIDIA 宣布推出 Model Risk Bench，这是一套建立在与微软联合开展的风险管理与评测工作、以及 Open Secure AI Alliance 伙伴和更广泛生态贡献之上的工具套件，帮助开发者与企业评估模型风险并衡量缓解措施效果。它整合共享风险定义、评测与针对性后训练，覆盖网络安全、数据保护、内容、人机交互与偏见等类别。Artificial Analysis 已在其安全指数中独立应用部分分类与评测方法，初期聚焦网络安全与内容相关危害。生态伙伴还在评测基准、后训练验证和检测缓解三方面提供数据集、基准与工具。",
+        "keyPoints": [
+          "NVIDIA 与微软制定覆盖网络安全、数据保护、内容、人机交互与偏见的共同风险分类与评测指南。",
+          "Artificial Analysis 在安全指数中独立应用部分分类与评测方法，初期聚焦网络安全与内容危害。",
+          "生态伙伴在评测基准、后训练验证、检测与缓解三方面贡献数据集、基准和工具。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "43d561beab9b93f8",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA 借助 Groq 3 LPX 在量子纠错领域取得突破，强化美国量子领导地位",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:02+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "titleZh": "NVIDIA 借助 Groq 3 LPX 在量子纠错领域取得突破，强化美国量子领导地位",
+      "summary": "NVIDIA介绍Groq 3 LPX量子纠错研究及基础设施。",
+      "details": {
+        "overview": "NVIDIA介绍Groq 3 LPX量子纠错研究及基础设施。厂商报告的准确率、速度和量子比特节约需按原文对照条件阅读，本站未另行复测。",
+        "keyPoints": [
+          "研究称准确率最高为对照的5倍、性能近14倍，不写成增加5倍。",
+          "原文称运行相关量子应用所需物理量子比特减少超过20%，不是降至20%。",
+          "项目关联美国政府Quantum Genesis的2028年目标；MGX机架与NVQLink为集成方向，不等于所有量子系统已完成部署。"
+        ]
+      }
+    },
+    {
+      "id": "016562cbb0f12333",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA本地AI系统为美国用户提供在设备上运行开源模型、智能体与操作系统的私密安全访问",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "date": "2026-12-01",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+      "publishedAt": "2026-12-01T10:00:02+00:00",
+      "recommendedOn": "2026-12-02",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "titleZh": "NVIDIA本地AI系统为美国用户提供在设备上运行开源模型、智能体与操作系统的私密安全访问",
+      "summary": "NVIDIA介绍本地AI硬件与OpenShell生态更新，包含已提供能力、Beta和未来模型计划，不能全部视作当日正式上线。",
+      "details": {
+        "overview": "NVIDIA介绍本地AI硬件与OpenShell生态更新，包含已提供能力、Beta和未来模型计划，不能全部视作当日正式上线。",
+        "keyPoints": [
+          "Perplexity Portable Computer的Windows OpenShell为Beta，原文称本周稍后提供；ServiceNow Arc已基于OpenShell构建。",
+          "Sync应用更新为支持最多八台DGX Spark集群，指支持能力而非某个八台集群已部署。",
+          "Nemotron 4 Super预计明年初可用；Nemotron 3.5 Decision计划本月稍后发布，二者尚非已推出模型。"
+        ]
+      }
+    },
+    {
+      "id": "29b5190bfbc13492",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 在美国逐步推出电影与场次搜索",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#movie-showtimes-20261201",
+      "date": "2026-12-01",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 在美国逐步推出电影与场次搜索",
+      "summary": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+      "details": {
+        "overview": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+        "keyPoints": [
+          "面向美国Free、Go、Plus及未登录用户逐步推出；搜索无需连接票务账号。",
+          "购票在Fandango完成；ChatGPT不代购、不预留座位。"
+        ]
+      },
+      "status": "美国指定套餐和未登录用户逐步推出。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "a824a2f65d0e8492",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 开始支持直接购买数字礼品卡",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gift-cards-20261201",
+      "date": "2026-12-01",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 开始支持直接购买数字礼品卡",
+      "summary": "OpenAI开始在美国ChatGPT网页及桌面端逐步推出直接购买数字礼品卡。",
+      "details": {
+        "overview": "OpenAI开始在美国ChatGPT网页及桌面端逐步推出直接购买数字礼品卡。",
+        "keyPoints": [
+          "设置出现Buy a gift card后可选金额和设计并发送。",
+          "收件人在chatgpt.com/redeem兑换，余额用于ChatGPT网页端符合条件的订阅及额度购买。"
+        ]
+      },
+      "status": "美国网页及桌面端逐步推出；以设置入口出现为准。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "552db1fb04b87c62",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 在美国逐步推出现场活动搜索",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-events-20261130",
+      "date": "2026-11-30",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 在美国逐步推出现场活动搜索",
+      "summary": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+      "details": {
+        "overview": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+        "keyPoints": [
+          "美国免费及付费用户逐步推出，但排除Teams、Business和Enterprise。",
+          "查看活动或票务链接不代表预留门票，必须到票务商网站完成购买。"
+        ]
+      },
+      "status": "美国逐步推出；组织套餐排除范围见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "12872135426afa7b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.11 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "date": "2026-12-01",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.11 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.11 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.11 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T01:20:41Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "c2efd08bfc16fff4",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.12 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+      "date": "2026-12-01",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.12 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.12 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.12 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T03:32:04Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "dc5cfdec6fc0c8fe",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.13 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
+      "date": "2026-12-01",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.13 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.13 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.13 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T05:42:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "cfc71ce2cfaff78b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.14 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14",
+      "date": "2026-12-01",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.14 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.14 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.14 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T08:10:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "d10827918f311312",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.15 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15",
+      "date": "2026-12-02",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.15 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.15 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.15 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T17:24:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "a04159921c862001",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.16 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.16",
+      "date": "2026-12-02",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.16 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.16 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.16 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T19:28:23Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "ed5ac48aa67f9518",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0-alpha.17 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17",
+      "date": "2026-12-02",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0-alpha.17 测试版发布",
+      "summary": "Codex CLI 0.174.0-alpha.17 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.174.0-alpha.17 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T21:58:37Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "d2581bde15af3107",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.173.0-alpha.4.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1",
+      "date": "2026-12-02",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.173.0-alpha.4.1 测试版发布",
+      "summary": "Codex CLI 0.173.0-alpha.4.1 alpha测试版已发布，原始正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.173.0-alpha.4.1 alpha测试版已发布，原始正文仅列版本号。",
+        "keyPoints": [
+          "这是已发布版本，归入功能更新。",
+          "官方未提供具体变更说明，不猜测新增能力或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-01T16:41:06Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
     }
   ]
 }
