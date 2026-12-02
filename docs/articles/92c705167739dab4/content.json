@@ -1,0 +1,27 @@
+{
+  "id": "92c705167739dab4",
+  "section": "news",
+  "category": "工具动态",
+  "title": "借助 Google Antigravity 实现精准科学数据整理与引文核验",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "date": "2026-12-02",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T16:58:29+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "titleZh": "借助 Google Antigravity 实现精准科学数据整理与引文核验",
+  "summary": "Google 在智能体科学工作台 Antigravity 中推出科学文献插件的新定制功能：Dataset Curator 可从 PDF、图表和补充材料中提取定量与定性数据，并把每个数据点链接回原文出处；Citation Checker 则对照 CrossRef、OpenAlex 等数据库核查参考文献是否存在，并判断被引文献是否在逻辑上支持正文中的论断。",
+  "details": {
+    "overview": "Google 在智能体科学工作台 Antigravity 中推出科学文献插件的新定制功能：Dataset Curator 可从 PDF、图表和补充材料中提取定量与定性数据，并把每个数据点链接回原文出处；Citation Checker 则对照 CrossRef、OpenAlex 等数据库核查参考文献是否存在，并判断被引文献是否在逻辑上支持正文中的论断。配套的 Paper Finder 负责以尊重速率限制的方式检索开放获取全文。作者称这些工具旨在减少人工翻查文献的时间，并强调结果需由研究者结合原始证据复核。",
+    "keyPoints": [
+      "Dataset Curator 跨 PDF、图表与补充材料提取数据，并标注逐字原文与页码坐标以便溯源。",
+      "Citation Checker 分两层审计：先核查文献条目是否存在，再判断被引全文是否支持对应论断。",
+      "Paper Finder 以脚本化流程检索开放获取全文，遇付费墙时提示用户而不强行访问。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

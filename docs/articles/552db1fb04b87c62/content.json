@@ -1,0 +1,22 @@
+{
+  "id": "552db1fb04b87c62",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT 在美国逐步推出现场活动搜索",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-events-20261130",
+  "date": "2026-11-30",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT 在美国逐步推出现场活动搜索",
+  "summary": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+  "details": {
+    "overview": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+    "keyPoints": [
+      "美国免费及付费用户逐步推出，但排除Teams、Business和Enterprise。",
+      "查看活动或票务链接不代表预留门票，必须到票务商网站完成购买。"
+    ]
+  },
+  "status": "美国逐步推出；组织套餐排除范围见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2449a349faa9fbb7",
+  "section": "news",
+  "category": "工具动态",
+  "title": "CellGemma：预测细胞反应，助力加速癌症研究",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "date": "2026-12-02",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T17:01:46+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "titleZh": "CellGemma：预测细胞反应，助力加速癌症研究",
+  "summary": "Google介绍CellGemma预测细胞干预反应的研究。",
+  "details": {
+    "overview": "Google介绍CellGemma预测细胞干预反应的研究。实验室合作检验低或检测不到GPNMB表达的甲状腺癌细胞系，不是临床疗效或普遍耐药肿瘤治愈结果。",
+    "keyPoints": [
+      "在本研究比较范围内，CellGemma在全部32项评测超过群体平均基线；不能外推所有生物任务。",
+      "研究伙伴测试模型推荐药物，提高细胞系GPNMB表达以利CAR T识别；仍为实验室研究。",
+      "Apache 2.0模型可在现代工作站GPU本地使用；患者肿瘤数据中的真实治疗记录是预测输入类别，不等于系统已进入临床治疗。"
+    ]
+  },
+  "interest": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "233772a069762a61",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA扩展Genesis Mission工作，推出聚变新技术以推进新能源探索",
+  "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:31+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+  "titleZh": "NVIDIA扩展Genesis Mission工作，推出聚变新技术以推进新能源探索",
+  "summary": "NVIDIA宣布推出CUDA-X库cuPlasma，用于加速等离子体在磁场与辐射下响应的模拟，并与Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室和普林斯顿等离子体物理实验室合作开发。",
+  "details": {
+    "overview": "NVIDIA宣布推出CUDA-X库cuPlasma，用于加速等离子体在磁场与辐射下响应的模拟，并与Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室和普林斯顿等离子体物理实验室合作开发。该工作属于NVIDIA对美国能源部Genesis Mission的贡献，并延续其五年10亿美元美国科学投入承诺。文章称cuPlasma在单GPU二维模拟中最高提速60倍，三维超22亿计算单元模拟由四个月缩短至四天多。",
+    "keyPoints": [
+      "cuPlasma是面向磁场与辐射等离子体模拟的新CUDA-X库，与多家聚变研究机构合作开发。",
+      "文章称单GPU二维模拟最高提速60倍，三维大模拟由四个月缩至四天多。",
+      "该工作隶属NVIDIA对美能源部Genesis Mission的贡献，并涉及多家实验室的聚变模拟项目。",
+      "三维22亿余计算单元由四个月至四天多的30倍结果，比较60块Rubin GPU与60套CPU系统；不是普遍模拟保证。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7affad6218fd2800",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA的Justin Boitano：为安全、可信的智能体构建技术基础",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "date": "2026-12-02",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T22:23:50+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "titleZh": "NVIDIA的Justin Boitano：为安全、可信的智能体构建技术基础",
+  "summary": "NVIDIA的Justin Boitano介绍智能体安全与权限基础设施。",
+  "details": {
+    "overview": "NVIDIA的Justin Boitano介绍智能体安全与权限基础设施。OpenShell合作、产品评估及实际部署不是同一状态。",
+    "keyPoints": [
+      "Anthropic属于数百家正与OpenShell合作的组织之一，不据此认定全部已生产部署。",
+      "企业可配置智能体与系统、数据、外部服务交互的权限。",
+      "Groq 3 LPX安全模型性能最高20倍为相对于原文现有系统的厂商比较，不是任意工作流保证。"
+    ]
+  },
+  "interest": []
+}

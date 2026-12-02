@@ -1,0 +1,28 @@
+{
+  "id": "ff92e0a0e541c55f",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA 与 AWS 将 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "date": "2026-12-02",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T18:00:22+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "titleZh": "NVIDIA 与 AWS 将 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI",
+  "summary": "NVIDIA 与 AWS 宣布，基于 NVIDIA Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例（含 Vera Rubin NVL72 系统）正式可用，客户可通过既有 AWS 服务使用其加速计算能力。",
+  "details": {
+    "overview": "NVIDIA 与 AWS 宣布，基于 NVIDIA Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例（含 Vera Rubin NVL72 系统）正式可用，客户可通过既有 AWS 服务使用其加速计算能力。原文称 P7-VeraRubin UltraServers 的 GPU 算力为上一代 P6e-GB300 的 2.3 倍，P7-Rubin 实例为 P6-B300 的 2.6 倍。双方还推进推理、数据处理、企业智能体与机器人方面的软件集成，并计划将 Vera CPU 基础设施引入 AWS。",
+    "keyPoints": [
+      "EC2 P7-VeraRubin UltraServers 与 P7-Rubin 实例正式可用，面向训练、推理与智能体 AI 负载。",
+      "原文称新实例 GPU 算力分别为上一代的 2.3 倍和 2.6 倍。",
+      "SageMaker HyperPod Inference 已支持 NVIDIA Dynamo，简化大模型部署与服务。",
+      "SageMaker HyperPod Inference对Dynamo的支持原文称上个月已加入，非本次首次新增；Vera CPU基础设施仍在推进引入。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

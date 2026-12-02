@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T00:05:00.712Z",
+  "syncedAt": "2026-12-02T00:00:47.578Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5499,6 +5499,72 @@
         ]
       },
       "status": "向指定付费套餐逐步推出；Enterprise依管理员设置。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "29b5190bfbc13492",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 在美国逐步推出电影与场次搜索",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#movie-showtimes-20261201",
+      "date": "2026-12-01",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 在美国逐步推出电影与场次搜索",
+      "summary": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+      "details": {
+        "overview": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+        "keyPoints": [
+          "面向美国Free、Go、Plus及未登录用户逐步推出；搜索无需连接票务账号。",
+          "购票在Fandango完成；ChatGPT不代购、不预留座位。"
+        ]
+      },
+      "status": "美国指定套餐和未登录用户逐步推出。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "a824a2f65d0e8492",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 开始支持直接购买数字礼品卡",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gift-cards-20261201",
+      "date": "2026-12-01",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 开始支持直接购买数字礼品卡",
+      "summary": "OpenAI开始在美国ChatGPT网页及桌面端逐步推出直接购买数字礼品卡。",
+      "details": {
+        "overview": "OpenAI开始在美国ChatGPT网页及桌面端逐步推出直接购买数字礼品卡。",
+        "keyPoints": [
+          "设置出现Buy a gift card后可选金额和设计并发送。",
+          "收件人在chatgpt.com/redeem兑换，余额用于ChatGPT网页端符合条件的订阅及额度购买。"
+        ]
+      },
+      "status": "美国网页及桌面端逐步推出；以设置入口出现为准。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "552db1fb04b87c62",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 在美国逐步推出现场活动搜索",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-events-20261130",
+      "date": "2026-11-30",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 在美国逐步推出现场活动搜索",
+      "summary": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+      "details": {
+        "overview": "ChatGPT可查找音乐会、体育、喜剧和剧场等现场活动，并提供票务商链接。",
+        "keyPoints": [
+          "美国免费及付费用户逐步推出，但排除Teams、Business和Enterprise。",
+          "查看活动或票务链接不代表预留门票，必须到票务商网站完成购买。"
+        ]
+      },
+      "status": "美国逐步推出；组织套餐排除范围见详情。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

@@ -1,0 +1,26 @@
+{
+  "id": "1394949306aebaf5",
+  "section": "news",
+  "category": "工具动态",
+  "title": "OpenAI与AWS在re:Invent上扩大合作",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "date": "2026-12-02",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T16:30:00+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "OpenAI and AWS expand partnership at re:Invent",
+  "titleZh": "OpenAI与AWS在re:Invent上扩大合作",
+  "summary": "OpenAI与AWS在re:Invent介绍扩大合作，包括Amazon Bedrock、Daybreak额度与联合工程项目。",
+  "details": {
+    "overview": "OpenAI与AWS在re:Invent介绍扩大合作，包括Amazon Bedrock、Daybreak额度与联合工程项目。客户额度有行业、资格和模型条件。",
+    "keyPoints": [
+      "双方称OpenAI模型在Bedrock运行不到六个月期间增长快于其他提供商；属发布方业务表述。",
+      "OpenAI出资的AWS credits总额最高2500万美元，面向关键服务行业符合资格的AWS客户；每家可获5万美元用于Bedrock上符合条件的Daybreak模型。",
+      "联合前置部署工程项目将工程师带入客户自己的环境，具体参加资格与实施以原文为准。"
+    ]
+  },
+  "interest": []
+}

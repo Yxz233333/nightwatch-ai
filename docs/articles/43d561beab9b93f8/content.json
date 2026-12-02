@@ -1,0 +1,26 @@
+{
+  "id": "43d561beab9b93f8",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA 借助 Groq 3 LPX 在量子纠错领域取得突破，强化美国量子领导地位",
+  "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:02+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+  "titleZh": "NVIDIA 借助 Groq 3 LPX 在量子纠错领域取得突破，强化美国量子领导地位",
+  "summary": "NVIDIA介绍Groq 3 LPX量子纠错研究及基础设施。",
+  "details": {
+    "overview": "NVIDIA介绍Groq 3 LPX量子纠错研究及基础设施。厂商报告的准确率、速度和量子比特节约需按原文对照条件阅读，本站未另行复测。",
+    "keyPoints": [
+      "研究称准确率最高为对照的5倍、性能近14倍，不写成增加5倍。",
+      "原文称运行相关量子应用所需物理量子比特减少超过20%，不是降至20%。",
+      "项目关联美国政府Quantum Genesis的2028年目标；MGX机架与NVQLink为集成方向，不等于所有量子系统已完成部署。"
+    ]
+  },
+  "interest": []
+}

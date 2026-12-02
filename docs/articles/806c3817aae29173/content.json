@@ -1,0 +1,27 @@
+{
+  "id": "806c3817aae29173",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA的Ian Buck：美国超级智能基础设施正在本土建设，并将走向轨道",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "date": "2026-12-02",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T22:12:59+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+  "titleZh": "NVIDIA的Ian Buck：美国超级智能基础设施正在本土建设，并将走向轨道",
+  "summary": "在GTC华盛顿特区活动上，NVIDIA超大规模与高性能计算副总裁Ian Buck介绍了与SpaceX合作改造、计划2027年发射的轨道计算系统NVIDIA Kyber Galaxy，以及富士康将在休斯敦率先生产NVIDIA DSX POD集装箱。",
+  "details": {
+    "overview": "在GTC华盛顿特区活动上，NVIDIA超大规模与高性能计算副总裁Ian Buck介绍了与SpaceX合作改造、计划2027年发射的轨道计算系统NVIDIA Kyber Galaxy，以及富士康将在休斯敦率先生产NVIDIA DSX POD集装箱。他还发布面向智能体工具与数据的Vera RTX PRO Server、实时智能体安全产品Groq 3 LPX、与Cerebras的解耦推理合作、太空计算平台和聚变研究库cuPlasma，并称Vera Rubin已进入所有超大规模云厂商。",
+    "keyPoints": [
+      "Buck称NVIDIA与SpaceX为轨道计算重新设计Vera Rubin NVL72系统，计划2027年发射。",
+      "富士康休斯敦园区将率先制造NVIDIA DSX POD集装箱，交付到运行最快14天。",
+      "Buck称Groq 3 LPX已出货，将智能体安全决策从1秒缩短至50毫秒。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

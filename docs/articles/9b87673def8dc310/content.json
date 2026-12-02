@@ -1,0 +1,27 @@
+{
+  "id": "9b87673def8dc310",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA GeoNeMo 帮助开发者构建智能体，加速从地球到轨道的地理空间智能",
+  "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:47+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "titleZh": "NVIDIA GeoNeMo 帮助开发者构建智能体，加速从地球到轨道的地理空间智能",
+  "summary": "NVIDIA 发布开源工具包 GeoNeMo，面向地理空间基础模型与智能体的开发，目标是加快卫星数据分析，并支持在地面和轨道环境中运行。",
+  "details": {
+    "overview": "NVIDIA 发布开源工具包 GeoNeMo，面向地理空间基础模型与智能体的开发，目标是加快卫星数据分析，并支持在地面和轨道环境中运行。工具包包含智能体技能与工具、用于地理空间与雷达处理的加速库 cuGeo 和 cuRF、参考设计以及模型微调工具。NVIDIA 称，AWS 正探索在云技术中部署 GeoNeMo，Esri、Cesium、Leidos、MITRE、NCSA 和 Planet Labs 等机构正探索基于 GeoNeMo 构建的智能体与 GPU 加速卫星数据工作流，潜在应用包括环境监测、基础设施规划和灾害响应。",
+    "keyPoints": [
+      "GeoNeMo 是开源工具包，用于构建地理空间基础模型与智能体，加速卫星数据分析。",
+      "包含智能体技能与工具、cuGeo 和 cuRF 加速库、参考设计及模型微调工具。",
+      "AWS 正探索部署选项，Esri、Cesium、MITRE、Planet Labs 等正探索相关工作流。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "0d5075da7c438cb5",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA 的 Kari Briski：开放模型正推动“软件开发与构建的根本性转变”",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+  "date": "2026-12-02",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T23:13:57+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+  "titleZh": "NVIDIA 的 Kari Briski：开放模型正推动“软件开发与构建的根本性转变”",
+  "summary": "在 GTC 华盛顿特区专场上，NVIDIA 开放模型与软件副总裁 Kari Briski 表示，软件开发正从编写逻辑指令转向由能推理、思考并朝目标行动的软件构成，并提出“谁拥有软件背后的智能”这一问题。",
+  "details": {
+    "overview": "在 GTC 华盛顿特区专场上，NVIDIA 开放模型与软件副总裁 Kari Briski 表示，软件开发正从编写逻辑指令转向由能推理、思考并朝目标行动的软件构成，并提出“谁拥有软件背后的智能”这一问题。她介绍 NVIDIA 以类似 CUDA-X 库的方式发布开放模型，涵盖 Earth-2、Alpamayo、GR00T、BioNeMo、Cosmos 等家族，并宣布 Nemotron 4 系列及多项面向智能体的模型与评估工具。",
+    "keyPoints": [
+      "Briski 称开发者近30年编写逻辑指令，如今软件可推理、思考并朝目标行动。",
+      "NVIDIA 以类似 CUDA-X 库方式发布开放模型，附带数据集、训练配方与框架。",
+      "宣布 Nemotron 4 面向长时编程与企业智能体，Super 版本计划2027年初推出。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

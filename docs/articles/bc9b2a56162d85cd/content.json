@@ -1,0 +1,26 @@
+{
+  "id": "bc9b2a56162d85cd",
+  "section": "news",
+  "category": "工具动态",
+  "title": "推出 DR Tulu 2：一个在多样模拟环境中训练的开放深度研究智能体",
+  "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "date": "2026-12-01",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T15:56:55+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "titleZh": "推出 DR Tulu 2：一个在多样模拟环境中训练的开放深度研究智能体",
+  "summary": "Ai2发布DR Tulu 2开放深度研究智能体，并介绍以模拟环境训练的DR-Anything方法。",
+  "details": {
+    "overview": "Ai2发布DR Tulu 2开放深度研究智能体，并介绍以模拟环境训练的DR-Anything方法。基准表现与模拟到现实结论均限原文实验条件。",
+    "keyPoints": [
+      "DR-Tulu2-4B在十个所测基准中的九个领先开放DR智能体；例外BrowseComp-Plus上Tongyi高0.5分（53.6对53.1）。",
+      "同训练问题、200次更新的三个基准比较中，模拟训练均值38.2、实时网页训练35.4；未观察到差距仅指该实验。",
+      "DR-Anything从文档集合及姓名、事实或点击文档等种子构建问题与评分标准，使用本地BM25搜索环境。"
+    ]
+  },
+  "interest": []
+}

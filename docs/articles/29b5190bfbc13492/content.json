@@ -1,0 +1,22 @@
+{
+  "id": "29b5190bfbc13492",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT 在美国逐步推出电影与场次搜索",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#movie-showtimes-20261201",
+  "date": "2026-12-01",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT 在美国逐步推出电影与场次搜索",
+  "summary": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+  "details": {
+    "overview": "ChatGPT可查找附近上映电影、对比影院和场次，并打开票务网站链接。",
+    "keyPoints": [
+      "面向美国Free、Go、Plus及未登录用户逐步推出；搜索无需连接票务账号。",
+      "购票在Fandango完成；ChatGPT不代购、不预留座位。"
+    ]
+  },
+  "status": "美国指定套餐和未登录用户逐步推出。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

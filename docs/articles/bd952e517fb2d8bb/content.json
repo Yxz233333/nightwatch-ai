@@ -1,0 +1,26 @@
+{
+  "id": "bd952e517fb2d8bb",
+  "section": "news",
+  "category": "工具动态",
+  "title": "通过配置做Harness工程：VAKRA给CUGA的启示",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "date": "2026-12-01",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T15:50:26+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "titleZh": "通过配置做Harness工程：VAKRA给CUGA的启示",
+  "summary": "IBM Research介绍CUGA在VAKRA中的配置迭代，区分首轮任务样本和最终测试集结果，不能把不同样本直接当成同一组前后测。",
+  "details": {
+    "overview": "IBM Research介绍CUGA在VAKRA中的配置迭代，区分首轮任务样本和最终测试集结果，不能把不同样本直接当成同一组前后测。",
+    "keyPoints": [
+      "首轮样本工具选择12%、多跳19%；最终VAKRA测试集CUGA为67.9%及52.8%。",
+      "配置涉及原生函数调用、候选工具短名单与最终答案流水线，未逐项单独测试，各项增益拆分为估计。",
+      "参考智能体工具选择成绩正文50.5%、表格50.4%有差异，读取数值须核对对应表格与样本。"
+    ]
+  },
+  "interest": []
+}

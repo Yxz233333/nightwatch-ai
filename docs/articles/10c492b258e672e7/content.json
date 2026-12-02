@@ -1,0 +1,27 @@
+{
+  "id": "10c492b258e672e7",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA 推动无线网络成为物理 AI 平台",
+  "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:52+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "titleZh": "NVIDIA 推动无线网络成为物理 AI 平台",
+  "summary": "NVIDIA 发布开源组合 Aerial Sense，从 5G 及未来 6G 信号中提取信息，用于检测、跟踪和定位物体，无需专用雷达硬件。",
+  "details": {
+    "overview": "NVIDIA 发布开源组合 Aerial Sense，从 5G 及未来 6G 信号中提取信息，用于检测、跟踪和定位物体，无需专用雷达硬件。稿件称其含软件、开发工具、数据集与示例应用，并借助 Neural MTI 等 AI 技术，估计检测精度最高为非加速方法 1.4 倍。文中还列举 Booz Allen、DeepSig、Unikie、WNC、VIAVI 等合作方在 AI-RAN 上的试点与工具开发，以及体育场馆停车、机器人互动和工厂机器人等场景。",
+    "keyPoints": [
+      "Aerial Sense 为开源组合，含软件、工具、数据集和示例应用，从 5G/6G 信号提取感知信息。",
+      "NVIDIA 估计 Neural MTI 等 AI 技术使检测精度最高达非加速方法的 1.4 倍。",
+      "Booz Allen 在 10 个政府站点试点共享 AI-RAN，含三场安全演练。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

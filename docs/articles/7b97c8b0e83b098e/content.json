@@ -1,0 +1,26 @@
+{
+  "id": "7b97c8b0e83b098e",
+  "section": "news",
+  "category": "工具动态",
+  "title": "从工厂车间到农田，机器人借助NVIDIA技术承担重体力工作",
+  "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:08+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+  "titleZh": "从工厂车间到农田，机器人借助NVIDIA技术承担重体力工作",
+  "summary": "NVIDIA介绍工业、物流及农业机器人的计算与仿真技术，性能与生产指标均须按具体厂商及场景阅读。",
+  "details": {
+    "overview": "NVIDIA介绍工业、物流及农业机器人的计算与仿真技术，性能与生产指标均须按具体厂商及场景阅读。",
+    "keyPoints": [
+      "IGX Thor SoC获TÜV莱茵IEC 61508符合性认证，不等同整台机器人获同项认证。",
+      "Agility使用Isaac Lab和Isaac Sim；搬运超过10万个周转箱的数字由GXO报告。",
+      "Carbon Robotics称每分钟识别并激光瞄准1万株杂草，除草成本最多降80%；识别瞄准不等于每分钟已完成去除同数杂草。"
+    ]
+  },
+  "interest": []
+}

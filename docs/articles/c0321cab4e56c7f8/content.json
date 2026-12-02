@@ -1,0 +1,27 @@
+{
+  "id": "c0321cab4e56c7f8",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA 发布 Model Risk Bench，帮助识别并缓解安全风险",
+  "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:04+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+  "titleZh": "NVIDIA 发布 Model Risk Bench，帮助识别并缓解安全风险",
+  "summary": "NVIDIA 宣布推出 Model Risk Bench，这是一套建立在与微软联合开展的风险管理与评测工作、以及 Open Secure AI Alliance 伙伴和更广泛生态贡献之上的工具套件，帮助开发者与企业评估模型风险并衡量缓解措施效果。",
+  "details": {
+    "overview": "NVIDIA 宣布推出 Model Risk Bench，这是一套建立在与微软联合开展的风险管理与评测工作、以及 Open Secure AI Alliance 伙伴和更广泛生态贡献之上的工具套件，帮助开发者与企业评估模型风险并衡量缓解措施效果。它整合共享风险定义、评测与针对性后训练，覆盖网络安全、数据保护、内容、人机交互与偏见等类别。Artificial Analysis 已在其安全指数中独立应用部分分类与评测方法，初期聚焦网络安全与内容相关危害。生态伙伴还在评测基准、后训练验证和检测缓解三方面提供数据集、基准与工具。",
+    "keyPoints": [
+      "NVIDIA 与微软制定覆盖网络安全、数据保护、内容、人机交互与偏见的共同风险分类与评测指南。",
+      "Artificial Analysis 在安全指数中独立应用部分分类与评测方法，初期聚焦网络安全与内容危害。",
+      "生态伙伴在评测基准、后训练验证、检测与缓解三方面贡献数据集、基准和工具。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

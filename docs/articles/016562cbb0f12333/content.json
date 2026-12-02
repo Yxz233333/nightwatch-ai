@@ -1,0 +1,26 @@
+{
+  "id": "016562cbb0f12333",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA本地AI系统为美国用户提供在设备上运行开源模型、智能体与操作系统的私密安全访问",
+  "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+  "date": "2026-12-01",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；评测、计划、推出资格与状态见详情。",
+  "publishedAt": "2026-12-01T10:00:02+00:00",
+  "recommendedOn": "2026-12-02",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+  "titleZh": "NVIDIA本地AI系统为美国用户提供在设备上运行开源模型、智能体与操作系统的私密安全访问",
+  "summary": "NVIDIA介绍本地AI硬件与OpenShell生态更新，包含已提供能力、Beta和未来模型计划，不能全部视作当日正式上线。",
+  "details": {
+    "overview": "NVIDIA介绍本地AI硬件与OpenShell生态更新，包含已提供能力、Beta和未来模型计划，不能全部视作当日正式上线。",
+    "keyPoints": [
+      "Perplexity Portable Computer的Windows OpenShell为Beta，原文称本周稍后提供；ServiceNow Arc已基于OpenShell构建。",
+      "Sync应用更新为支持最多八台DGX Spark集群，指支持能力而非某个八台集群已部署。",
+      "Nemotron 4 Super预计明年初可用；Nemotron 3.5 Decision计划本月稍后发布，二者尚非已推出模型。"
+    ]
+  },
+  "interest": []
+}
