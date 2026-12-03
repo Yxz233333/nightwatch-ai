@@ -1,0 +1,27 @@
+{
+  "id": "576e5a1f46dd095d",
+  "section": "news",
+  "category": "工具动态",
+  "title": "OpenAI与Salesforce扩大合作，将Salesforce工作流引入ChatGPT和dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "date": "2026-12-02",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T01:05:00+00:00",
+  "recommendedOn": "2026-12-03",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "titleZh": "OpenAI与Salesforce扩大合作，将Salesforce工作流引入ChatGPT和dots",
+  "summary": "OpenAI与Salesforce宣布扩大合作：增强版Salesforce插件进入ChatGPT测试阶段，把销售云、营销云和收入云的工作流带入ChatGPT，并支持语音讨论客户信息、把持续任务交给dots代理跟进。",
+  "details": {
+    "overview": "OpenAI与Salesforce宣布扩大合作：增强版Salesforce插件进入ChatGPT测试阶段，把销售云、营销云和收入云的工作流带入ChatGPT，并支持语音讨论客户信息、把持续任务交给dots代理跟进。Salesforce则用OpenAI模型构建更多产品，并向全体开发者和知识工作者开放ChatGPT Enterprise与Codex。双方还扩展语音能力，Slack Voice由GPT-Live驱动，Salesforce加入Daybreak安全计划。插件沿用Salesforce既有权限与审批，写入操作需用户确认。",
+    "keyPoints": [
+      "增强版Salesforce插件在ChatGPT中进入测试，新增营销云、收入云工作流及销售云技能。",
+      "dots可承接持续任务，调用Salesforce客户信息准备材料、更新简报并在Slack提示变化。",
+      "Salesforce向全体开发者和知识工作者开放ChatGPT Enterprise与Codex，并加入Daybreak安全计划。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

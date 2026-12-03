@@ -1,0 +1,22 @@
+{
+  "id": "2780ee53f93250d4",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT Work 与 dots 可使用 1Password 登录网站",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#1password-20261202",
+  "date": "2026-12-02",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Work 与 dots 可使用 1Password 登录网站",
+  "summary": "Plus、Pro和Business的ChatGPT Work支持从连接的1Password保险库选择并批准保存的登录；有dot时也可在dot请求登录时使用。",
+  "details": {
+    "overview": "Plus、Pro和Business的ChatGPT Work支持从连接的1Password保险库选择并批准保存的登录；有dot时也可在dot请求登录时使用。",
+    "keyPoints": [
+      "当前支持托管于1password.com的个人账号，可在登录时或Settings > Passwords连接并随时断开。",
+      "使用时选择并批准保存的登录；官方说明密码不会展示给AI模型，不等于无需用户同意。"
+    ]
+  },
+  "status": "已公布或逐步推出；受年龄、地区、套餐及批准条件限制。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

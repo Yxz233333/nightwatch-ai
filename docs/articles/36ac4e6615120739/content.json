@@ -1,0 +1,24 @@
+{
+  "id": "36ac4e6615120739",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Gemini 4 Live 与 Gemini 4 Live Translate 发布",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+  "date": "2026-11-19",
+  "source": "Google DeepMind 官方博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-11-18T21:35:43+00:00",
+  "titleEn": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+  "titleZh": "Gemini 4 Live 与 Gemini 4 Live Translate 发布",
+  "summary": "Google介绍Gemini 4 Live及Live Translate。",
+  "details": {
+    "overview": "Google介绍Gemini 4 Live及Live Translate。不同入口的可用状态、预览功能与未来硬件上市安排须分别阅读。",
+    "keyPoints": [
+      "官方称Live初始音频延迟从上代超过一秒降至0.39秒；Translate支持70多种语言，初始翻译等待由超过三秒降至两秒以内，属官方测量。",
+      "开发者可选择2000多种预设语音；自定义声音复刻限Gemini API Tier 3项目。主动视频在AI Studio通过开关启用，在Live API为预览。",
+      "Live在Antigravity与Gemini应用可用，搜索正在推出；Translate在谷歌翻译与Meet推出中。智能眼镜为12月10日上市计划，当前预购，尚非已上市。"
+    ]
+  },
+  "interest": []
+}

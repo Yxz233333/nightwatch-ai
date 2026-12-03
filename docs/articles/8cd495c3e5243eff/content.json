@@ -1,0 +1,26 @@
+{
+  "id": "8cd495c3e5243eff",
+  "section": "news",
+  "category": "工具动态",
+  "title": "EVA-Bench 走向多语言：英语分数不会告诉你的那些事",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "date": "2026-12-02",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T15:06:47+00:00",
+  "recommendedOn": "2026-12-03",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "titleZh": "EVA-Bench 走向多语言：英语分数不会告诉你的那些事",
+  "summary": "ServiceNow-AI推出EVA-Multilingual，覆盖213个企业场景、九种语言和六套语音智能体系统，说明英语成绩不能代表全部语言表现。",
+  "details": {
+    "overview": "ServiceNow-AI推出EVA-Multilingual，覆盖213个企业场景、九种语言和六套语音智能体系统，说明英语成绩不能代表全部语言表现。",
+    "keyPoints": [
+      "各系统非英语整体平均成绩低于英语，但不等于每种语言每项指标都显著更低。日语、韩语准确率降幅突出；体验指标韩语、印地语降幅突出。",
+      "作者称没有系统能在超过12%的场景中同时通过全部九种语言，不能理解成单种语言准确率至多12%。",
+      "姓名、电话和开场请求等场景经过本地化，加入语言感知评审；不同语言及指标的系统排名可能变化。"
+    ]
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fed63d26dd2488c0",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "“关键在于付诸行动”：美国能源部Darío Gil与NVIDIA的Ian Buck谈Genesis Mission第一年",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+  "date": "2026-12-03",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T21:58:18+00:00",
+  "recommendedOn": "2026-12-03",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "titleZh": "“关键在于付诸行动”：美国能源部Darío Gil与NVIDIA的Ian Buck谈Genesis Mission第一年",
+  "summary": "在GTC华盛顿特区一场炉边对话中，美国能源部负责科学的副部长Darío Gil与NVIDIA超大规模及高性能计算副总裁Ian Buck回顾了Genesis Mission启动一年的进展。",
+  "details": {
+    "overview": "在GTC华盛顿特区一场炉边对话中，美国能源部负责科学的副部长Darío Gil与NVIDIA超大规模及高性能计算副总裁Ian Buck回顾了Genesis Mission启动一年的进展。该计划由行政令起步，已从5000多份提案中遴选出数百个项目，涵盖聚变能、关键材料等方向；包括NVIDIA在内的70家伙伴承诺投入25亿美元算力、模型访问等资源。双方强调开放模型对科学协作与成本控制的作用，并介绍了AI智能体、SPARC聚变反应堆数字孪生及量子计算相关项目。",
+    "keyPoints": [
+      "Genesis Mission一年内从行政令推进到数百个项目，源自5000多份提案，Gil称这是该部门史上最大响应。",
+      "70家伙伴承诺投入25亿美元算力与模型资源；NVIDIA参与170多个第一阶段项目及全部14个第二阶段挑战。",
+      "Gil估计，为控制成本，国家实验室4万名科学家和工程师消耗的token约75%将需来自托管环境的开放模型；这是一项估计。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

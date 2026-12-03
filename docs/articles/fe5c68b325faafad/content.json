@@ -1,0 +1,26 @@
+{
+  "id": "fe5c68b325faafad",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "前沿智能的需求",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "date": "2026-12-03",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T20:00:00+00:00",
+  "recommendedOn": "2026-12-03",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The demand for frontier intelligence",
+  "titleZh": "前沿智能的需求",
+  "summary": "OpenAI分析企业用户对前沿推理模型的需求。",
+  "details": {
+    "overview": "OpenAI分析企业用户对前沿推理模型的需求。结论来自其Business与Enterprise用户样本，属于使用观察，不能据相关性认定因果。",
+    "keyPoints": [
+      "4月20日至11月22日，每活跃企业用户每周前沿模型请求量增至原来的3.5倍；每活跃用户总体请求量增至1.4倍。",
+      "技术领域（如工程与IT）用户更频繁使用大型推理模型；行政与销售为原文比较举例。",
+      "19个部门中能力增长与使用增长相关系数为0.34；基准未涵盖所有影响使用的因素。"
+    ]
+  },
+  "interest": []
+}

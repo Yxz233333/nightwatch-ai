@@ -1,0 +1,26 @@
+{
+  "id": "b4653c065e18b322",
+  "section": "news",
+  "category": "模型动态",
+  "title": "推出 MolmoWeb 2：用强化学习推进开放视觉网页智能体",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "date": "2026-12-02",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T15:59:23+00:00",
+  "recommendedOn": "2026-12-03",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "titleZh": "推出 MolmoWeb 2：用强化学习推进开放视觉网页智能体",
+  "summary": "Ai2发布MolmoWeb 2，开放从4B至27B的三种规模模型权重与训练数据，并介绍视觉网页智能体的强化学习实验。",
+  "details": {
+    "overview": "Ai2发布MolmoWeb 2，开放从4B至27B的三种规模模型权重与训练数据，并介绍视觉网页智能体的强化学习实验。以下为作者所测结果，具体评审方法见技术报告。",
+    "keyPoints": [
+      "异步强化学习在真实网站训练，作者称相对同步方法每步训练约快至三倍。",
+      "27B从监督微调到强化学习后，Odysseys完美完成任务比例由37.8%至46.0%；Online-Mind2Web任务成功率由64.8%至75.3%，后者使用GPT-6 Luna评审。",
+      "监督训练第二阶段加入约4000个一步拒绝示例，WebTailBench-Refusals拒绝率从第一阶段61.9%至第二阶段95.5%，强化学习后保持95.5%。"
+    ]
+  },
+  "interest": []
+}
