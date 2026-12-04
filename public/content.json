@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:00:58+08:00",
+  "updatedAt": "2026-12-04T08:03:45+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
     "requestedThrough": "2026-12-04",
@@ -45,8 +45,8 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1243,
-      "NVIDIA 官方博客": 384,
+      "Codex GitHub Releases": 1258,
+      "NVIDIA 官方博客": 387,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
@@ -74,27 +74,28 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 12,
+      "Google 官方博客": 20,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 14,
-      "Hugging Face 原作者博客": 18,
+      "OpenAI 官方发布": 21,
+      "Hugging Face 原作者博客": 21,
       "OpenAI 官方法务指南": 1,
-      "Microsoft Research 官方研究博客": 1
+      "Microsoft Research 官方研究博客": 1,
+      "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4337,
+    "total": 4374,
     "byMonth": {
       "2026-12": {
-        "news": 27,
-        "codex": 21,
+        "news": 43,
+        "codex": 37,
         "chatgpt": 5
       },
       "2026-11": {
         "codex": 76,
         "chatgpt": 20,
-        "news": 180,
+        "news": 185,
         "papers": 9
       },
       "2026-10": {
@@ -172,27 +173,27 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-03T08:01:58+08:00",
+    "lastCheckedAt": "2026-12-04T08:03:45+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-03T08:01:58+08:00",
-      "addedArticles": 23,
-      "recommendationsAdded": 6,
+      "checkedAt": "2026-12-04T08:03:45+08:00",
+      "addedArticles": 37,
+      "recommendationsAdded": 11,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增3项ChatGPT逐步推出更新及12个CLI正式或测试版本；alpha.11与.13仅标签尚无发布正文，暂不收录。保留地区、套餐、批准与测试状态。"
+          "result": "ChatGPT发布说明最新仍12月2日；补Codex旧模型选择器下线与12月23日迁移安排。新增15个实际发布alpha，.11与.28仅标签暂不收录。"
         },
         {
-          "source": "OpenAI / DeepMind / HF / NVIDIA",
-          "result": "新增8篇一手资料，其中含按原始日期补录的Gemini历史消息。逐项修订倍数、预览资格、未来眼镜上市、评测方法及估计限定。dots博客与发布说明同事件去重。"
+          "source": "OpenAI / Google / HF / NVIDIA",
+          "result": "新增21篇一手资料含按真实日期历史补漏。核查并修正预览计费、未来Drive支持、护士身份、基准条件、模型许可表述；11月回顾明确不是全部产品今日首发。联合PQC声明以可读OpenAI原文收录，不复制Anthropic同事件。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留，未发现目录变化。"
+          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留。"
         },
         {
-          "source": "Anthropic / Microsoft / Meta / DeepSeek",
-          "result": "已刷新官方索引，未核实额外新增；首页及部分频道核查不代表所有分页完整。"
+          "source": "Anthropic / Microsoft / Meta",
+          "result": "刷新官方索引，联合PQC声明跨站去重，Research最新11月30日研究已收录；Meta首页核查不代表全部分页。"
         }
       ],
       "partialSources": [
@@ -206,13 +207,17 @@
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403，Research另核查。"
+          "result": "HTTP403。"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news",
+          "result": "访问失败，未把未核实内容视为无更新。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "今日推荐仅精确发布时间落在滚动24小时内的消息，日期未详不补位。",
-        "Meta分页、微软其他企业频道及中文厂商历史仍有缺口。"
+        "保留2025-09-01起全部旧ID与历史，不宣称全网穷尽。",
+        "滚动24小时推荐只据精确发布时间；历史归档不补位。",
+        "部分厂商分页、企业频道及中文厂商历史仍有缺口。"
       ]
     }
   },
@@ -101496,7 +101501,7 @@
       "id": "5a2176676034f034",
       "section": "news",
       "category": "工具动态",
-      "title": "How we measure alignment",
+      "title": "我们如何衡量对齐",
       "url": "https://openai.com/index/how-we-measure-alignment",
       "date": "2026-12-03",
       "source": "OpenAI 官方发布",
@@ -101522,7 +101527,7 @@
       "id": "ae4293ffcadc3da4",
       "section": "news",
       "category": "工具动态",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "title": "Intuit 与 OpenAI 合作构建 NightFalcon，保障复杂工作流安全",
       "url": "https://openai.com/business/customer-stories/intuit",
       "date": "2026-12-03",
       "source": "OpenAI 官方发布",
@@ -101548,7 +101553,7 @@
       "id": "b289f812aadabe35",
       "section": "news",
       "category": "工具动态",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "title": "Pillsbury 重新思考如何获取其集体法律知识",
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "date": "2026-12-03",
       "source": "OpenAI 官方发布",
@@ -101574,7 +101579,7 @@
       "id": "b4707cb28bc92469",
       "section": "news",
       "category": "工具动态",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "title": "Leave a Nest 的 CIO 如何用他的 dot 发现一张过时的幻灯片",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "date": "2026-12-03",
       "source": "OpenAI 官方发布",
@@ -101597,8 +101602,8 @@
     {
       "id": "25501e737c79ef0a",
       "section": "news",
-      "category": "工具动态",
-      "title": "Joint statement on transition to post-quantum cryptography",
+      "category": "行业新闻",
+      "title": "关于向后量子密码学过渡的联合声明",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "date": "2026-12-02",
       "source": "OpenAI 官方发布",
@@ -101622,7 +101627,7 @@
       "id": "a4f620ee08a6acc4",
       "section": "news",
       "category": "工具动态",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "title": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
       "url": "https://openai.com/business/customer-stories/godaddy",
       "date": "2026-12-02",
       "source": "OpenAI 官方发布",
@@ -101646,7 +101651,7 @@
       "id": "bad084a85b6154b4",
       "section": "news",
       "category": "工具动态",
-      "title": "Momentic builds software tests that adapt as products change",
+      "title": "Momentic 打造随产品变化而自适应的软件测试",
       "url": "https://openai.com/business/customer-stories/momentic",
       "date": "2026-12-02",
       "source": "OpenAI 官方发布",
@@ -101657,11 +101662,11 @@
       "titleZh": "Momentic 打造随产品变化而自适应的软件测试",
       "summary": "OpenAI 发布的创业公司案例介绍称，Momentic 从基于选择器的自动化转向基于意图的验证：工程师描述预期行为，由智能体决定如何执行与校验。",
       "details": {
-        "overview": "OpenAI 发布的创业公司案例介绍称，Momentic 从基于选择器的自动化转向基于意图的验证：工程师描述预期行为，由智能体决定如何执行与校验。其自维护测试套件借助 GPT‑6.2 Sol 与 GPT‑6 Luna，在产品界面或流程变化时识别新工作流并更新测试；另有 AI 质量工程师 Mo，可对网页、移动端和桌面应用做缺陷排查并提交复现步骤。文中还给出提交测试量、会话数等区间数据，并称在自建公开基准 QA Bench 中 Mo 发现的已标注缺陷数高于 Claude Code 的最佳配置。",
+        "overview": "OpenAI 发布的创业公司案例介绍称，Momentic 从基于选择器的自动化转向基于意图的验证：工程师描述预期行为，由智能体决定如何执行与校验。其自维护测试套件借助 GPT‑6.2 Sol 与 GPT‑6 Luna，在产品界面或流程变化时识别新工作流并更新测试；另有 AI 质量工程师 Mo，可对网页、移动端和桌面应用做缺陷排查并提交复现步骤。文中还给出提交测试量与会话数等数据，并称在自建公开基准 QA Bench 中 Mo 发现的已标注缺陷数高于 Claude Code 的最佳配置。",
         "keyPoints": [
           "Momentic 以意图描述替代选择器脚本，智能体负责执行与校验测试。",
           "自维护套件在流程变化时更新测试，Mo 可排查缺陷并附复现材料。",
-          "作者称在自建 QA Bench 中 Mo 发现的已标注缺陷数高于对比配置。"
+          "作者自建QA Bench比较四个开源应用，在同简报、同时间限制及无源码条件下，报告Mo发现已标注缺陷数为Claude Code最佳配置的4.6倍。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       }
@@ -101669,8 +101674,8 @@
     {
       "id": "130f2b034c95ea6f",
       "section": "news",
-      "category": "工具动态",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "category": "模型动态",
+      "title": "Molmo 3：为开放视觉语言模型引入3D理解与定位能力",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "date": "2026-12-03",
       "source": "Hugging Face 原作者博客",
@@ -101686,7 +101691,7 @@
         "overview": "Ai2发布开放权重、数据与代码的视觉语言模型系列Molmo 3，在保留Molmo 2图像与视频理解能力的基础上，加入场景几何理解、3D定位以及空间与具身推理。作者称其可估计物体距离、表面朝向，并在不同相机视角间定位同一点、识别点是否被遮挡，还能用点、分割掩码或3D包围盒按自然语言描述定位物体。发布4B与8B权重、训练数据与代码，并附11个新数据集和11项评测基准。",
         "keyPoints": [
           "沿用MolmoPoint的注意力式指向架构，用特殊token定位图像位置，并扩展出原生分割能力",
-          "作者称在点深度、点法向及多视角指向等评测中优于所比较的闭源与开放模型",
+          "作者称在点深度、点法向及2D/3D多视角指向上超过所比较闭源模型；对开放模型的领先分别限原文列出的2D指向、空间问答和分割等任务。",
           "构建11个新数据集，含DepthPoints、NormPoints、MultiViewPoints与指令定位数据集DoPoints"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
@@ -101695,8 +101700,8 @@
     {
       "id": "f1ebe6e3c23d7526",
       "section": "news",
-      "category": "工具动态",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "category": "模型动态",
+      "title": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "date": "2026-12-03",
       "source": "Hugging Face 原作者博客",
@@ -101707,22 +101712,21 @@
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
       "titleEn": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "titleZh": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
-      "summary": "Tether AI Research发布端侧多模态模型系列VisionPsy2，含约850M的旗舰版与约490M的超紧凑版。",
+      "summary": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。",
       "details": {
-        "overview": "Tether AI Research发布端侧多模态模型系列VisionPsy2，含约850M的旗舰版与约490M的超紧凑版。作者声称，850M版在26项多模态基准上平均69.30分，为其评测范围内4B以下视觉语言模型最高；490M版由Qwen3.5-0.8B经深度、MLP宽度与词表剪枝压缩而来，仍保留88%性能。两款模型以Apache 2.0开放权重，提供GGUF量化版本，可在手机等边缘设备本地运行。上述数据均为作者自评，尚未见独立验证。",
+        "overview": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。作者称开放Apache 2.0权重并用于研究和教育，具体使用须核对模型卡与许可。以下性能为作者测试。",
         "keyPoints": [
-          "850M版在26项基准平均69.30分，作者称高于其评测的所有4B以下模型。",
-          "490M版由0.8B基座剪枝压缩，作者称得分60.98，高于未剪枝原模型59.70。",
-          "两款模型以Apache 2.0开放权重，提供GGUF版本供llama.cpp与QVAC SDK端侧部署。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "850M在26项基准平均69.30，作者称为其所测4B以下模型最高；Galaxy S26+实测不到4秒、内存1.2GB。",
+          "490M由Qwen3.5-0.8B经剪枝及恢复训练得到，分数60.98对原基座59.70；所谓保留88%性能比较对象为850M旗舰版。",
+          "提供safetensors与GGUF权重，支持Transformers、vLLM、llama.cpp及QVAC SDK；不将作者所测设备结果视为全部手机保证。"
+        ]
       }
     },
     {
       "id": "9d2842646890ae58",
       "section": "news",
       "category": "工具动态",
-      "title": "Evaluating agents entirely on the Hub",
+      "title": "完全在 Hub 上评测智能体",
       "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "date": "2026-11-28",
       "source": "Hugging Face 原作者博客",
@@ -101731,22 +101735,21 @@
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "titleEn": "Evaluating agents entirely on the Hub",
       "titleZh": "完全在 Hub 上评测智能体",
-      "summary": "Hugging Face 作者 Niels Rogge 介绍在 Hub 上完整运行智能体基准评测的方案：以 PLE（Physical-Engineering's Last Exam）的 29 个任务为对象，任务以受限数据集形式发布，模型经 Inference Providers 调用，评测框架 Harbor 在 HF Jobs 沙箱中执行，每次试验的轨迹写入私有数据集。",
+      "summary": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。",
       "details": {
-        "overview": "Hugging Face 作者 Niels Rogge 介绍在 Hub 上完整运行智能体基准评测的方案：以 PLE（Physical-Engineering's Last Exam）的 29 个任务为对象，任务以受限数据集形式发布，模型经 Inference Providers 调用，评测框架 Harbor 在 HF Jobs 沙箱中执行，每次试验的轨迹写入私有数据集。作者用 Terminus-2 与 Codex 两套 harness 评测六个开放模型，并称同一模型在不同 harness 下得分差异明显，Hy4 在 Terminus-2 下最高为 0.349。作者强调这些是社区结果而非官方榜单提交，并列出网络隔离、私有镜像、重跑等限制。",
+        "overview": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。六个模型均使用Terminus-2，其中三个另使用Codex；不是六个均双框架。",
         "keyPoints": [
-          "评测全程运行在 Hub 上：任务为受限数据集，模型经 Inference Providers 调用，沙箱由 HF Jobs 提供。",
-          "作者称同一模型换 harness 得分差异大，如 GLM-5.3-Flash 在 Terminus-2 为 0.273、Codex 为 0.152。",
-          "作者列出限制：Terminus-2 无图像输入且限 150 轮，世界任务网络隔离按端口过滤，结果非官方榜单提交。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "PLE含29个任务，为需同意条款的访问受限数据集；条款禁止再分发任务内容，含任务的轨迹等须保持私有。",
+          "Hy4在所测六模型Terminus-2结果中最高0.349；GLM-5.3-Flash在Terminus-2为0.273、Codex为0.152，框架会影响成绩。",
+          "这些不是官方榜单提交。Terminus-2无图像输入、限150轮；Landlock按端口而非地址过滤，UDP未阻断，不视作全面网络隔离。"
+        ]
       }
     },
     {
       "id": "052303f2310f6eb9",
       "section": "news",
-      "category": "工具动态",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "category": "行业新闻",
+      "title": "从开关到调光器：NVIDIA的Vladimir Troy与Warren Barkley谈与电网协同的数据中心",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "date": "2026-12-04",
       "source": "NVIDIA 官方博客",
@@ -101757,22 +101760,21 @@
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
       "titleEn": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "titleZh": "从开关到调光器：NVIDIA的Vladimir Troy与Warren Barkley谈与电网协同的数据中心",
-      "summary": "NVIDIA高管Vladimir Troy与Warren Barkley在GTC华盛顿特区介绍DSX AI工厂平台如何让数据中心像调光器一样配合电网：电网紧张时暂缓可等待的推理或训练任务，电力充裕时再提升算力。",
+      "summary": "NVIDIA介绍让数据中心配合电网调节负荷的DSX平台。",
       "details": {
-        "overview": "NVIDIA高管Vladimir Troy与Warren Barkley在GTC华盛顿特区介绍DSX AI工厂平台如何让数据中心像调光器一样配合电网：电网紧张时暂缓可等待的推理或训练任务，电力充裕时再提升算力。他们称若数据中心每年仅0.5%时间（约44小时）削减用电，美国电网可释放约100吉瓦容量。文中还提到Eos数据中心参与Silicon Valley Power的FLIP项目后获25%容量提升，以及45°C冷却液闭式循环减少蒸发耗水。",
+        "overview": "NVIDIA介绍让数据中心配合电网调节负荷的DSX平台。需求响应估计和供电容量提案不等于已完成扩容。",
         "keyPoints": [
-          "作者称数据中心若每年约44小时削减用电，美国电网可释放约100吉瓦容量。",
-          "NVIDIA Eos数据中心参与FLIP项目后，Silicon Valley Power提出将容量从约9兆瓦提升至11兆瓦。",
-          "DSX MaxLPS在机架间调配电力，45°C冷却液闭式循环可改用干冷器、减少蒸发耗水。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "Barkley称若数据中心每年约0.5%时间（44小时）削减用电，美国电网可释放约100吉瓦容量；这是演讲中的估计。",
+          "Eos证明可按要求降低用电后，Silicon Valley Power通过FLIP项目提出把供电容量由约9兆瓦提升至11兆瓦，并非扩容已实施。",
+          "DSX MaxLPS可在机架间调配功率；45°C冷却液闭式循环可配干冷器，减少蒸发耗水。"
+        ]
       }
     },
     {
       "id": "7dc6a0d1dcbe03cb",
       "section": "news",
       "category": "工具动态",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "title": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
       "date": "2026-12-04",
       "source": "NVIDIA 官方博客",
@@ -101783,22 +101785,21 @@
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
       "titleEn": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "titleZh": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
-      "summary": "在NVIDIA GTC华盛顿站上，NVIDIA量子产品总监Sam Stanwyck介绍了加速量子计算的两条路径：更快构建更好的量子硬件，以及降低化学、材料科学和物理应用所需资源。",
+      "summary": "NVIDIA介绍量子纠错、仿真与硬件校准进展。",
       "details": {
-        "overview": "在NVIDIA GTC华盛顿站上，NVIDIA量子产品总监Sam Stanwyck介绍了加速量子计算的两条路径：更快构建更好的量子硬件，以及降低化学、材料科学和物理应用所需资源。他提到Groq 3 LPX系统用于量子纠错解码、Atom Computing的自主校准，以及Infleqtion计划将量子处理器引入NVIDIA加速量子研究中心。稿件称AI已参与量子计算机从算法到硬件的设计开发，并强调纠错与仿真对压缩时间线的作用。",
+        "overview": "NVIDIA介绍量子纠错、仿真与硬件校准进展。初步基准与单次演示不能推广成所有量子系统性能保证。",
         "keyPoints": [
-          "Stanwyck称当前量子操作错误率约为千分之一，长而复杂的可靠计算仍是难点。",
-          "Groq 3 LPX在Gross码和表面码解码基准上表现优于领先FPGA，CUDA-Q QEC更新在Blackwell GPU上解码吞吐提升6倍。",
-          "Atom Computing用NVIDIA Ising校准模型构建智能体，自主诊断错误并恢复系统峰值保真度。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "演讲展示的初步结果中，LPU在Gross码与表面码解码基准超过所比较FPGA。",
+          "展示的Gross码基准中，CUDA-Q QEC更新在同一Blackwell GPU上解码吞吐是领先替代方案的6倍。",
+          "Atom Computing用Ising校准模型构建的智能体在所述演示中诊断并修复其系统错误，恢复峰值保真度。Infleqtion引入量子处理器仍为计划。"
+        ]
       }
     },
     {
       "id": "fc4721d50f56aa11",
       "section": "news",
       "category": "工具动态",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "title": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "date": "2026-12-04",
       "source": "NVIDIA 官方博客",
@@ -101809,22 +101810,21 @@
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
       "titleEn": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "titleZh": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
-      "summary": "NVIDIA医疗与生命科学全球总监Rory Kelleher在GTC华盛顿特区医疗专场上表示，面对2030年预计1100万医护人员缺口，行业需要面向专业任务的“超级智能体”，而非通用智能体。",
+      "summary": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。",
       "details": {
-        "overview": "NVIDIA医疗与生命科学全球总监Rory Kelleher在GTC华盛顿特区医疗专场上表示，面对2030年预计1100万医护人员缺口，行业需要面向专业任务的“超级智能体”，而非通用智能体。他介绍了Parabricks、cuPotential、MONAI、RFD4-Proteina和CodonFM 5B等NVIDIA加速工具，并邀请Aidoc与Therna Biosciences高管分享影像诊断与RNA药物设计案例；Nesa的虚拟护士平台已部署约8000间病房。",
+        "overview": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。厂商回顾研究与护理项目报告不等同独立临床验证；虚拟护士也不能直接理解为无人AI护士。",
         "keyPoints": [
-          "Kelleher称医疗需要面向假设设计与分子模拟等专业任务的超级智能体，而非通用智能体。",
-          "Radiology Partners用MONAI分析10万张胸片，内部回顾研究报告10种病症平均检出率提升超40%。",
-          "Nesa虚拟护士平台部署约8000间病房，报告护理项目中致伤跌倒减少38%。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "Radiology Partners使用MONAI，在10万张胸片的内部回顾研究中报告十种病症平均检出率提升超过40%。",
+          "Nesa平台连接患者与远程护士，部署约8000间病房、主要位于美国；远程护士补充现场护理。",
+          "Nesa报告其护理项目致伤跌倒减少38%；结合Cosmos推理及Canary语音模型在Epic汇总病房活动为下一阶段计划。"
+        ]
       }
     },
     {
       "id": "d0cf6183d2fcc347",
       "section": "news",
       "category": "工具动态",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "title": "Gemini API 推出对话中途指令功能",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "date": "2026-12-04",
       "source": "Google 官方博客",
@@ -101837,11 +101837,11 @@
       "titleZh": "Gemini API 推出对话中途指令功能",
       "summary": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。",
       "details": {
-        "overview": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。此前若改写系统指令或工具列表，缓存会被作废，模型需重新处理全部对话历史，增加成本与延迟；常见变通做法是把新指令塞进用户消息，但其权威性不足且易被用户模仿。新方案通过 Interactions API 在任意轮次插入 system_input 步骤，其效力等同顶层系统指令并优先于用户消息，此前轮次仍可复用缓存。该功能目前以公开预览形式提供。",
+        "overview": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。此前若改写系统指令或工具列表，缓存会被作废，模型需重新处理全部对话历史，增加成本与延迟；常见变通做法是把新指令塞进用户消息，但其权威性不足且易被用户模仿。新方案通过 Interactions API 在任意轮次插入 system_input 步骤，其效力等同顶层系统指令并优先于用户消息，此前轮次仍可复用缓存。该功能目前以预览形式提供。",
         "keyPoints": [
           "通过 Interactions API 在任意轮次插入 system_input，效力等同顶层系统指令且优先于用户消息。",
           "工具更新用 added_tools 与 removed_tools 完成，顶层工具列表保持不变以复用缓存。",
-          "目前仅支持函数工具更新，不支持 MCP 服务器工具；system_input 不单独收费。"
+          "目前只支持函数工具更新，不支持MCP服务器工具；system_input无额外专项费用，但其中token仍按标准输入token费率计费。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       }
@@ -101849,8 +101849,8 @@
     {
       "id": "35667308eb7acd99",
       "section": "news",
-      "category": "工具动态",
-      "title": "The latest AI news we announced in November 2026",
+      "category": "行业新闻",
+      "title": "2026年11月我们发布的最新AI动态",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "date": "2026-12-04",
       "source": "Google 官方博客",
@@ -101861,13 +101861,13 @@
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
       "titleEn": "The latest AI news we announced in November 2026",
       "titleZh": "2026年11月我们发布的最新AI动态",
-      "summary": "这是谷歌官方对2026年11月AI发布的月度汇总。",
+      "summary": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。",
       "details": {
-        "overview": "这是谷歌官方对2026年11月AI发布的月度汇总。文中称，本月重点为扩展Gemini 4系列，推出Neon、Carbon、Hydrogen三款模型，分别面向快速任务与深度推理、长周期复杂项目、日常编码与智能体工作流；同时开放实时世界生成模型Genie 4，发布Gemini Omni 1.2 Flash视频生成，并更新搜索、任务助手、智能眼镜、Pixel及第八代TPU等。内容属厂商自述，未提供独立评测细节。",
+        "overview": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。这是新发布的回顾文章，其中产品事件不能当作12月3日首次发生。",
         "keyPoints": [
           "谷歌称Gemini 4系列新增Neon、Carbon、Hydrogen三款模型，覆盖不同任务场景。",
-          "Genie 4面向符合资格的AI Ultra订阅者开放，支持自然语言实时调整生成世界。",
-          "Gemini Omni 1.2 Flash支持原生15秒视频与多轮对话编辑，官方称成本降低30%。"
+          "Genie 4在更新后的Project Genie向符合资格AI Ultra订阅者开放；原文也列出Gemini API与AI Studio开发入口。",
+          "回顾称Omni 1.2 Flash支持原生15秒视频与多轮编辑，并提到30%较低成本；具体定价比较须查看对应产品发布原文。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       }
@@ -101876,7 +101876,7 @@
       "id": "4cddeb12aca27c44",
       "section": "news",
       "category": "工具动态",
-      "title": "3 Gemini holiday trends — and prompts to try",
+      "title": "Gemini 假日使用三大趋势及可尝试的提示词",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "date": "2026-12-03",
       "source": "Google 官方博客",
@@ -101902,7 +101902,7 @@
       "id": "5268bd3b6a3994ca",
       "section": "news",
       "category": "工具动态",
-      "title": "How agents are reshaping software engineering",
+      "title": "智能体如何重塑软件工程",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "date": "2026-12-01",
       "source": "Google 官方博客",
@@ -101910,14 +101910,15 @@
       "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
       "publishedAt": "2026-11-30T17:00:00+00:00",
       "titleEn": "How agents are reshaping software engineering",
-      "titleZh": "How agents are reshaping software engineering",
+      "titleZh": "智能体如何重塑软件工程",
       "summary": "这是谷歌DeepMind旗下Google Antigravity负责人Varun Mohan的访谈，介绍该团队在Antigravity中推出的Orchestrator、/swarm和Remote Agents等智能体功能，以及Gemini 4 Neon、Hydrogen、Carbon三款模型如何在同一任务中分工协作。",
       "details": {
         "overview": "这是谷歌DeepMind旗下Google Antigravity负责人Varun Mohan的访谈，介绍该团队在Antigravity中推出的Orchestrator、/swarm和Remote Agents等智能体功能，以及Gemini 4 Neon、Hydrogen、Carbon三款模型如何在同一任务中分工协作。Mohan称Orchestrator可在任务中途动态切换模型，/swarm则并行调度多个智能体并配验证智能体。他还谈到代码库需为智能体测试与自我修正而设计，并称逾10万名谷歌员工日常使用构成其最重要的检验场。",
         "keyPoints": [
           "Orchestrator在单个任务内动态切换Carbon与Hydrogen，作者称Terminal-Bench 4.0上接近Carbon成功率且快19%。",
           "/swarm在隔离工作区并行调度多个智能体，配验证智能体跑测试并审查改动，避免编辑冲突。",
-          "作者强调快速确定性测试、清晰编译与lint信号等可验证性设计是智能体可靠自我修正的前提。"
+          "作者强调快速确定性测试、清晰编译与lint信号等可验证性设计是智能体可靠自我修正的前提。",
+          "Orchestrator所报Terminal-Bench 4.0比较同时称使用配额减少24%；逾10万名员工每日使用对象包括Antigravity与Gemini 4。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       }
@@ -101926,7 +101927,7 @@
       "id": "2728947f91a94676",
       "section": "news",
       "category": "工具动态",
-      "title": "We're rolling out a new model training control for Search Services History.",
+      "title": "我们正在为搜索服务历史记录推出新的模型训练控制",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "date": "2026-11-30",
       "source": "Google 官方博客",
@@ -101949,8 +101950,8 @@
     {
       "id": "998baf4d09bbed53",
       "section": "news",
-      "category": "工具动态",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "category": "行业新闻",
+      "title": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "date": "2026-11-25",
       "source": "Google 官方博客",
@@ -101961,7 +101962,7 @@
       "titleZh": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
       "summary": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。",
       "details": {
-        "overview": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。合作将Gemini整合进整个球队生态：球迷在大通中心可通过互动视频板获得更具互动性的比赛日体验，居家球迷也可在数字渠道获得类似体验；幕后方面，金州勇士将部署Gemini for business构建定制AI代理，帮助商业与篮球运营团队更高效工作。文章称金州自2019年起作为大通中心创始合作伙伴已使用其生成式AI工具改善运营。",
+        "overview": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。合作将Gemini整合进整个球队生态：球迷在大通中心可通过互动视频板获得更具互动性的比赛日体验，居家球迷也可在数字渠道获得类似体验；幕后方面，金州勇士将部署Gemini for business构建定制AI代理，帮助商业与篮球运营团队更高效工作。双方合作可追溯至2019年；这不表示生成式AI工具在2019年已投入该合作。",
         "keyPoints": [
           "Gemini成为勇士、瓦尔基里队和大通中心的官方AI助手及企业LLM合作伙伴。",
           "球迷端将获得大通中心互动视频板与数字渠道的互动观赛体验。",
@@ -101974,7 +101975,7 @@
       "id": "bfaec7e81873b144",
       "section": "news",
       "category": "工具动态",
-      "title": "A more tailored Google Search that’s uniquely yours",
+      "title": "更贴合你个人需求的 Google 搜索",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "date": "2026-11-24",
       "source": "Google 官方博客",
@@ -101983,22 +101984,21 @@
       "publishedAt": "2026-11-23T17:00:00+00:00",
       "titleEn": "A more tailored Google Search that’s uniquely yours",
       "titleZh": "更贴合你个人需求的 Google 搜索",
-      "summary": "Google 搜索产品副总裁 Robby Stein 宣布，AI Mode 的 Personal Intelligence 新增可选择性连接的 Google Wallet 与 Google Drive，Gemini 应用也将在未来数周内接入。",
+      "summary": "Google介绍AI Mode的Personal Intelligence个性化连接。",
       "details": {
-        "overview": "Google 搜索产品副总裁 Robby Stein 宣布，AI Mode 的 Personal Intelligence 新增可选择性连接的 Google Wallet 与 Google Drive，Gemini 应用也将在未来数周内接入。用户授权后，搜索可结合消费记录、文档和聊天内容给出个性化回答，例如梳理财务目标、优化信用卡返现类别，或依据散落在文档中的信息生成项目准备计划。Google 强调连接由用户主动开启、可随时关闭，AI Mode 只能读取 Wallet 信息，不能移动或管理资金。",
+        "overview": "Google介绍AI Mode的Personal Intelligence个性化连接。Wallet从公告当日开始推出，Drive及Gemini应用支持是未来数周的安排。",
         "keyPoints": [
-          "Personal Intelligence 新增 Google Wallet 与 Drive，Gemini 应用将在未来数周接入。",
-          "连接 Wallet 后可分析消费习惯、优化返现与积分，但 AI Mode 仅能读取，不能动用资金。",
-          "用户需在搜索个性化设置中主动选择连接，并可随时开启或关闭。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "用户主动选择连接Wallet后，AI Mode可分析消费及奖励信息，仅读取，不能移动或管理资金。",
+          "Drive连接与Gemini应用支持将在未来数周跟进；不能将这些未来安排写成公告当日全部可用。",
+          "连接由用户主动开启，可在个性化设置随时开关。"
+        ]
       }
     },
     {
       "id": "8f91265dbd4e2cd6",
       "section": "news",
-      "category": "工具动态",
-      "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+      "category": "行业新闻",
+      "title": "体验埃丝特·马赫兰古博士的艺术与遗产",
       "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
       "date": "2026-11-11",
       "source": "Google 官方博客",
@@ -102007,15 +102007,14 @@
       "publishedAt": "2026-11-11T09:00:00+00:00",
       "titleEn": "Experience the art and legacy of Dr. Esther Mahlangu",
       "titleZh": "体验埃丝特·马赫兰古博士的艺术与遗产",
-      "summary": "谷歌艺术与文化上线南非艺术家埃丝特·马赫兰古博士的首个在线回顾展，以纪念其91岁生日。",
+      "summary": "Google Arts & Culture介绍埃丝特·马赫兰古博士在线回顾展，由多家文化机构合作呈现，并使用AI辅助重现未被影像记录的早年记忆。",
       "details": {
-        "overview": "谷歌艺术与文化上线南非艺术家埃丝特·马赫兰古博士的首个在线回顾展，以纪念其91岁生日。稿件称，展览由Nontobeko Ntombela策划，汇集45个以上策展故事、档案材料与壁画，并与多家机构合作。因档案缺少1980年前资料，团队依据她本人讲述，用AI生成静态图像再经Veo转为视频，重现其童年记忆。作者希望借此保存恩德贝莱文化并让全球观众了解其艺术历程。",
+        "overview": "Google Arts & Culture介绍埃丝特·马赫兰古博士在线回顾展，由多家文化机构合作呈现，并使用AI辅助重现未被影像记录的早年记忆。",
         "keyPoints": [
-          "首个在线回顾展含45个以上故事、档案与壁画，联合多家博物馆呈现。",
-          "档案缺1980年前记录，团队据其口述用AI生成图像并以Veo转为视频。",
-          "项目由策展、谷歌DeepMind与实验室及合成记忆团队协作完成。"
-        ],
-        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+          "原文摘要称45个以上故事，正文称45个以上展览，数量口径须对照原文，不混同独立作品数量。",
+          "团队结合档案材料与艺术家记忆生成静态图像，再用Veo转换为视频；重现影像不是真实历史拍摄。",
+          "项目结合策展档案、Google DeepMind、Arts & Culture Lab与Domestic Data Streamers合成记忆研究。"
+        ]
       }
     },
     {
@@ -102028,7 +102027,7 @@
       "source": "ChatGPT Learn changelog",
       "recommended": false,
       "titleZh": "Codex 调整 GPT-5.6 Sol 与 Terra 模型选项",
-      "summary": "Codex于12月2日从大多数用户的模型选择器移除GPT-5.6 Sol与Terra。现有聊天仍可继续，自动切换是12月23日起的后续安排。",
+      "summary": "Codex于12月2日从大多数用户的模型选择器移除GPT-5.6 Sol与Terra。",
       "details": {
         "overview": "Codex于12月2日从大多数用户的模型选择器移除GPT-5.6 Sol与Terra。现有聊天仍可继续，自动切换是12月23日起的后续安排。",
         "keyPoints": [
