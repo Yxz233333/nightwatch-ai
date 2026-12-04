@@ -1,0 +1,27 @@
+{
+  "id": "ae4293ffcadc3da4",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Intuit 与 OpenAI 合作构建 NightFalcon，保障复杂工作流安全",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "date": "2026-12-03",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T14:00:00+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "titleZh": "Intuit 与 OpenAI 合作构建 NightFalcon，保障复杂工作流安全",
+  "summary": "Intuit 与 OpenAI 合作开发了 AI 安全审查系统 NightFalcon，用于检查跨服务和代码仓库的复杂业务工作流中的安全缺陷。",
+  "details": {
+    "overview": "Intuit 与 OpenAI 合作开发了 AI 安全审查系统 NightFalcon，用于检查跨服务和代码仓库的复杂业务工作流中的安全缺陷。该系统结合 Intuit 的业务上下文与 OpenAI 模型能力，先构建应用代码图，再由智能体排查授权缺口、过度权限和缺失认证等问题，高严重度发现还会经过对抗性复核。Intuit 称其自身使用中 87% 的发现为已修复的确认漏洞，其余为良性。Intuit 已将 NightFalcon 开源，供其他安全团队参考和贡献。",
+    "keyPoints": [
+      "NightFalcon 结合 Intuit 业务上下文与 OpenAI 模型，审查跨服务业务规则和权限。",
+      "系统先构建代码图，再由智能体排查授权缺口、过度权限和缺失认证等问题。",
+      "Intuit 称 87% 的发现为已修复确认漏洞，其余为良性，并已开源该项目。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

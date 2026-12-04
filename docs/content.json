@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-03T00:02:08.975Z",
-  "contentUpdatedAt": "2026-12-03T08:01:58+08:00",
+  "syncedAt": "2026-12-04T00:03:51.575Z",
+  "contentUpdatedAt": "2026-12-04T08:03:45+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-03",
+    "requestedThrough": "2026-12-04",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,8 +48,8 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1243,
-      "NVIDIA 官方博客": 384,
+      "Codex GitHub Releases": 1258,
+      "NVIDIA 官方博客": 387,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
@@ -77,27 +77,28 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 12,
+      "Google 官方博客": 20,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 14,
-      "Hugging Face 原作者博客": 18,
+      "OpenAI 官方发布": 21,
+      "Hugging Face 原作者博客": 21,
       "OpenAI 官方法务指南": 1,
-      "Microsoft Research 官方研究博客": 1
+      "Microsoft Research 官方研究博客": 1,
+      "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4337,
+    "total": 4374,
     "byMonth": {
       "2026-12": {
-        "news": 27,
-        "codex": 21,
+        "news": 43,
+        "codex": 37,
         "chatgpt": 5
       },
       "2026-11": {
         "codex": 76,
         "chatgpt": 20,
-        "news": 180,
+        "news": 185,
         "papers": 9
       },
       "2026-10": {
@@ -175,27 +176,27 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-03T08:01:58+08:00",
+    "lastCheckedAt": "2026-12-04T08:03:45+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-03T08:01:58+08:00",
-      "addedArticles": 23,
-      "recommendationsAdded": 6,
+      "checkedAt": "2026-12-04T08:03:45+08:00",
+      "addedArticles": 37,
+      "recommendationsAdded": 11,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增3项ChatGPT逐步推出更新及12个CLI正式或测试版本；alpha.11与.13仅标签尚无发布正文，暂不收录。保留地区、套餐、批准与测试状态。"
+          "result": "ChatGPT发布说明最新仍12月2日；补Codex旧模型选择器下线与12月23日迁移安排。新增15个实际发布alpha，.11与.28仅标签暂不收录。"
         },
         {
-          "source": "OpenAI / DeepMind / HF / NVIDIA",
-          "result": "新增8篇一手资料，其中含按原始日期补录的Gemini历史消息。逐项修订倍数、预览资格、未来眼镜上市、评测方法及估计限定。dots博客与发布说明同事件去重。"
+          "source": "OpenAI / Google / HF / NVIDIA",
+          "result": "新增21篇一手资料含按真实日期历史补漏。核查并修正预览计费、未来Drive支持、护士身份、基准条件、模型许可表述；11月回顾明确不是全部产品今日首发。联合PQC声明以可读OpenAI原文收录，不复制Anthropic同事件。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留，未发现目录变化。"
+          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留。"
         },
         {
-          "source": "Anthropic / Microsoft / Meta / DeepSeek",
-          "result": "已刷新官方索引，未核实额外新增；首页及部分频道核查不代表所有分页完整。"
+          "source": "Anthropic / Microsoft / Meta",
+          "result": "刷新官方索引，联合PQC声明跨站去重，Research最新11月30日研究已收录；Meta首页核查不代表全部分页。"
         }
       ],
       "partialSources": [
@@ -209,13 +210,17 @@
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403，Research另核查。"
+          "result": "HTTP403。"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news",
+          "result": "访问失败，未把未核实内容视为无更新。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "今日推荐仅精确发布时间落在滚动24小时内的消息，日期未详不补位。",
-        "Meta分页、微软其他企业频道及中文厂商历史仍有缺口。"
+        "保留2025-09-01起全部旧ID与历史，不宣称全网穷尽。",
+        "滚动24小时推荐只据精确发布时间；历史归档不补位。",
+        "部分厂商分页、企业频道及中文厂商历史仍有缺口。"
       ]
     }
   },
@@ -105840,6 +105845,914 @@
       "publishedAt": "2026-12-02T02:16:28Z",
       "releaseChannel": "stable",
       "status": "已发布正式版；功能条件见详情。",
+      "interest": []
+    },
+    {
+      "id": "5a2176676034f034",
+      "section": "news",
+      "category": "工具动态",
+      "title": "我们如何衡量对齐",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T12:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How we measure alignment",
+      "titleZh": "我们如何衡量对齐",
+      "summary": "OpenAI在2026年12月3日的安全与对齐文章中说明，对齐进展离不开可测量的证据，但无法穷举所有环境，只能依赖受限场景中的评测与观察作为代理，核心问题是这些测量能否泛化到陌生情境。",
+      "details": {
+        "overview": "OpenAI在2026年12月3日的安全与对齐文章中说明，对齐进展离不开可测量的证据，但无法穷举所有环境，只能依赖受限场景中的评测与观察作为代理，核心问题是这些测量能否泛化到陌生情境。文章介绍其投入的三种测量路径：用静态评测衡量已知风险、在生产环境中观察真实任务行为、以及用审计智能体对抗性地诱发失配。作者称三者各有局限、适用于不同问题，合起来比任何单一方法提供更强证据，并强调随模型能力提升，原有证据可能不再充分。",
+        "keyPoints": [
+          "静态评测可跨模型代际追踪已知失败模式，但易受模型“评测意识”与元博弈影响。",
+          "训练与内部部署监控能发现意外失败，但用户任务变化使模型比较困难，罕见失败需长期观察。",
+          "审计智能体以大量算力主动诱发失配，可发现常规测试遗漏的问题，但结果受方法与搜索预算影响。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "ae4293ffcadc3da4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Intuit 与 OpenAI 合作构建 NightFalcon，保障复杂工作流安全",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "2026-12-03",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "titleZh": "Intuit 与 OpenAI 合作构建 NightFalcon，保障复杂工作流安全",
+      "summary": "Intuit 与 OpenAI 合作开发了 AI 安全审查系统 NightFalcon，用于检查跨服务和代码仓库的复杂业务工作流中的安全缺陷。",
+      "details": {
+        "overview": "Intuit 与 OpenAI 合作开发了 AI 安全审查系统 NightFalcon，用于检查跨服务和代码仓库的复杂业务工作流中的安全缺陷。该系统结合 Intuit 的业务上下文与 OpenAI 模型能力，先构建应用代码图，再由智能体排查授权缺口、过度权限和缺失认证等问题，高严重度发现还会经过对抗性复核。Intuit 称其自身使用中 87% 的发现为已修复的确认漏洞，其余为良性。Intuit 已将 NightFalcon 开源，供其他安全团队参考和贡献。",
+        "keyPoints": [
+          "NightFalcon 结合 Intuit 业务上下文与 OpenAI 模型，审查跨服务业务规则和权限。",
+          "系统先构建代码图，再由智能体排查授权缺口、过度权限和缺失认证等问题。",
+          "Intuit 称 87% 的发现为已修复确认漏洞，其余为良性，并已开源该项目。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "b289f812aadabe35",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Pillsbury 重新思考如何获取其集体法律知识",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "date": "2026-12-03",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Pillsbury is rethinking access to its collective legal knowledge",
+      "titleZh": "Pillsbury 重新思考如何获取其集体法律知识",
+      "summary": "OpenAI 发布的企业案例介绍，Pillsbury 律所首席 AI 官 Oz Benamram 谈如何借助 ChatGPT Enterprise 让律师调用律所积累的既往工作成果。",
+      "details": {
+        "overview": "OpenAI 发布的企业案例介绍，Pillsbury 律所首席 AI 官 Oz Benamram 谈如何借助 ChatGPT Enterprise 让律师调用律所积累的既往工作成果。他以并购交易条款为例：律师可检索过去五年可比交易中某条款的表述，比较并找出最常见措辞，作为处理新事项的参考。他强调工具将答案锚定在来源上，便于律师核对，但看到来源本身并不等于答案准确，法律判断仍由律师作出。文章还谈及推动律师理解变革、让客户感受到成效，以及未来重塑并购流程的长期设想。",
+        "keyPoints": [
+          "Pillsbury 使用 ChatGPT Enterprise，目标是让律师便捷调用律所集体知识。",
+          "并购条款示例中，AI 可检索可比交易、比较条款并呈现最常见措辞。",
+          "Benamram 强调答案锚定来源供核对，法律判断仍留在律师手中。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "b4707cb28bc92469",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Leave a Nest 的 CIO 如何用他的 dot 发现一张过时的幻灯片",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "date": "2026-12-03",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "titleEn": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "titleZh": "Leave a Nest 的 CIO 如何用他的 dot 发现一张过时的幻灯片",
+      "summary": "该文介绍 OpenAI 客户案例：Leave a Nest 的 CIO George Yoshida 在 2026 年 11 月 Salesforce World Tour Tokyo 工作坊前一天，收到其 dot（OpenAI 的 AI 代理）的提示，指出 Google Slides 第 37 页关于 Slack 移动端可打开小于 1 MB HTML 文件的说明已过时，并给出替换文字建议。",
+      "details": {
+        "overview": "该文介绍 OpenAI 客户案例：Leave a Nest 的 CIO George Yoshida 在 2026 年 11 月 Salesforce World Tour Tokyo 工作坊前一天，收到其 dot（OpenAI 的 AI 代理）的提示，指出 Google Slides 第 37 页关于 Slack 移动端可打开小于 1 MB HTML 文件的说明已过时，并给出替换文字建议。文中还描述他用 dot 在 Slack 中处理员工 ChatGPT 用量限额申请、汇总多工具信息，以及 dot 主动提醒他一条可能被忽略的数据泄露担忧帖。作者称截至 2026 年 11 月 10 日该集团有 44 个活跃 dot。",
+        "keyPoints": [
+          "dot 未被要求检查幻灯片，却主动指出第 37 页说明与已确认信息不符并建议替换文字。",
+          "员工的 ChatGPT 用量限额申请、审核与调整可在同一 Slack 线程内完成。",
+          "Yoshida 称 dot 主动找到一条他未加入频道的外部人员数据泄露担忧帖，该担忧源于误解。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "25501e737c79ef0a",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "关于向后量子密码学过渡的联合声明",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "date": "2026-12-02",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "titleEn": "Joint statement on transition to post-quantum cryptography",
+      "titleZh": "关于向后量子密码学过渡的联合声明",
+      "summary": "该声明由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文联合发布，表示强烈支持美国政府敦促各组织迁移至美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准算法的指导意见，并呼吁尽快加速迁移。",
+      "details": {
+        "overview": "该声明由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文联合发布，表示强烈支持美国政府敦促各组织迁移至美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准算法的指导意见，并呼吁尽快加速迁移。声明称，这些公司正致力于帮助各组织和政府在互联网范围内落实这一转变。原文未披露具体迁移时间表、技术细节或实施范围。",
+        "keyPoints": [
+          "八家科技公司联合发声，支持美国政府推动采用NIST后量子密码学标准的指导意见。",
+          "声明呼吁各组织尽快加速向后量子算法的迁移，并称正协助组织和政府落实。",
+          "原文未给出具体迁移时间表、技术方案或实施范围等细节。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a4f620ee08a6acc4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "date": "2026-12-02",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "titleZh": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
+      "summary": "OpenAI发布客户案例，介绍GoDaddy使用OpenAI Daybreak构建AI辅助渗透测试平台。",
+      "details": {
+        "overview": "OpenAI发布客户案例，介绍GoDaddy使用OpenAI Daybreak构建AI辅助渗透测试平台。该平台在每次新产品或重大功能上线时自动执行安全测试，使测试成为产品交付流程的一部分。GoDaddy分别使用Daybreak Blue辅助开发者进行代码审查和漏洞分级，使用Daybreak Red从攻击者视角开展红队测试。其首席信息安全官表示，AI帮助公司在维持产品开发速度的同时避免引入新的安全风险，公司还计划将相关能力扩展到遗留系统。",
+        "keyPoints": [
+          "GoDaddy用Daybreak构建AI辅助渗透测试平台，自动覆盖新产品与重大功能的安全测试。",
+          "Daybreak Blue用于代码审查与漏洞分级，Daybreak Red用于红队测试，二者配合覆盖不同安全环节。",
+          "GoDaddy计划把Daybreak能力扩展到遗留系统，并关注系统间依赖关系带来的风险扩散。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "bad084a85b6154b4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Momentic 打造随产品变化而自适应的软件测试",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "date": "2026-12-02",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Momentic builds software tests that adapt as products change",
+      "titleZh": "Momentic 打造随产品变化而自适应的软件测试",
+      "summary": "OpenAI 发布的创业公司案例介绍称，Momentic 从基于选择器的自动化转向基于意图的验证：工程师描述预期行为，由智能体决定如何执行与校验。",
+      "details": {
+        "overview": "OpenAI 发布的创业公司案例介绍称，Momentic 从基于选择器的自动化转向基于意图的验证：工程师描述预期行为，由智能体决定如何执行与校验。其自维护测试套件借助 GPT‑6.2 Sol 与 GPT‑6 Luna，在产品界面或流程变化时识别新工作流并更新测试；另有 AI 质量工程师 Mo，可对网页、移动端和桌面应用做缺陷排查并提交复现步骤。文中还给出提交测试量与会话数等数据，并称在自建公开基准 QA Bench 中 Mo 发现的已标注缺陷数高于 Claude Code 的最佳配置。",
+        "keyPoints": [
+          "Momentic 以意图描述替代选择器脚本，智能体负责执行与校验测试。",
+          "自维护套件在流程变化时更新测试，Mo 可排查缺陷并附复现材料。",
+          "作者自建QA Bench比较四个开源应用，在同简报、同时间限制及无源码条件下，报告Mo发现已标注缺陷数为Claude Code最佳配置的4.6倍。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "130f2b034c95ea6f",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Molmo 3：为开放视觉语言模型引入3D理解与定位能力",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "titleZh": "Molmo 3：为开放视觉语言模型引入3D理解与定位能力",
+      "summary": "Ai2发布开放权重、数据与代码的视觉语言模型系列Molmo 3，在保留Molmo 2图像与视频理解能力的基础上，加入场景几何理解、3D定位以及空间与具身推理。",
+      "details": {
+        "overview": "Ai2发布开放权重、数据与代码的视觉语言模型系列Molmo 3，在保留Molmo 2图像与视频理解能力的基础上，加入场景几何理解、3D定位以及空间与具身推理。作者称其可估计物体距离、表面朝向，并在不同相机视角间定位同一点、识别点是否被遮挡，还能用点、分割掩码或3D包围盒按自然语言描述定位物体。发布4B与8B权重、训练数据与代码，并附11个新数据集和11项评测基准。",
+        "keyPoints": [
+          "沿用MolmoPoint的注意力式指向架构，用特殊token定位图像位置，并扩展出原生分割能力",
+          "作者称在点深度、点法向及2D/3D多视角指向上超过所比较闭源模型；对开放模型的领先分别限原文列出的2D指向、空间问答和分割等任务。",
+          "构建11个新数据集，含DepthPoints、NormPoints、MultiViewPoints与指令定位数据集DoPoints"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f1ebe6e3c23d7526",
+      "section": "news",
+      "category": "模型动态",
+      "title": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "2026-12-03",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T05:01:31+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "titleZh": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
+      "summary": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。",
+      "details": {
+        "overview": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。作者称开放Apache 2.0权重并用于研究和教育，具体使用须核对模型卡与许可。以下性能为作者测试。",
+        "keyPoints": [
+          "850M在26项基准平均69.30，作者称为其所测4B以下模型最高；Galaxy S26+实测不到4秒、内存1.2GB。",
+          "490M由Qwen3.5-0.8B经剪枝及恢复训练得到，分数60.98对原基座59.70；所谓保留88%性能比较对象为850M旗舰版。",
+          "提供safetensors与GGUF权重，支持Transformers、vLLM、llama.cpp及QVAC SDK；不将作者所测设备结果视为全部手机保证。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "9d2842646890ae58",
+      "section": "news",
+      "category": "工具动态",
+      "title": "完全在 Hub 上评测智能体",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "date": "2026-11-28",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Evaluating agents entirely on the Hub",
+      "titleZh": "完全在 Hub 上评测智能体",
+      "summary": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。",
+      "details": {
+        "overview": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。六个模型均使用Terminus-2，其中三个另使用Codex；不是六个均双框架。",
+        "keyPoints": [
+          "PLE含29个任务，为需同意条款的访问受限数据集；条款禁止再分发任务内容，含任务的轨迹等须保持私有。",
+          "Hy4在所测六模型Terminus-2结果中最高0.349；GLM-5.3-Flash在Terminus-2为0.273、Codex为0.152，框架会影响成绩。",
+          "这些不是官方榜单提交。Terminus-2无图像输入、限150轮；Landlock按端口而非地址过滤，UDP未阻断，不视作全面网络隔离。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "052303f2310f6eb9",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "从开关到调光器：NVIDIA的Vladimir Troy与Warren Barkley谈与电网协同的数据中心",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "date": "2026-12-04",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T23:41:53+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "titleZh": "从开关到调光器：NVIDIA的Vladimir Troy与Warren Barkley谈与电网协同的数据中心",
+      "summary": "NVIDIA介绍让数据中心配合电网调节负荷的DSX平台。",
+      "details": {
+        "overview": "NVIDIA介绍让数据中心配合电网调节负荷的DSX平台。需求响应估计和供电容量提案不等于已完成扩容。",
+        "keyPoints": [
+          "Barkley称若数据中心每年约0.5%时间（44小时）削减用电，美国电网可释放约100吉瓦容量；这是演讲中的估计。",
+          "Eos证明可按要求降低用电后，Silicon Valley Power通过FLIP项目提出把供电容量由约9兆瓦提升至11兆瓦，并非扩容已实施。",
+          "DSX MaxLPS可在机架间调配功率；45°C冷却液闭式循环可配干冷器，减少蒸发耗水。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "7dc6a0d1dcbe03cb",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "date": "2026-12-04",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T17:43:50+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "titleZh": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
+      "summary": "NVIDIA介绍量子纠错、仿真与硬件校准进展。",
+      "details": {
+        "overview": "NVIDIA介绍量子纠错、仿真与硬件校准进展。初步基准与单次演示不能推广成所有量子系统性能保证。",
+        "keyPoints": [
+          "演讲展示的初步结果中，LPU在Gross码与表面码解码基准超过所比较FPGA。",
+          "展示的Gross码基准中，CUDA-Q QEC更新在同一Blackwell GPU上解码吞吐是领先替代方案的6倍。",
+          "Atom Computing用Ising校准模型构建的智能体在所述演示中诊断并修复其系统错误，恢复峰值保真度。Infleqtion引入量子处理器仍为计划。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "fc4721d50f56aa11",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "date": "2026-12-04",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T16:00:33+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "titleZh": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
+      "summary": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。",
+      "details": {
+        "overview": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。厂商回顾研究与护理项目报告不等同独立临床验证；虚拟护士也不能直接理解为无人AI护士。",
+        "keyPoints": [
+          "Radiology Partners使用MONAI，在10万张胸片的内部回顾研究中报告十种病症平均检出率提升超过40%。",
+          "Nesa平台连接患者与远程护士，部署约8000间病房、主要位于美国；远程护士补充现场护理。",
+          "Nesa报告其护理项目致伤跌倒减少38%；结合Cosmos推理及Canary语音模型在Epic汇总病房活动为下一阶段计划。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "d0cf6183d2fcc347",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Gemini API 推出对话中途指令功能",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-04",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing mid-conversation instructions in the Gemini API",
+      "titleZh": "Gemini API 推出对话中途指令功能",
+      "summary": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。",
+      "details": {
+        "overview": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。此前若改写系统指令或工具列表，缓存会被作废，模型需重新处理全部对话历史，增加成本与延迟；常见变通做法是把新指令塞进用户消息，但其权威性不足且易被用户模仿。新方案通过 Interactions API 在任意轮次插入 system_input 步骤，其效力等同顶层系统指令并优先于用户消息，此前轮次仍可复用缓存。该功能目前以预览形式提供。",
+        "keyPoints": [
+          "通过 Interactions API 在任意轮次插入 system_input，效力等同顶层系统指令且优先于用户消息。",
+          "工具更新用 added_tools 与 removed_tools 完成，顶层工具列表保持不变以复用缓存。",
+          "目前只支持函数工具更新，不支持MCP服务器工具；system_input无额外专项费用，但其中token仍按标准输入token费率计费。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "35667308eb7acd99",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "2026年11月我们发布的最新AI动态",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "date": "2026-12-04",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The latest AI news we announced in November 2026",
+      "titleZh": "2026年11月我们发布的最新AI动态",
+      "summary": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。",
+      "details": {
+        "overview": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。这是新发布的回顾文章，其中产品事件不能当作12月3日首次发生。",
+        "keyPoints": [
+          "谷歌称Gemini 4系列新增Neon、Carbon、Hydrogen三款模型，覆盖不同任务场景。",
+          "Genie 4在更新后的Project Genie向符合资格AI Ultra订阅者开放；原文也列出Gemini API与AI Studio开发入口。",
+          "回顾称Omni 1.2 Flash支持原生15秒视频与多轮编辑，并提到30%较低成本；具体定价比较须查看对应产品发布原文。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4cddeb12aca27c44",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Gemini 假日使用三大趋势及可尝试的提示词",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "date": "2026-12-03",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "recommendedOn": "2026-12-04",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "3 Gemini holiday trends — and prompts to try",
+      "titleZh": "Gemini 假日使用三大趋势及可尝试的提示词",
+      "summary": "谷歌基于2026年10月31日至11月29日美国英语用户开启活动记录后的聚合去标识数据，总结出假日期间人们用Gemini应用处理事务的三类趋势：礼物选购、旅行规划和烹饪中的临时食材替换。",
+      "details": {
+        "overview": "谷歌基于2026年10月31日至11月29日美国英语用户开启活动记录后的聚合去标识数据，总结出假日期间人们用Gemini应用处理事务的三类趋势：礼物选购、旅行规划和烹饪中的临时食材替换。文章列出常见送礼对象与预算、热门旅行类型与预算区间，以及感恩节周食材替换查询的高峰时段和缺失最多的食材，并给出可直接使用的提示词示例。这些数据反映使用行为，不构成对效果的独立验证。",
+        "keyPoints": [
+          "礼物查询中，给妈妈及母亲角色的请求约为爸爸及父亲角色的三比二。",
+          "感恩节当天食材替换提问约为平日四倍，高峰在美东时间11点至12点。",
+          "缺失最多的食材包括高汤、黄油、香草与节日香料、淡奶油和牛奶。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "5268bd3b6a3994ca",
+      "section": "news",
+      "category": "工具动态",
+      "title": "智能体如何重塑软件工程",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "date": "2026-12-01",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "titleEn": "How agents are reshaping software engineering",
+      "titleZh": "智能体如何重塑软件工程",
+      "summary": "这是谷歌DeepMind旗下Google Antigravity负责人Varun Mohan的访谈，介绍该团队在Antigravity中推出的Orchestrator、/swarm和Remote Agents等智能体功能，以及Gemini 4 Neon、Hydrogen、Carbon三款模型如何在同一任务中分工协作。",
+      "details": {
+        "overview": "这是谷歌DeepMind旗下Google Antigravity负责人Varun Mohan的访谈，介绍该团队在Antigravity中推出的Orchestrator、/swarm和Remote Agents等智能体功能，以及Gemini 4 Neon、Hydrogen、Carbon三款模型如何在同一任务中分工协作。Mohan称Orchestrator可在任务中途动态切换模型，/swarm则并行调度多个智能体并配验证智能体。他还谈到代码库需为智能体测试与自我修正而设计，并称逾10万名谷歌员工日常使用构成其最重要的检验场。",
+        "keyPoints": [
+          "Orchestrator在单个任务内动态切换Carbon与Hydrogen，作者称Terminal-Bench 4.0上接近Carbon成功率且快19%。",
+          "/swarm在隔离工作区并行调度多个智能体，配验证智能体跑测试并审查改动，避免编辑冲突。",
+          "作者强调快速确定性测试、清晰编译与lint信号等可验证性设计是智能体可靠自我修正的前提。",
+          "Orchestrator所报Terminal-Bench 4.0比较同时称使用配额减少24%；逾10万名员工每日使用对象包括Antigravity与Gemini 4。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2728947f91a94676",
+      "section": "news",
+      "category": "工具动态",
+      "title": "我们正在为搜索服务历史记录推出新的模型训练控制",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-11-30T15:00:00+00:00",
+      "titleEn": "We're rolling out a new model training control for Search Services History.",
+      "titleZh": "我们正在为搜索服务历史记录推出新的模型训练控制",
+      "summary": "谷歌宣布为搜索服务历史记录新增一项设置，让用户保留搜索服务历史记录的同时，选择不让未来在搜索服务（包括谷歌搜索、地图和购物）中的活动被用于训练生成式AI模型。",
+      "details": {
+        "overview": "谷歌宣布为搜索服务历史记录新增一项设置，让用户保留搜索服务历史记录的同时，选择不让未来在搜索服务（包括谷歌搜索、地图和购物）中的活动被用于训练生成式AI模型。该设置将在未来数月内在全球逐步推出，用户可前往搜索服务历史记录页面查看和管理。原文未说明具体上线时间表、覆盖范围细节或技术实现方式。",
+        "keyPoints": [
+          "新增设置允许用户保留搜索服务历史记录，同时退出将其用于训练生成式AI模型。",
+          "适用范围包括谷歌搜索、地图和购物等搜索服务中的未来活动。",
+          "该设置将在未来数月内在全球逐步推出，用户可在搜索服务历史记录页面管理。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "998baf4d09bbed53",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "date": "2026-11-25",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-11-24T16:00:00+00:00",
+      "titleEn": "How Gemini is changing the game for Golden State's organization and fans.",
+      "titleZh": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
+      "summary": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。",
+      "details": {
+        "overview": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。合作将Gemini整合进整个球队生态：球迷在大通中心可通过互动视频板获得更具互动性的比赛日体验，居家球迷也可在数字渠道获得类似体验；幕后方面，金州勇士将部署Gemini for business构建定制AI代理，帮助商业与篮球运营团队更高效工作。双方合作可追溯至2019年；这不表示生成式AI工具在2019年已投入该合作。",
+        "keyPoints": [
+          "Gemini成为勇士、瓦尔基里队和大通中心的官方AI助手及企业LLM合作伙伴。",
+          "球迷端将获得大通中心互动视频板与数字渠道的互动观赛体验。",
+          "球队将用Gemini for business构建定制AI代理，服务商业和篮球运营。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "bfaec7e81873b144",
+      "section": "news",
+      "category": "工具动态",
+      "title": "更贴合你个人需求的 Google 搜索",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "date": "2026-11-24",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-11-23T17:00:00+00:00",
+      "titleEn": "A more tailored Google Search that’s uniquely yours",
+      "titleZh": "更贴合你个人需求的 Google 搜索",
+      "summary": "Google介绍AI Mode的Personal Intelligence个性化连接。",
+      "details": {
+        "overview": "Google介绍AI Mode的Personal Intelligence个性化连接。Wallet从公告当日开始推出，Drive及Gemini应用支持是未来数周的安排。",
+        "keyPoints": [
+          "用户主动选择连接Wallet后，AI Mode可分析消费及奖励信息，仅读取，不能移动或管理资金。",
+          "Drive连接与Gemini应用支持将在未来数周跟进；不能将这些未来安排写成公告当日全部可用。",
+          "连接由用户主动开启，可在个性化设置随时开关。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "8f91265dbd4e2cd6",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "体验埃丝特·马赫兰古博士的艺术与遗产",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+      "date": "2026-11-11",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-11-11T09:00:00+00:00",
+      "titleEn": "Experience the art and legacy of Dr. Esther Mahlangu",
+      "titleZh": "体验埃丝特·马赫兰古博士的艺术与遗产",
+      "summary": "Google Arts & Culture介绍埃丝特·马赫兰古博士在线回顾展，由多家文化机构合作呈现，并使用AI辅助重现未被影像记录的早年记忆。",
+      "details": {
+        "overview": "Google Arts & Culture介绍埃丝特·马赫兰古博士在线回顾展，由多家文化机构合作呈现，并使用AI辅助重现未被影像记录的早年记忆。",
+        "keyPoints": [
+          "原文摘要称45个以上故事，正文称45个以上展览，数量口径须对照原文，不混同独立作品数量。",
+          "团队结合档案材料与艺术家记忆生成静态图像，再用Veo转换为视频；重现影像不是真实历史拍摄。",
+          "项目结合策展档案、Google DeepMind、Arts & Culture Lab与Domestic Data Streamers合成记忆研究。"
+        ]
+      },
+      "interest": []
+    },
+    {
+      "id": "d123d6cb86061b4f",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex 调整 GPT-5.6 Sol 与 Terra 模型选项",
+      "url": "https://learn.chatgpt.com/docs/changelog#retiring-gpt-56-sol-and-terra-in-codex",
+      "date": "2026-12-02",
+      "source": "ChatGPT Learn changelog",
+      "recommended": false,
+      "titleZh": "Codex 调整 GPT-5.6 Sol 与 Terra 模型选项",
+      "summary": "Codex于12月2日从大多数用户的模型选择器移除GPT-5.6 Sol与Terra。",
+      "details": {
+        "overview": "Codex于12月2日从大多数用户的模型选择器移除GPT-5.6 Sol与Terra。现有聊天仍可继续，自动切换是12月23日起的后续安排。",
+        "keyPoints": [
+          "现有聊天可以继续使用；选择器移除不等于历史聊天立即全部换模型。",
+          "12月23日起，受影响聊天下次发消息时自动切换：Sol转GPT-6.2 Sol，Terra转GPT-6.1 Terra。"
+        ]
+      },
+      "status": "模型选择器调整已实施；现有聊天自动迁移计划于12月23日起执行。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "14146139cc74214e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.13 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.13",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.13 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.13 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.13 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T01:18:37Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "22888473cdc3f0c5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.14 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.14 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.14 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.14 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T02:43:33Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "ccccaf4039b56fb2",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.15 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.15 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.15 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.15 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T04:15:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "41cbc655858af458",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.16 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.16",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.16 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.16 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.16 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T05:51:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "0ce75b2fe9a72882",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.17 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.17 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.17 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.17 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T07:23:48Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "649ae49fcaae30e1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.18 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.18",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.18 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.18 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.18 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T09:00:21Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "d068f00a46cadcbb",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.19 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.19 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.19 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.19 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T10:27:27Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "69771adc1007362d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.20 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.20",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.20 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.20 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.20 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T11:21:06Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "35d95353b94557bd",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.21 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.21 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.21 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.21 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T12:46:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "32b421671e3be543",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.22 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.22 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.22 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.22 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T14:10:16Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "cf94a3188ed76d13",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.23 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+      "date": "2026-12-03",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.23 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.23 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.23 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T15:52:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "38b8ae243e2de363",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.24 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.24 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.24 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.24 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T17:43:56Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "5d3dee94cc9cf606",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.25 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.25 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.25 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.25 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T19:14:33Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "441094b53a42afbf",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.26 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.26 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.26 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.26 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T21:02:12Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "e133832b04b93bc5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.27 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.27 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.27 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.27 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-03T22:46:05Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
       "interest": []
     }
   ]

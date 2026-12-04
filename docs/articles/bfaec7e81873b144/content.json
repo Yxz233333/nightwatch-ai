@@ -1,0 +1,24 @@
+{
+  "id": "bfaec7e81873b144",
+  "section": "news",
+  "category": "工具动态",
+  "title": "更贴合你个人需求的 Google 搜索",
+  "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "date": "2026-11-24",
+  "source": "Google 官方博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-11-23T17:00:00+00:00",
+  "titleEn": "A more tailored Google Search that’s uniquely yours",
+  "titleZh": "更贴合你个人需求的 Google 搜索",
+  "summary": "Google介绍AI Mode的Personal Intelligence个性化连接。",
+  "details": {
+    "overview": "Google介绍AI Mode的Personal Intelligence个性化连接。Wallet从公告当日开始推出，Drive及Gemini应用支持是未来数周的安排。",
+    "keyPoints": [
+      "用户主动选择连接Wallet后，AI Mode可分析消费及奖励信息，仅读取，不能移动或管理资金。",
+      "Drive连接与Gemini应用支持将在未来数周跟进；不能将这些未来安排写成公告当日全部可用。",
+      "连接由用户主动开启，可在个性化设置随时开关。"
+    ]
+  },
+  "interest": []
+}

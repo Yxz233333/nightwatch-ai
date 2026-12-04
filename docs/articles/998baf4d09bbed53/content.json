@@ -1,0 +1,25 @@
+{
+  "id": "998baf4d09bbed53",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "date": "2026-11-25",
+  "source": "Google 官方博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-11-24T16:00:00+00:00",
+  "titleEn": "How Gemini is changing the game for Golden State's organization and fans.",
+  "titleZh": "Gemini 如何改变金州勇士队组织与球迷的观赛体验",
+  "summary": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。",
+  "details": {
+    "overview": "谷歌宣布扩大与金州勇士的合作，使 Gemini 成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴和官方生成式AI与企业LLM合作伙伴。合作将Gemini整合进整个球队生态：球迷在大通中心可通过互动视频板获得更具互动性的比赛日体验，居家球迷也可在数字渠道获得类似体验；幕后方面，金州勇士将部署Gemini for business构建定制AI代理，帮助商业与篮球运营团队更高效工作。双方合作可追溯至2019年；这不表示生成式AI工具在2019年已投入该合作。",
+    "keyPoints": [
+      "Gemini成为勇士、瓦尔基里队和大通中心的官方AI助手及企业LLM合作伙伴。",
+      "球迷端将获得大通中心互动视频板与数字渠道的互动观赛体验。",
+      "球队将用Gemini for business构建定制AI代理，服务商业和篮球运营。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

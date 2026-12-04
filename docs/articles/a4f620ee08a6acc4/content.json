@@ -1,0 +1,25 @@
+{
+  "id": "a4f620ee08a6acc4",
+  "section": "news",
+  "category": "工具动态",
+  "title": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "date": "2026-12-02",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "titleZh": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
+  "summary": "OpenAI发布客户案例，介绍GoDaddy使用OpenAI Daybreak构建AI辅助渗透测试平台。",
+  "details": {
+    "overview": "OpenAI发布客户案例，介绍GoDaddy使用OpenAI Daybreak构建AI辅助渗透测试平台。该平台在每次新产品或重大功能上线时自动执行安全测试，使测试成为产品交付流程的一部分。GoDaddy分别使用Daybreak Blue辅助开发者进行代码审查和漏洞分级，使用Daybreak Red从攻击者视角开展红队测试。其首席信息安全官表示，AI帮助公司在维持产品开发速度的同时避免引入新的安全风险，公司还计划将相关能力扩展到遗留系统。",
+    "keyPoints": [
+      "GoDaddy用Daybreak构建AI辅助渗透测试平台，自动覆盖新产品与重大功能的安全测试。",
+      "Daybreak Blue用于代码审查与漏洞分级，Daybreak Red用于红队测试，二者配合覆盖不同安全环节。",
+      "GoDaddy计划把Daybreak能力扩展到遗留系统，并关注系统间依赖关系带来的风险扩散。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

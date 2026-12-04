@@ -1,0 +1,26 @@
+{
+  "id": "7dc6a0d1dcbe03cb",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+  "date": "2026-12-04",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T17:43:50+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+  "titleZh": "NVIDIA的Sam Stanwyck：超级智能、仿真与纠错突破加速量子计算时间线",
+  "summary": "NVIDIA介绍量子纠错、仿真与硬件校准进展。",
+  "details": {
+    "overview": "NVIDIA介绍量子纠错、仿真与硬件校准进展。初步基准与单次演示不能推广成所有量子系统性能保证。",
+    "keyPoints": [
+      "演讲展示的初步结果中，LPU在Gross码与表面码解码基准超过所比较FPGA。",
+      "展示的Gross码基准中，CUDA-Q QEC更新在同一Blackwell GPU上解码吞吐是领先替代方案的6倍。",
+      "Atom Computing用Ising校准模型构建的智能体在所述演示中诊断并修复其系统错误，恢复峰值保真度。Infleqtion引入量子处理器仍为计划。"
+    ]
+  },
+  "interest": []
+}

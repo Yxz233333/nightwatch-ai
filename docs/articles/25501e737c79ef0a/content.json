@@ -1,0 +1,25 @@
+{
+  "id": "25501e737c79ef0a",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "关于向后量子密码学过渡的联合声明",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "date": "2026-12-02",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-02T08:00:00+00:00",
+  "titleEn": "Joint statement on transition to post-quantum cryptography",
+  "titleZh": "关于向后量子密码学过渡的联合声明",
+  "summary": "该声明由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文联合发布，表示强烈支持美国政府敦促各组织迁移至美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准算法的指导意见，并呼吁尽快加速迁移。",
+  "details": {
+    "overview": "该声明由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文联合发布，表示强烈支持美国政府敦促各组织迁移至美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准算法的指导意见，并呼吁尽快加速迁移。声明称，这些公司正致力于帮助各组织和政府在互联网范围内落实这一转变。原文未披露具体迁移时间表、技术细节或实施范围。",
+    "keyPoints": [
+      "八家科技公司联合发声，支持美国政府推动采用NIST后量子密码学标准的指导意见。",
+      "声明呼吁各组织尽快加速向后量子算法的迁移，并称正协助组织和政府落实。",
+      "原文未给出具体迁移时间表、技术方案或实施范围等细节。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

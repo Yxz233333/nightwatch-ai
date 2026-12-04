@@ -1,0 +1,27 @@
+{
+  "id": "d0cf6183d2fcc347",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Gemini API 推出对话中途指令功能",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "date": "2026-12-04",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T18:00:00+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Introducing mid-conversation instructions in the Gemini API",
+  "titleZh": "Gemini API 推出对话中途指令功能",
+  "summary": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。",
+  "details": {
+    "overview": "谷歌 Gemini API 团队宣布，开发者现在可在多轮对话进行中更新系统指令或工具，同时保持提示缓存不失效。此前若改写系统指令或工具列表，缓存会被作废，模型需重新处理全部对话历史，增加成本与延迟；常见变通做法是把新指令塞进用户消息，但其权威性不足且易被用户模仿。新方案通过 Interactions API 在任意轮次插入 system_input 步骤，其效力等同顶层系统指令并优先于用户消息，此前轮次仍可复用缓存。该功能目前以预览形式提供。",
+    "keyPoints": [
+      "通过 Interactions API 在任意轮次插入 system_input，效力等同顶层系统指令且优先于用户消息。",
+      "工具更新用 added_tools 与 removed_tools 完成，顶层工具列表保持不变以复用缓存。",
+      "目前只支持函数工具更新，不支持MCP服务器工具；system_input无额外专项费用，但其中token仍按标准输入token费率计费。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fc4721d50f56aa11",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "date": "2026-12-04",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T16:00:33+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "titleZh": "NVIDIA的Rory Kelleher：在医疗领域，AI智能体走向床边与实验台",
+  "summary": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。",
+  "details": {
+    "overview": "NVIDIA介绍医疗影像、生命科学及远程护理合作案例。厂商回顾研究与护理项目报告不等同独立临床验证；虚拟护士也不能直接理解为无人AI护士。",
+    "keyPoints": [
+      "Radiology Partners使用MONAI，在10万张胸片的内部回顾研究中报告十种病症平均检出率提升超过40%。",
+      "Nesa平台连接患者与远程护士，部署约8000间病房、主要位于美国；远程护士补充现场护理。",
+      "Nesa报告其护理项目致伤跌倒减少38%；结合Cosmos推理及Canary语音模型在Epic汇总病房活动为下一阶段计划。"
+    ]
+  },
+  "interest": []
+}

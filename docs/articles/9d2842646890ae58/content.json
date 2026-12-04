@@ -1,0 +1,24 @@
+{
+  "id": "9d2842646890ae58",
+  "section": "news",
+  "category": "工具动态",
+  "title": "完全在 Hub 上评测智能体",
+  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "date": "2026-11-28",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Evaluating agents entirely on the Hub",
+  "titleZh": "完全在 Hub 上评测智能体",
+  "summary": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。",
+  "details": {
+    "overview": "Hugging Face作者展示在Hub上运行PLE智能体评测：Harbor在CPU Job执行，为每次试验创建沙箱。六个模型均使用Terminus-2，其中三个另使用Codex；不是六个均双框架。",
+    "keyPoints": [
+      "PLE含29个任务，为需同意条款的访问受限数据集；条款禁止再分发任务内容，含任务的轨迹等须保持私有。",
+      "Hy4在所测六模型Terminus-2结果中最高0.349；GLM-5.3-Flash在Terminus-2为0.273、Codex为0.152，框架会影响成绩。",
+      "这些不是官方榜单提交。Terminus-2无图像输入、限150轮；Landlock按端口而非地址过滤，UDP未阻断，不视作全面网络隔离。"
+    ]
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "130f2b034c95ea6f",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Molmo 3：为开放视觉语言模型引入3D理解与定位能力",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "date": "2026-12-03",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T15:55:32+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "titleZh": "Molmo 3：为开放视觉语言模型引入3D理解与定位能力",
+  "summary": "Ai2发布开放权重、数据与代码的视觉语言模型系列Molmo 3，在保留Molmo 2图像与视频理解能力的基础上，加入场景几何理解、3D定位以及空间与具身推理。",
+  "details": {
+    "overview": "Ai2发布开放权重、数据与代码的视觉语言模型系列Molmo 3，在保留Molmo 2图像与视频理解能力的基础上，加入场景几何理解、3D定位以及空间与具身推理。作者称其可估计物体距离、表面朝向，并在不同相机视角间定位同一点、识别点是否被遮挡，还能用点、分割掩码或3D包围盒按自然语言描述定位物体。发布4B与8B权重、训练数据与代码，并附11个新数据集和11项评测基准。",
+    "keyPoints": [
+      "沿用MolmoPoint的注意力式指向架构，用特殊token定位图像位置，并扩展出原生分割能力",
+      "作者称在点深度、点法向及2D/3D多视角指向上超过所比较闭源模型；对开放模型的领先分别限原文列出的2D指向、空间问答和分割等任务。",
+      "构建11个新数据集，含DepthPoints、NormPoints、MultiViewPoints与指令定位数据集DoPoints"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

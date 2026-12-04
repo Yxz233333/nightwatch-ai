@@ -1,0 +1,26 @@
+{
+  "id": "f1ebe6e3c23d7526",
+  "section": "news",
+  "category": "模型动态",
+  "title": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "date": "2026-12-03",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T05:01:31+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "titleZh": "VisionPsy2：将端侧视觉语言模型推向1B参数以下新边界",
+  "summary": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。",
+  "details": {
+    "overview": "Tether AI Research发布VisionPsy2-850M与490M端侧视觉语言模型。作者称开放Apache 2.0权重并用于研究和教育，具体使用须核对模型卡与许可。以下性能为作者测试。",
+    "keyPoints": [
+      "850M在26项基准平均69.30，作者称为其所测4B以下模型最高；Galaxy S26+实测不到4秒、内存1.2GB。",
+      "490M由Qwen3.5-0.8B经剪枝及恢复训练得到，分数60.98对原基座59.70；所谓保留88%性能比较对象为850M旗舰版。",
+      "提供safetensors与GGUF权重，支持Transformers、vLLM、llama.cpp及QVAC SDK；不将作者所测设备结果视为全部手机保证。"
+    ]
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "35667308eb7acd99",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "2026年11月我们发布的最新AI动态",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "date": "2026-12-04",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-03T17:00:00+00:00",
+  "recommendedOn": "2026-12-04",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The latest AI news we announced in November 2026",
+  "titleZh": "2026年11月我们发布的最新AI动态",
+  "summary": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。",
+  "details": {
+    "overview": "Google于12月3日发布11月AI动态回顾，汇总Gemini 4系列、Genie 4、Omni 1.2 Flash等既有发布。这是新发布的回顾文章，其中产品事件不能当作12月3日首次发生。",
+    "keyPoints": [
+      "谷歌称Gemini 4系列新增Neon、Carbon、Hydrogen三款模型，覆盖不同任务场景。",
+      "Genie 4在更新后的Project Genie向符合资格AI Ultra订阅者开放；原文也列出Gemini API与AI Studio开发入口。",
+      "回顾称Omni 1.2 Flash支持原生15秒视频与多轮编辑，并提到30%较低成本；具体定价比较须查看对应产品发布原文。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
