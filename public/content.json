@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T08:03:45+08:00",
+  "updatedAt": "2026-12-05T08:02:46+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-04",
+    "requestedThrough": "2026-12-05",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,14 +45,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1258,
-      "NVIDIA 官方博客": 387,
+      "Codex GitHub Releases": 1272,
+      "NVIDIA 官方博客": 388,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 228,
+      "ChatGPT 官方发布说明": 230,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -78,19 +78,19 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 21,
-      "Hugging Face 原作者博客": 21,
+      "OpenAI 官方发布": 23,
+      "Hugging Face 原作者博客": 23,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4374,
+    "total": 4395,
     "byMonth": {
       "2026-12": {
-        "news": 43,
-        "codex": 37,
-        "chatgpt": 5
+        "news": 48,
+        "codex": 51,
+        "chatgpt": 7
       },
       "2026-11": {
         "codex": 76,
@@ -173,51 +173,51 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-04T08:03:45+08:00",
+    "lastCheckedAt": "2026-12-05T08:02:46+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-04T08:03:45+08:00",
-      "addedArticles": 37,
-      "recommendationsAdded": 11,
+      "checkedAt": "2026-12-05T08:02:46+08:00",
+      "addedArticles": 21,
+      "recommendationsAdded": 2,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "ChatGPT发布说明最新仍12月2日；补Codex旧模型选择器下线与12月23日迁移安排。新增15个实际发布alpha，.11与.28仅标签暂不收录。"
+          "result": "新增Tax Checkup美国符合资格套餐逐步推出及有权限插件编辑；新增CLI0.174正式版、175alpha28与176alpha1至12共14个版本；176alpha13仅标签未收录。核对实际发布页时间，不采用Atom修改时间。"
         },
         {
-          "source": "OpenAI / Google / HF / NVIDIA",
-          "result": "新增21篇一手资料含按真实日期历史补漏。核查并修正预览计费、未来Drive支持、护士身份、基准条件、模型许可表述；11月回顾明确不是全部产品今日首发。联合PQC声明以可读OpenAI原文收录，不复制Anthropic同事件。"
+          "source": "OpenAI / Google / DeepMind / HF / NVIDIA / Anthropic",
+          "result": "新增5篇原始资料；修正Qwen本地部署与MLX待支持状态、Ash设备软件栈与仿真条件、Sierra权限改造时间范围。Google索引无新增；Anthropic联合PQC声明与已有OpenAI同事件去重。"
         },
         {
           "source": "OpenAI math",
           "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留。"
         },
         {
-          "source": "Anthropic / Microsoft / Meta",
-          "result": "刷新官方索引，联合PQC声明跨站去重，Research最新11月30日研究已收录；Meta首页核查不代表全部分页。"
+          "source": "Meta",
+          "result": "首页最新仍7月27日，不代表全部分页。"
         }
       ],
       "partialSources": [
         {
           "url": "https://qwen.ai/research",
-          "result": "无可读正文。"
-        },
-        {
-          "url": "https://www.minimax.io/news",
-          "result": "仅导航页脚，无日期列表。"
+          "result": "无可读正文；本次Qwen4另据可读HF专题整理。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
           "result": "HTTP403。"
         },
         {
-          "url": "https://api-docs.deepseek.com/news",
-          "result": "访问失败，未把未核实内容视为无更新。"
+          "url": "https://www.microsoft.com/en-us/research/blog/",
+          "result": "本次访问失败。"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news1113",
+          "result": "访问失败，未据此判定没有更新。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起全部旧ID与历史，不宣称全网穷尽。",
-        "滚动24小时推荐只据精确发布时间；历史归档不补位。",
-        "部分厂商分页、企业频道及中文厂商历史仍有缺口。"
+        "保留2025-09-01起历史和稳定ID，不宣称全网穷尽。",
+        "滚动24小时推荐只据精确发布时间，历史归档不补位。",
+        "部分厂商分页和中文厂商历史覆盖仍有缺口。"
       ]
     }
   },
@@ -102367,6 +102367,481 @@
       "publishedAt": "2026-12-03T22:46:05Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "113d29ee2f49e8ca",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "扩大加州公务员的AI使用权限",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-05",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "recommendedOn": "2026-12-05",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Expanding AI access for California’s public servants",
+      "titleZh": "扩大加州公务员的AI使用权限",
+      "summary": "OpenAI for Government宣布与加利福尼亚州达成全州协议，向加州州级和地方政府工作人员提供AI工具，目标是减少行政事务耗时、把更多精力用于服务约4000万居民。",
+      "details": {
+        "overview": "OpenAI for Government宣布与加利福尼亚州达成全州协议，向加州州级和地方政府工作人员提供AI工具，目标是减少行政事务耗时、把更多精力用于服务约4000万居民。原文举例称，明尼苏达州语言学家用ChatGPT起草译文并自行审校，北卡罗来纳州财政人员用其查找可能持有居民应得款项的企业。符合条件的机构可使用ChatGPT Enterprise，原文称免收每用户月度平台费、使用费五折，且无最低席位或支出承诺。",
+        "keyPoints": [
+          "OpenAI与加州达成全州协议，向州及地方政府员工提供AI工具。",
+          "原文称符合条件机构可免每用户月度平台费，使用费五折且无最低承诺。",
+          "文中举明尼苏达翻译、北卡财政查找应付款企业为例说明用途。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "56f3a9d41110e5bf",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Sierra称借助Codex两天完成预计需一季度的权限改造",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Sierra completes 3 months of work in 2 days with Codex",
+      "titleZh": "Sierra称借助Codex两天完成预计需一季度的权限改造",
+      "summary": "OpenAI发布的企业案例称，初创公司Sierra用Codex搭建并扩展内部AI平台Pinecone，帮助员工查答案、准备会议、提交代码等。",
+      "details": {
+        "overview": "OpenAI发布的企业案例称，初创公司Sierra用Codex搭建并扩展内部AI平台Pinecone，帮助员工查答案、准备会议、提交代码等。摘要表示，团队通过Codex应用服务器接入现成代理框架，一周内跑通端到端云端代理；平台上线三个月后超过90%员工使用。工程师Allen Chen称，借助Codex完成基于角色的访问控制改造仅用两天，而原本估计需约一个季度。该材料为厂商案例，结果未经独立验证。",
+        "keyPoints": [
+          "Sierra通过Codex应用服务器复用现成代理框架，一周内跑通端到端云端代理。",
+          "Pinecone内部上线三个月后，超过90%的Sierra员工使用该平台。",
+          "作者称基于角色的访问控制改造两天完成，涉及80项权限和大量代码变更。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "21eac69abd64d444",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Ash：面向边缘设备打造的前沿物理AI模型",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-04T15:30:06+00:00",
+      "recommendedOn": "2026-12-05",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Ash: a leading Physical AI model built for the edge",
+      "titleZh": "Ash：面向边缘设备打造的前沿物理AI模型",
+      "summary": "Multiverse Computing基于π0.5压缩推出Ash-Droid与Ash-Libero。",
+      "details": {
+        "overview": "Multiverse Computing基于π0.5压缩推出Ash-Droid与Ash-Libero。成功率来自公开仿真基准；受控真机成功率比较仍是下一步。",
+        "keyPoints": [
+          "两版本参数比原模型少约58%至60%。Ash-Droid对应MolmoSpaces、RoboLab测试，Ash-Libero对应LIBERO-PRO，不能说两者均在全部基准获同样结果。",
+          "所述桌面GPU测试约18ms至9ms、显存6.9GB至3.4GB；Jetson Orin Nano Super所述Ash决策约230ms、内存2.9GB，不混为同设备成绩。",
+          "原模型在文章指定JetPack 6.2.1及常规软件栈全精度测试显存不足；PyTorch团队另用JetPack 7.2.1等定制管线跑通，约450ms、5.4GB，不能断言原模型绝对无法运行。"
+        ]
+      }
+    },
+    {
+      "id": "57169b15da9b649e",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Qwen 4 发布：多模态混合专家模型与本地部署支持",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "titleZh": "Qwen 4 发布：多模态混合专家模型与本地部署支持",
+      "summary": "Hugging Face介绍Qwen4-35B-A3B，约35B主参数另加20.5B逐层n-gram嵌入，总计约56B，每token约3.8B激活参数。",
+      "details": {
+        "overview": "Hugging Face介绍Qwen4-35B-A3B，约35B主参数另加20.5B逐层n-gram嵌入，总计约56B，每token约3.8B激活参数。原生多模态输入、文本输出，部署示例包括数据中心GPU；不能将标题on-device理解为已证明可在普通手机运行。",
+        "keyPoints": [
+          "原生1M token上下文，支持文本、图像、视频输入并生成文本，Apache-2.0许可。",
+          "文章称可与更大Qwen3.8-Flash-Next相比、部分任务更优；此处不据此推断所有基准领先。",
+          "列出Transformers、llama.cpp、vLLM、SGLang等支持。mlx-lm语言模型支持仍在进入官方仓库途中，不写成已完成首日支持。"
+        ]
+      }
+    },
+    {
+      "id": "6566c6945a559bfc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA的Gilad Shainer：网络将机架服务器连接成“一台计算机”",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "date": "2026-12-04",
+      "source": "NVIDIA 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-03T23:53:06+00:00",
+      "titleEn": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "titleZh": "NVIDIA的Gilad Shainer：网络将机架服务器连接成“一台计算机”",
+      "summary": "在GTC华盛顿特区的一场焦点演讲中，NVIDIA网络高级副总裁Gilad Shainer提出，把服务器、CPU、GPU、LPU、DPU、网卡和交换机视为“一台计算机”。",
+      "details": {
+        "overview": "在GTC华盛顿特区的一场焦点演讲中，NVIDIA网络高级副总裁Gilad Shainer提出，把服务器、CPU、GPU、LPU、DPU、网卡和交换机视为“一台计算机”。他介绍NVIDIA已开发五种网络：NVLink纵向扩展目前连接72块GPU、计划增至1000块以上；Spectrum-X以太网与InfiniBand横向扩展连接数十万GPU集群；Spectrum-XGS跨数据中心扩展；基于BlueField DPU的上下文扩展存储层；以及替代传统前端网络的scale-in。他还谈到多平面拓扑与共封装光学，并引用Lambda数据中心超1万块Blackwell Ultra GPU的对比测试称延迟降10%、光模块温度低15摄氏度。",
+        "keyPoints": [
+          "Shainer称网络把服务器集合变成超级计算机，NVIDIA已推出五种分工协同的网络。",
+          "NVLink纵向扩展当前连接72块GPU，公司计划扩展到1000块以上。",
+          "Lambda对比测试称共封装光学使延迟降10%、光模块温度低15摄氏度。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "08de8039645ee9d3",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 推出税务准备检查 Tax Checkup",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#tax-checkup-20261203",
+      "date": "2026-12-03",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 推出税务准备检查 Tax Checkup",
+      "summary": "Tax Checkup帮助收集整理报税季信息，估算可能欠税或退款并探索适用税收优惠。",
+      "details": {
+        "overview": "Tax Checkup帮助收集整理报税季信息，估算可能欠税或退款并探索适用税收优惠。它正在美国向符合资格的Free、Go、Plus与Pro用户逐步推出。",
+        "keyPoints": [
+          "无需税务文件或关联银行账户即可开始，后续补充资料可细化估计。",
+          "不会代为提交税表或支付税款；重要信息须对照记录核查，必要时咨询合格税务专业人士。"
+        ]
+      },
+      "status": "税务检查逐步推出；插件编辑需相应权限。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "503b00599f9a1390",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 支持直接编辑有权限的插件",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#edit-plugins-20261203",
+      "date": "2026-12-03",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 支持直接编辑有权限的插件",
+      "summary": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+      "details": {
+        "overview": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+        "keyPoints": [
+          "打开Plugins，选择有编辑权限的插件，在更多菜单选择Edit。",
+          "支持修改技能指令及参考文件、重命名插件、改描述、增删技能；仍可通过聊天描述修改。"
+        ]
+      },
+      "status": "税务检查逐步推出；插件编辑需相应权限。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "c6e15c0b70cbbf94",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.28 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.28 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.28 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.28 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T00:58:44Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "8d4cea987e09e5c4",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T01:51:46Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "75a24cd2d14df907",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.2 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T05:23:40Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "b98fbe6f47b843e9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T06:55:13Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "2d74062c7627bdff",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.4 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.4 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T08:29:35Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "cd0af79df7e10f6f",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.5 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.5 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.5 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T09:53:31Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "ff2a374f9acf869a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.6 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.6 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.6 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.6 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T11:36:26Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "056f68540e7d9280",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.7 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.7 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.7 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.7 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T13:06:41Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "dc9c42057158ec21",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.8 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.8 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.8 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.8 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T16:38:36Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "1fdd054e9c10cdb8",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.9 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.9 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.9 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.9 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T18:11:15Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "dd149ccd5327dc46",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.10 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.10 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.10 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.10 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T19:50:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "6ff48eff71aaed2a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.11 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.11 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.11 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.11 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T21:32:47Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "27e07808df4c353b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.12 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.12 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.12 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.12 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-04T22:55:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "4a297c2f1ad7027b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.174.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "date": "2026-12-04",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.174.0 正式版发布",
+      "summary": "Codex CLI 0.174.0正式版支持终端Cloud聊天、任务工作区及更丰富预览与状态报告。",
+      "details": {
+        "overview": "Codex CLI 0.174.0正式版支持终端Cloud聊天、任务工作区及更丰富预览与状态报告。",
+        "keyPoints": [
+          "可用codex --cloud新建云聊天、codex resume --cloud恢复，--env指定新聊天环境；终端记忆每项目选择。",
+          "Agent Command Center汇集本机与连接云任务；启用features.tui_workspace后可在宽终端停靠及调整任务列表。",
+          "支持聊天旁查看/diff、完整引用行高亮，兼容终端可直接预览本机Markdown图片；/config可选择新聊天推理摘要样式。",
+          "/status提供用量、速率限制与当前聊天已确认权限的标签报告。断线恢复、只读限制及符号链接或junction沙箱约束获修复。",
+          "终端默认提供Vertex AI与自定义网关引导；签名远程插件安装更新会验证摘要与签名，长聊天恢复减少重复重绘。"
+        ]
+      },
+      "publishedAt": "2026-12-04T02:05:06Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；条件见详情。"
     }
   ]
 }
