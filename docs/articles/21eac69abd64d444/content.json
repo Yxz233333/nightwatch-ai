@@ -1,0 +1,26 @@
+{
+  "id": "21eac69abd64d444",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Ash：面向边缘设备打造的前沿物理AI模型",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "date": "2026-12-04",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-04T15:30:06+00:00",
+  "recommendedOn": "2026-12-05",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Ash: a leading Physical AI model built for the edge",
+  "titleZh": "Ash：面向边缘设备打造的前沿物理AI模型",
+  "summary": "Multiverse Computing基于π0.5压缩推出Ash-Droid与Ash-Libero。",
+  "details": {
+    "overview": "Multiverse Computing基于π0.5压缩推出Ash-Droid与Ash-Libero。成功率来自公开仿真基准；受控真机成功率比较仍是下一步。",
+    "keyPoints": [
+      "两版本参数比原模型少约58%至60%。Ash-Droid对应MolmoSpaces、RoboLab测试，Ash-Libero对应LIBERO-PRO，不能说两者均在全部基准获同样结果。",
+      "RTX 5080所测DROID版本TensorRT延迟由53.6ms至25.7ms，显存由7.0GB至3.3GB；Jetson Orin Nano Super所述Ash-Droid约230ms，不混为同设备成绩。",
+      "原模型在文章指定JetPack 6.2.1及常规软件栈全精度测试显存不足；PyTorch团队另用JetPack 7.2.1等定制管线跑通，约450ms、5.4GB，不能断言原模型绝对无法运行。"
+    ]
+  },
+  "interest": []
+}

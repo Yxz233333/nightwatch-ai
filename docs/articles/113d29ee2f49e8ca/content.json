@@ -1,0 +1,27 @@
+{
+  "id": "113d29ee2f49e8ca",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "扩大加州公务员的AI使用权限",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "date": "2026-12-05",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-04T16:00:00+00:00",
+  "recommendedOn": "2026-12-05",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Expanding AI access for California’s public servants",
+  "titleZh": "扩大加州公务员的AI使用权限",
+  "summary": "OpenAI for Government宣布与加利福尼亚州达成全州协议，向加州州级和地方政府工作人员提供AI工具，目标是减少行政事务耗时、把更多精力用于服务约4000万居民。",
+  "details": {
+    "overview": "OpenAI for Government宣布与加利福尼亚州达成全州协议，向加州州级和地方政府工作人员提供AI工具，目标是减少行政事务耗时、把更多精力用于服务约4000万居民。原文举例称，明尼苏达州语言学家用ChatGPT起草译文并自行审校，北卡罗来纳州财政人员用其查找可能持有居民应得款项的企业。符合条件的机构可使用ChatGPT Enterprise，原文称免收每用户月度平台费、使用费五折，且无最低席位或支出承诺。",
+    "keyPoints": [
+      "OpenAI与加州达成全州协议，向州及地方政府员工提供AI工具。",
+      "原文称符合条件机构可免每用户月度平台费，使用费五折且无最低承诺。",
+      "文中举明尼苏达翻译、北卡财政查找应付款企业为例说明用途。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

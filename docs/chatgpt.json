@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T00:03:51.575Z",
+  "syncedAt": "2026-12-05T00:03:33.852Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5631,6 +5631,50 @@
         ]
       },
       "status": "已公布或逐步推出；受年龄、地区、套餐及批准条件限制。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "08de8039645ee9d3",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 推出税务准备检查 Tax Checkup",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#tax-checkup-20261203",
+      "date": "2026-12-03",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 推出税务准备检查 Tax Checkup",
+      "summary": "Tax Checkup帮助收集整理报税季信息，估算可能欠税或退款并探索适用税收优惠。",
+      "details": {
+        "overview": "Tax Checkup帮助收集整理报税季信息，估算可能欠税或退款并探索适用税收优惠。它正在美国向符合资格的Free、Go、Plus与Pro用户逐步推出。",
+        "keyPoints": [
+          "无需税务文件或关联银行账户即可开始，后续补充资料可细化估计。",
+          "不会代为提交税表或支付税款；重要信息须对照记录核查，必要时咨询合格税务专业人士。"
+        ]
+      },
+      "status": "税务检查逐步推出；插件编辑需相应权限。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "503b00599f9a1390",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 支持直接编辑有权限的插件",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#edit-plugins-20261203",
+      "date": "2026-12-03",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 支持直接编辑有权限的插件",
+      "summary": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+      "details": {
+        "overview": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+        "keyPoints": [
+          "打开Plugins，选择有编辑权限的插件，在更多菜单选择Edit。",
+          "支持修改技能指令及参考文件、重命名插件、改描述、增删技能；仍可通过聊天描述修改。"
+        ]
+      },
+      "status": "税务检查逐步推出；插件编辑需相应权限。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

@@ -1,0 +1,22 @@
+{
+  "id": "503b00599f9a1390",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT 支持直接编辑有权限的插件",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#edit-plugins-20261203",
+  "date": "2026-12-03",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT 支持直接编辑有权限的插件",
+  "summary": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+  "details": {
+    "overview": "具有插件编辑权限的用户可直接在ChatGPT可视化编辑器修改插件，不必先发起聊天。",
+    "keyPoints": [
+      "打开Plugins，选择有编辑权限的插件，在更多菜单选择Edit。",
+      "支持修改技能指令及参考文件、重命名插件、改描述、增删技能；仍可通过聊天描述修改。"
+    ]
+  },
+  "status": "税务检查逐步推出；插件编辑需相应权限。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

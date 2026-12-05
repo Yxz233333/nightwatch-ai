@@ -1,0 +1,24 @@
+{
+  "id": "57169b15da9b649e",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Qwen 4 发布：多模态混合专家模型与本地部署支持",
+  "url": "https://huggingface.co/blog/qwen4",
+  "date": "2026-12-04",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "titleZh": "Qwen 4 发布：多模态混合专家模型与本地部署支持",
+  "summary": "Hugging Face介绍Qwen4-35B-A3B，约35B主参数另加20.5B逐层n-gram嵌入，总计约56B，每token约3.8B激活参数。",
+  "details": {
+    "overview": "Hugging Face介绍Qwen4-35B-A3B，约35B主参数另加20.5B逐层n-gram嵌入，总计约56B，每token约3.8B激活参数。原生多模态输入、文本输出，部署示例包括数据中心GPU；不能将标题on-device理解为已证明可在普通手机运行。",
+    "keyPoints": [
+      "原生1M token上下文，支持文本、图像、视频输入并生成文本，Apache-2.0许可。",
+      "文章称可与更大Qwen3.8-Flash-Next相比、部分任务更优；此处不据此推断所有基准领先。",
+      "列出Transformers、llama.cpp、vLLM、SGLang等支持。mlx-lm语言模型支持仍在进入官方仓库途中，不写成已完成首日支持。"
+    ]
+  },
+  "interest": []
+}

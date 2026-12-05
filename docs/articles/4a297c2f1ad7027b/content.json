@@ -1,0 +1,26 @@
+{
+  "id": "4a297c2f1ad7027b",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.174.0 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "date": "2026-12-04",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.174.0 正式版发布",
+  "summary": "Codex CLI 0.174.0正式版支持终端Cloud聊天、任务工作区及更丰富预览与状态报告。",
+  "details": {
+    "overview": "Codex CLI 0.174.0正式版支持终端Cloud聊天、任务工作区及更丰富预览与状态报告。",
+    "keyPoints": [
+      "可用codex --cloud新建云聊天、codex resume --cloud恢复，--env指定新聊天环境；终端记忆每项目选择。",
+      "Agent Command Center汇集本机与连接云任务；启用features.tui_workspace后可在宽终端停靠及调整任务列表。",
+      "支持聊天旁查看/diff、完整引用行高亮，兼容终端可直接预览本机Markdown图片；/config可选择新聊天推理摘要样式。",
+      "/status提供用量、速率限制与当前聊天已确认权限的标签报告。断线恢复、只读限制及符号链接或junction沙箱约束获修复。",
+      "终端默认提供Vertex AI与自定义网关引导；签名远程插件安装更新会验证摘要与签名，长聊天恢复减少重复重绘。"
+    ]
+  },
+  "publishedAt": "2026-12-04T02:05:06Z",
+  "releaseChannel": "stable",
+  "status": "已发布正式版；条件见详情。",
+  "interest": []
+}
