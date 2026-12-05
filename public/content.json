@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:02:46+08:00",
+  "updatedAt": "2026-12-05T08:03:28+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
     "requestedThrough": "2026-12-05",
@@ -173,9 +173,9 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-05T08:02:46+08:00",
+    "lastCheckedAt": "2026-12-05T08:03:28+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-05T08:02:46+08:00",
+      "checkedAt": "2026-12-05T08:03:28+08:00",
       "addedArticles": 21,
       "recommendationsAdded": 2,
       "checks": [
@@ -102438,7 +102438,7 @@
         "overview": "Multiverse Computing基于π0.5压缩推出Ash-Droid与Ash-Libero。成功率来自公开仿真基准；受控真机成功率比较仍是下一步。",
         "keyPoints": [
           "两版本参数比原模型少约58%至60%。Ash-Droid对应MolmoSpaces、RoboLab测试，Ash-Libero对应LIBERO-PRO，不能说两者均在全部基准获同样结果。",
-          "所述桌面GPU测试约18ms至9ms、显存6.9GB至3.4GB；Jetson Orin Nano Super所述Ash决策约230ms、内存2.9GB，不混为同设备成绩。",
+          "RTX 5080所测DROID版本TensorRT延迟由53.6ms至25.7ms，显存由7.0GB至3.3GB；Jetson Orin Nano Super所述Ash-Droid约230ms，不混为同设备成绩。",
           "原模型在文章指定JetPack 6.2.1及常规软件栈全精度测试显存不足；PyTorch团队另用JetPack 7.2.1等定制管线跑通，约450ms、5.4GB，不能断言原模型绝对无法运行。"
         ]
       }
