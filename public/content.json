@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T08:04:03+08:00",
+  "updatedAt": "2026-12-07T07:57:10+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-06",
+    "requestedThrough": "2026-12-07",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1281,
+      "Codex GitHub Releases": 1287,
       "NVIDIA 官方博客": 388,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
@@ -85,11 +85,11 @@
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4412,
+    "total": 4418,
     "byMonth": {
       "2026-12": {
         "news": 49,
-        "codex": 60,
+        "codex": 66,
         "chatgpt": 8,
         "papers": 6
       },
@@ -174,47 +174,47 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-06T08:04:03+08:00",
+    "lastCheckedAt": "2026-12-07T07:57:10+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-06T08:04:03+08:00",
-      "addedArticles": 17,
-      "recommendationsAdded": 1,
+      "checkedAt": "2026-12-07T07:57:10+08:00",
+      "addedArticles": 6,
+      "recommendationsAdded": 0,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增输入建议结束Beta及分入口逐步扩展说明；9个实际发布alpha，176alpha22仅标签暂缓；Learn最新正式版仍0.174，既有条目保留。"
+          "result": "ChatGPT发布说明最新仍12月4日，Learn正式版最新0.174均已收录。核查发布页实际时间，新增176alpha22至27共6版，正文仅版本号；alpha28仅标签暂缓。"
         },
         {
-          "source": "OpenAI / Anthropic / Google / HF / NVIDIA",
-          "result": "新增密码学联合声明，跨OpenAI与Anthropic去重；明确底层弱点、NIST后量子标准不受影响、非即时威胁，以及2027上半年迁移为计划。其余可读RSS无额外新增。"
+          "source": "OpenAI / Anthropic / Google / DeepMind / HF / NVIDIA",
+          "result": "刷新官方RSS及索引，未核实新增独立资讯。联合密码学声明已跨站去重，未重推旧闻为今日推荐。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob更新为4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿、376结果族。补6篇12月4日四维拓扑手稿，逐篇验证PDF可读取，保留英文摘要、中文详情与Apache-2.0。仅首篇标记重大成果候选，明确未独立核验，未称庞加莱猜想已确认解决。"
+          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77，736篇仓库手稿、376结果族；全库739篇论文及待独立核验状态保留。"
         },
         {
           "source": "Microsoft Research",
-          "result": "官方首页最新仍11月30日遗忘研究，已归档。"
+          "result": "首页最新仍11月30日研究，已归档。"
         }
       ],
       "partialSources": [
-        {
-          "url": "https://learn.chatgpt.com/docs/changelog",
-          "result": "直接HTTP403，本次用网页工具回退核查成功。"
-        },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
           "result": "HTTP403。"
         },
         {
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "result": "直达页工具不可读；联合声明以OpenAI相同原文核查。"
+          "url": "https://qwen.ai/research",
+          "result": "页面无可读正文。"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news",
+          "result": "访问失败，未据此判定无更新。"
         }
       ],
       "limitations": [
         "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "滚动24小时推荐按精确发布时间，日期未详旧消息不补位。",
-        "部分中文厂商动态页面及Meta分页未完整覆盖；本次未成功复核的源不视为无更新。"
+        "滚动24小时内未核实合适新资讯，今日推荐允许为空。",
+        "部分中文厂商动态页面及Meta分页仍未完整覆盖。"
       ]
     }
   },
@@ -103260,6 +103260,138 @@
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },
       "summary": "稿件研究定向光滑同伦四球面在连通和运算下构成的幺半群。"
+    },
+    {
+      "id": "9cc13a20500a03e7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.22 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.22 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.22 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.22 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T00:56:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "90df178f0f53ad04",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.23 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.23 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.23 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.23 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T02:32:13Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "3b0aaa5d1db822ee",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.24 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.24 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.24 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.24 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T04:45:04Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "db8d80d267c617a7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.25 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.25 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.25 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.25 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T07:32:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "b81ba01fd37637fb",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.26 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.26 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.26 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.26 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T18:30:13Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "2c806aaf75068b6a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.27 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.27 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.27 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.27 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-06T21:49:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
     }
   ]
 }
