@@ -1,0 +1,30 @@
+{
+  "id": "f348b97483170581",
+  "section": "papers",
+  "category": "几何与拓扑",
+  "title": "多项式单极子度数与无穷多个奇异四维球面",
+  "url": "https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf",
+  "date": "2026-12-04",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Polynomial monopole degrees and infinitely many exotic four-spheres",
+  "abstractEnglish": "We prove that $`S^4`$ has infinitely many pairwise nondiffeomorphic smoothings with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. This gives a negative answer to the smooth four-dimensional Poincaré conjecture. On oriented rational homology four-spheres with odd-order first homology, we extend a signed count of nonabelian monopoles to a rational-valued invariant. It is polynomial in the multiplicities of homotopy spheres in a connected sum. This polynomiality lets us deduce infinitude from a single nonzero count computed in a companion paper.",
+  "subjectDetail": "四维微分拓扑",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "多项式单极子度数与无穷多个奇异四维球面",
+  "details": {
+    "overview": "该稿件研究四维球面 S^4 的光滑结构问题。作者声称证明了 S^4 存在无穷多个两两不微分同胚的光滑化，且其 Yamabe 不变量至多为 -8√2·π，并称这给出了光滑四维 Poincaré 猜想的否定回答。方法上，作者在奇数阶第一同调的有向有理同调四维球面上，将非阿贝尔单极子的带符号计数推广为有理值不变量，并指出该不变量在连通和中同伦球面重数上呈多项式性，从而可由伴随论文中一个非零计数推出无穷性。上述结果尚未经独立验证。",
+    "keyPoints": [
+      "作者声称 S^4 有无穷多个两两不微分同胚的光滑化，Yamabe 不变量上界为 -8√2·π。",
+      "在奇数阶第一同调的有向有理同调四维球面上构造有理值单极子计数不变量。",
+      "该不变量对连通和中同伦球面的重数呈多项式性，据此由单个非零计数推出无穷性。",
+      "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究四维球面 S^4 的光滑结构问题。",
+  "interest": []
+}

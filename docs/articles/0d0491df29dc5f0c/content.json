@@ -1,0 +1,27 @@
+{
+  "id": "0d0491df29dc5f0c",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "OpenAI与Anthropic关于密码学近期进展的联合声明",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "date": "2026-12-05",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-05T09:00:00+00:00",
+  "recommendedOn": "2026-12-06",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "titleZh": "OpenAI与Anthropic关于密码学近期进展的联合声明",
+  "summary": "OpenAI与Anthropic在测试未发布模型时，各自发现部分保护互联网的密码学存在弱点。",
+  "details": {
+    "overview": "OpenAI与Anthropic在测试未发布模型时，各自发现部分保护互联网的密码学存在弱点。声明称这些弱点源于底层数学、一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。两家公司已向美国政府报告并协商披露方式，政府12月2日公告提及这些发现。两家公司支持加快迁移到后量子密码学，并将自身系统迁移提前至2027年上半年，关键系统更早完成。",
+    "keyPoints": [
+      "两家公司在测试未发布模型时分别发现互联网密码学底层数学弱点，称其一直存在且非即时公共威胁。",
+      "已向美国政府报告并协商披露，政府12月2日公告提及；声明强调弱点与NIST后量子标准及Anthropic格密码论文无关。",
+      "两家公司计划把自身系统迁移加快到2027年上半年、关键系统更早完成；已限制发现访问并加强模型防护，不公开方法及精确发现时间线。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

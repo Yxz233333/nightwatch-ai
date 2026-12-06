@@ -1,0 +1,30 @@
+{
+  "id": "489b97039b65ef2e",
+  "section": "papers",
+  "category": "几何与拓扑",
+  "title": "粘合、扫掠算子与四维中的skein宽度",
+  "url": "https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf",
+  "date": "2026-12-04",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Gluing, sweep operators and skein width in dimension four",
+  "abstractEnglish": "We construct a derived gluing theory for framed Khovanov skein lasagna modules. If surgery on $`r`$ loops in $`\\#^r(S^1\\times S^3)`$ gives a four-manifold $`W`$ with finite first homology, the unlifted evaluation of its puncture at the empty link has cohomology of dimension $`|H_1(W;\\mathbb Z)|`$ over $`\\mathbb C`$. We deduce that if a homotopy four-sphere admits a handle decomposition without one-handles, the empty surface spans the cohomology of its puncture evaluation. The main tool is a family of operators obtained by sweeping auxiliary curves through the links on a cut. Torus sweeps satisfy rank-two trace identities. For tori and spheres, leading pole coefficients allow us to reduce the number of intersections with the sweeping surface. For manifolds with nonempty boundary we also bound the dimension of the subspace of the unlifted evaluation spanned in bidegree $`(0,0)`$ by fillings of bounded skein width.",
+  "subjectDetail": "四维微分拓扑",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "粘合、扫掠算子与四维中的skein宽度",
+  "details": {
+    "overview": "该稿件为带框Khovanov skein千层面模构造导出的粘合理论。作者声称：若在#^r(S^1×S^3)中对r个环做手术得到第一同调有限的四维流形W，则其 puncture 在空链处的非提升赋值上同调在ℂ上维数为|H_1(W;ℤ)|；并据此推出，若同伦四维球面存在无1-把手的柄分解，则空曲面张成该上同调。主要工具是让辅助曲线在割缝处扫过链所得的一族算子，环面扫掠满足秩二迹恒等式。",
+    "keyPoints": [
+      "为带框Khovanov skein千层面模建立导出粘合理论，并给出手术流形上同调维数公式。",
+      "引入扫掠辅助曲线得到的算子族，环面扫掠满足秩二迹恒等式。",
+      "对带边流形，用有界skein宽度的填充给出双次数(0,0)子空间维数上界。",
+      "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件为带框Khovanov skein千层面模构造导出的粘合理论。",
+  "interest": []
+}

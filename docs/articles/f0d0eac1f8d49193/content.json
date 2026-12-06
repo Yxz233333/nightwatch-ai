@@ -1,0 +1,30 @@
+{
+  "id": "f0d0eac1f8d49193",
+  "section": "papers",
+  "category": "几何与拓扑",
+  "title": "光滑同伦四球面的连通和幺半群",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf",
+  "date": "2026-12-04",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The connected-sum monoid of smooth homotopy four-spheres",
+  "abstractEnglish": "The connected-sum monoid of oriented smooth homotopy four-spheres contains a free cyclic submonoid and is not finitely generated. We exhibit a sphere whose connected-sum powers are pairwise nondiffeomorphic, and an infinite family in which two sums with no index in common are nondiffeomorphic unless both are empty. Repetitions are allowed, and both distinctions persist after forgetting the orientations of the sums. The result on powers follows from polynomiality of a monopole degree. To distinguish sums, we use collisions of weights in Khovanov theory to recover arithmetic information from knot exteriors even when the decomposition of the manifold is forgotten.",
+  "subjectDetail": "四维微分拓扑",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "光滑同伦四球面的连通和幺半群",
+  "details": {
+    "overview": "稿件研究定向光滑同伦四球面在连通和运算下构成的幺半群。作者声称该幺半群包含一个自由循环子幺半群，并且该完整幺半群不是有限生成的；并给出一个球面，其连通和幂两两不微分同胚，还构造无限族使无公共指数的两个和除非都为空否则不微分同胚，且这些区分在忘记定向后仍成立。摘要表示，幂的结果来自单极子次数的多项式性，区分和则借助Khovanov理论中权重的碰撞，从纽结外部恢复算术信息。",
+    "keyPoints": [
+      "作者分别声称该幺半群含自由循环子幺半群，以及完整幺半群非有限生成；后一结论不单由前者逻辑推出。",
+      "构造球面使连通和幂两两不微分同胚，且忘定向后仍成立。",
+      "用单极子次数多项式性与Khovanov权重碰撞区分连通和。",
+      "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "稿件研究定向光滑同伦四球面在连通和运算下构成的幺半群。",
+  "interest": []
+}

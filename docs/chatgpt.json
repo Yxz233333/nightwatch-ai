@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T00:03:33.852Z",
+  "syncedAt": "2026-12-06T00:04:06.786Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5675,6 +5675,28 @@
         ]
       },
       "status": "税务检查逐步推出；插件编辑需相应权限。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "f33b992352059fcf",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Pro 输入建议结束 Beta 并扩展入口",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#composer-predictions-20261204",
+      "date": "2026-12-04",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Pro 输入建议结束 Beta 并扩展入口",
+      "summary": "Composer predictions结束Beta。",
+      "details": {
+        "overview": "Composer predictions结束Beta。支持地区18岁以上个人Pro用户继续可在Codex桌面本机与SSH聊天使用，正逐步扩展到云聊天及桌面、网页、移动ChatGPT Work。",
+        "keyPoints": [
+          "回复后可能出现下一条消息建议；桌面和网页按Tab、移动端按Space放入输入框，可编辑或另写，不会自动发送。",
+          "生成建议不另收费、不扣credits且不计用量；真正发送消息时适用正常限制和计费。"
+        ]
+      },
+      "status": "已结束Beta；新增入口逐步推出，限符合资格个人Pro。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

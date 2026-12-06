@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-05T00:03:33.852Z",
-  "contentUpdatedAt": "2026-12-05T08:03:28+08:00",
+  "syncedAt": "2026-12-06T00:04:06.786Z",
+  "contentUpdatedAt": "2026-12-06T08:04:03+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-05",
+    "requestedThrough": "2026-12-06",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,19 +48,19 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1272,
+      "Codex GitHub Releases": 1281,
       "NVIDIA 官方博客": 388,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 230,
+      "ChatGPT 官方发布说明": 231,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 13,
+      "OpenAI 数学仓库": 19,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
@@ -81,19 +81,20 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 23,
+      "OpenAI 官方发布": 24,
       "Hugging Face 原作者博客": 23,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4395,
+    "total": 4412,
     "byMonth": {
       "2026-12": {
-        "news": 48,
-        "codex": 51,
-        "chatgpt": 7
+        "news": 49,
+        "codex": 60,
+        "chatgpt": 8,
+        "papers": 6
       },
       "2026-11": {
         "codex": 76,
@@ -176,51 +177,47 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-05T08:03:28+08:00",
+    "lastCheckedAt": "2026-12-06T08:04:03+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-05T08:03:28+08:00",
-      "addedArticles": 21,
-      "recommendationsAdded": 2,
+      "checkedAt": "2026-12-06T08:04:03+08:00",
+      "addedArticles": 17,
+      "recommendationsAdded": 1,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增Tax Checkup美国符合资格套餐逐步推出及有权限插件编辑；新增CLI0.174正式版、175alpha28与176alpha1至12共14个版本；176alpha13仅标签未收录。核对实际发布页时间，不采用Atom修改时间。"
+          "result": "新增输入建议结束Beta及分入口逐步扩展说明；9个实际发布alpha，176alpha22仅标签暂缓；Learn最新正式版仍0.174，既有条目保留。"
         },
         {
-          "source": "OpenAI / Google / DeepMind / HF / NVIDIA / Anthropic",
-          "result": "新增5篇原始资料；修正Qwen本地部署与MLX待支持状态、Ash设备软件栈与仿真条件、Sierra权限改造时间范围。Google索引无新增；Anthropic联合PQC声明与已有OpenAI同事件去重。"
+          "source": "OpenAI / Anthropic / Google / HF / NVIDIA",
+          "result": "新增密码学联合声明，跨OpenAI与Anthropic去重；明确底层弱点、NIST后量子标准不受影响、非即时威胁，以及2027上半年迁移为计划。其余可读RSS无额外新增。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍7d4a8770643439016a70f23a4524d0ebacc78900，730篇仓库手稿及全库733篇论文保留。"
+          "result": "目录blob更新为4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿、376结果族。补6篇12月4日四维拓扑手稿，逐篇验证PDF可读取，保留英文摘要、中文详情与Apache-2.0。仅首篇标记重大成果候选，明确未独立核验，未称庞加莱猜想已确认解决。"
         },
         {
-          "source": "Meta",
-          "result": "首页最新仍7月27日，不代表全部分页。"
+          "source": "Microsoft Research",
+          "result": "官方首页最新仍11月30日遗忘研究，已归档。"
         }
       ],
       "partialSources": [
         {
-          "url": "https://qwen.ai/research",
-          "result": "无可读正文；本次Qwen4另据可读HF专题整理。"
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "result": "直接HTTP403，本次用网页工具回退核查成功。"
         },
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
           "result": "HTTP403。"
         },
         {
-          "url": "https://www.microsoft.com/en-us/research/blog/",
-          "result": "本次访问失败。"
-        },
-        {
-          "url": "https://api-docs.deepseek.com/news/news1113",
-          "result": "访问失败，未据此判定没有更新。"
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "result": "直达页工具不可读；联合声明以OpenAI相同原文核查。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史和稳定ID，不宣称全网穷尽。",
-        "滚动24小时推荐只据精确发布时间，历史归档不补位。",
-        "部分厂商分页和中文厂商历史覆盖仍有缺口。"
+        "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
+        "滚动24小时推荐按精确发布时间，日期未详旧消息不补位。",
+        "部分中文厂商动态页面及Meta分页未完整覆盖；本次未成功复核的源不视为无更新。"
       ]
     }
   },
@@ -107249,6 +107246,444 @@
       "publishedAt": "2026-12-04T02:05:06Z",
       "releaseChannel": "stable",
       "status": "已发布正式版；条件见详情。",
+      "interest": []
+    },
+    {
+      "id": "0d0491df29dc5f0c",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "OpenAI与Anthropic关于密码学近期进展的联合声明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "recommendedOn": "2026-12-06",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "titleZh": "OpenAI与Anthropic关于密码学近期进展的联合声明",
+      "summary": "OpenAI与Anthropic在测试未发布模型时，各自发现部分保护互联网的密码学存在弱点。",
+      "details": {
+        "overview": "OpenAI与Anthropic在测试未发布模型时，各自发现部分保护互联网的密码学存在弱点。声明称这些弱点源于底层数学、一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。两家公司已向美国政府报告并协商披露方式，政府12月2日公告提及这些发现。两家公司支持加快迁移到后量子密码学，并将自身系统迁移提前至2027年上半年，关键系统更早完成。",
+        "keyPoints": [
+          "两家公司在测试未发布模型时分别发现互联网密码学底层数学弱点，称其一直存在且非即时公共威胁。",
+          "已向美国政府报告并协商披露，政府12月2日公告提及；声明强调弱点与NIST后量子标准及Anthropic格密码论文无关。",
+          "两家公司计划把自身系统迁移加快到2027年上半年、关键系统更早完成；已限制发现访问并加强模型防护，不公开方法及精确发现时间线。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f33b992352059fcf",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Pro 输入建议结束 Beta 并扩展入口",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#composer-predictions-20261204",
+      "date": "2026-12-04",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Pro 输入建议结束 Beta 并扩展入口",
+      "summary": "Composer predictions结束Beta。",
+      "details": {
+        "overview": "Composer predictions结束Beta。支持地区18岁以上个人Pro用户继续可在Codex桌面本机与SSH聊天使用，正逐步扩展到云聊天及桌面、网页、移动ChatGPT Work。",
+        "keyPoints": [
+          "回复后可能出现下一条消息建议；桌面和网页按Tab、移动端按Space放入输入框，可编辑或另写，不会自动发送。",
+          "生成建议不另收费、不扣credits且不计用量；真正发送消息时适用正常限制和计费。"
+        ]
+      },
+      "status": "已结束Beta；新增入口逐步推出，限符合资格个人Pro。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "02e6b0c128eaaa81",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.13 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.13 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.13 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.13 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T00:22:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f8a8ae7436699cad",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.14 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.14 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.14 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.14 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T02:30:04Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "a26d943448e7d02a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.15 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.15 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.15 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.15 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T03:57:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f637bcf764b8bb71",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.16 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.16 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.16 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.16 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T06:07:03Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "6df38c2cdf006792",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.17 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.17 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.17 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.17 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T12:14:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "521c10ff8f4bd10c",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.18 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+      "date": "2026-12-05",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.18 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.18 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.18 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T14:29:44Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "998c0aac88322cf3",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.19 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.19 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.19 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.19 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T17:07:45Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "1a5f55261417c82c",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.20 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.20 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.20 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.20 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T17:35:50Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "d5551028ec270f55",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.21 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "date": "2026-12-06",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.21 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.21 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.21 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-05T20:46:36Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "8b7b652ce4913dfe",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "Khovanov 同调检测到的奇异四维球面",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Exotic four-spheres detected by Khovanov homology",
+      "abstractEnglish": "We disprove the smooth four-dimensional Poincaré conjecture. We construct homotopy four-spheres in which oppositely oriented pairs of parallel copies of a torus, taken in arbitrary multiplicity, give linearly independent classes in the rational skein lasagna module. Every handle decomposition requires both one- and three-handles. Removing the interior of a coordinate ball gives an exotic compact four-ball that admits no smooth embedding in standard $`S^4`$. The handle and embedding obstructions persist under connected sum with any homotopy four-sphere. We identify a tensor category in annular Khovanov theory with graded representations of the arc group of $`\\mathrm{PGL}_2`$ and use this description to show that powers of a squared trace on the pieces remain independent after gluing.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Khovanov 同调检测到的奇异四维球面",
+      "details": {
+        "overview": "该稿件声称否证了光滑四维庞加莱猜想。作者构造了一类同伦四维球面，其中环面的反向平行副本在任意重数下于有理 skein lasagna 模中给出线性无关的类；并称每个柄分解都同时需要一柄和三柄。挖去坐标球内部后得到奇异紧四维球，作者声称它不能光滑嵌入标准 S^4，且这些障碍在与任意同伦四维球作连通和后仍保持。文中还把环形 Khovanov 理论中的张量范畴与 PGL_2 弧群的 graded 表示对应起来。上述结果均为作者声称，尚未经本站独立验证或同行评议。",
+        "keyPoints": [
+          "稿件构造同伦四维球面，声称其柄分解必须同时含一柄与三柄。",
+          "作者称挖去坐标球内部所得奇异四维球无法光滑嵌入标准 S^4。",
+          "利用环形 Khovanov 理论与 PGL_2 弧群表示的对应证明粘合后独立性。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称否证了光滑四维庞加莱猜想。",
+      "breakthrough": true,
+      "breakthroughField": "数学：四维微分拓扑（待独立核验的手稿主张）",
+      "interest": []
+    },
+    {
+      "id": "489b97039b65ef2e",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "粘合、扫掠算子与四维中的skein宽度",
+      "url": "https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Gluing, sweep operators and skein width in dimension four",
+      "abstractEnglish": "We construct a derived gluing theory for framed Khovanov skein lasagna modules. If surgery on $`r`$ loops in $`\\#^r(S^1\\times S^3)`$ gives a four-manifold $`W`$ with finite first homology, the unlifted evaluation of its puncture at the empty link has cohomology of dimension $`|H_1(W;\\mathbb Z)|`$ over $`\\mathbb C`$. We deduce that if a homotopy four-sphere admits a handle decomposition without one-handles, the empty surface spans the cohomology of its puncture evaluation. The main tool is a family of operators obtained by sweeping auxiliary curves through the links on a cut. Torus sweeps satisfy rank-two trace identities. For tori and spheres, leading pole coefficients allow us to reduce the number of intersections with the sweeping surface. For manifolds with nonempty boundary we also bound the dimension of the subspace of the unlifted evaluation spanned in bidegree $`(0,0)`$ by fillings of bounded skein width.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "粘合、扫掠算子与四维中的skein宽度",
+      "details": {
+        "overview": "该稿件为带框Khovanov skein千层面模构造导出的粘合理论。作者声称：若在#^r(S^1×S^3)中对r个环做手术得到第一同调有限的四维流形W，则其 puncture 在空链处的非提升赋值上同调在ℂ上维数为|H_1(W;ℤ)|；并据此推出，若同伦四维球面存在无1-把手的柄分解，则空曲面张成该上同调。主要工具是让辅助曲线在割缝处扫过链所得的一族算子，环面扫掠满足秩二迹恒等式。",
+        "keyPoints": [
+          "为带框Khovanov skein千层面模建立导出粘合理论，并给出手术流形上同调维数公式。",
+          "引入扫掠辅助曲线得到的算子族，环面扫掠满足秩二迹恒等式。",
+          "对带边流形，用有界skein宽度的填充给出双次数(0,0)子空间维数上界。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件为带框Khovanov skein千层面模构造导出的粘合理论。",
+      "interest": []
+    },
+    {
+      "id": "dbe12514fda7f8f3",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "一个具有无限循环纽结群的光滑打结二维球面",
+      "url": "https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "A smoothly knotted two-sphere with infinite cyclic knot group",
+      "abstractEnglish": "We disprove the smooth unknotting conjecture for two-knots. We construct a sphere in the standard smooth $`S^4`$ with infinite cyclic knot group. It is topologically unknotted but bounds no smoothly embedded three-ball. Surgery on the sphere gives an exotic $`S^1\\times S^3`$ that is not diffeomorphic to the connected sum of the standard product with any smooth homotopy four-sphere. The universal cover of the open knot complement is an exotic $`\\mathbb R^4`$. The obstruction comes from a framed torus in the knot exterior. In each finite cyclic cover of the surgery manifold, a Khovanov skein evaluation distinguishes the framed lifts of this torus and shows that none lies in a smooth four-ball.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "一个具有无限循环纽结群的光滑打结二维球面",
+      "details": {
+        "overview": "该稿件针对二维纽结的光滑解结猜想提出反例。作者声称在标准光滑S^4中构造了一个纽结群为无限循环群的球面，它拓扑上不打结，却不界定任何光滑嵌入的三维球。对该球面作手术可得到奇异S^1×S^3，其开纽结补集的万有覆盖是奇异R^4。摘要表示障碍来自纽结外部的一个带框环面，并借助有限循环覆盖中的Khovanov skein赋值加以区分。结果尚未经本站独立验证。",
+        "keyPoints": [
+          "稿件声称在标准光滑S^4中构造纽结群为无限循环群的二维球面：拓扑上不打结，光滑上却打结，即不界定光滑嵌入三维球。",
+          "对该球面手术得到奇异S^1×S^3，开补集万有覆盖为奇异R^4。",
+          "摘要称障碍来自纽结外部的带框环面，用Khovanov skein赋值在有限循环覆盖中区分其提升。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件针对二维纽结的光滑解结猜想提出反例。",
+      "interest": []
+    },
+    {
+      "id": "f348b97483170581",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "多项式单极子度数与无穷多个奇异四维球面",
+      "url": "https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Polynomial monopole degrees and infinitely many exotic four-spheres",
+      "abstractEnglish": "We prove that $`S^4`$ has infinitely many pairwise nondiffeomorphic smoothings with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. This gives a negative answer to the smooth four-dimensional Poincaré conjecture. On oriented rational homology four-spheres with odd-order first homology, we extend a signed count of nonabelian monopoles to a rational-valued invariant. It is polynomial in the multiplicities of homotopy spheres in a connected sum. This polynomiality lets us deduce infinitude from a single nonzero count computed in a companion paper.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "多项式单极子度数与无穷多个奇异四维球面",
+      "details": {
+        "overview": "该稿件研究四维球面 S^4 的光滑结构问题。作者声称证明了 S^4 存在无穷多个两两不微分同胚的光滑化，且其 Yamabe 不变量至多为 -8√2·π，并称这给出了光滑四维 Poincaré 猜想的否定回答。方法上，作者在奇数阶第一同调的有向有理同调四维球面上，将非阿贝尔单极子的带符号计数推广为有理值不变量，并指出该不变量在连通和中同伦球面重数上呈多项式性，从而可由伴随论文中一个非零计数推出无穷性。上述结果尚未经独立验证。",
+        "keyPoints": [
+          "作者声称 S^4 有无穷多个两两不微分同胚的光滑化，Yamabe 不变量上界为 -8√2·π。",
+          "在奇数阶第一同调的有向有理同调四维球面上构造有理值单极子计数不变量。",
+          "该不变量对连通和中同伦球面的重数呈多项式性，据此由单个非零计数推出无穷性。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究四维球面 S^4 的光滑结构问题。",
+      "interest": []
+    },
+    {
+      "id": "0918647e55a443a9",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "一个奇异四球面的精确Yamabe不变量",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The exact Yamabe invariant of an exotic four-sphere",
+      "abstractEnglish": "We construct a smooth homotopy four-sphere with Yamabe invariant $`-8\\sqrt{2}\\,\\pi`$. Every conformal class has strictly smaller Yamabe constant. The sign distinguishes this sphere from the standard one, disproving the smooth four-dimensional Poincaré conjecture. For the upper bound we prove that a nonabelian monopole degree is nonzero modulo three and rule out equality in the resulting scalar curvature estimate by a holonomy argument. For the lower bound we construct metrics that agree on exhausting compact sets with a complete Kähler–Einstein metric on an open surface.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "一个奇异四球面的精确Yamabe不变量",
+      "details": {
+        "overview": "稿件提出构造一个光滑同伦四球面，其Yamabe不变量为-8√2π，且每个共形类的Yamabe常数都严格更小。作者声称该不变量的符号可将其与标准四球面区分，从而否定光滑四维Poincaré猜想。上界方面，作者证明非阿贝尔单极子次数模三非零，并用Holonomy（平行移动）论证排除标量曲率估计取等；下界方面，构造在穷竭紧集上与开曲面上完备Kähler–Einstein度量一致的度量。该结果尚未经本站独立验证，也未表明已同行评议。",
+        "keyPoints": [
+          "构造光滑同伦四球面，Yamabe不变量为-8√2π，各共形类常数更小。",
+          "作者称不变量符号区分该球面与标准四球面，否定光滑四维Poincaré猜想。",
+          "上界用非阿贝尔单极子次数模三非零与Holonomy论证；下界用完备Kähler–Einstein度量逼近。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "稿件提出构造一个光滑同伦四球面，其Yamabe不变量为-8√2π，且每个共形类的Yamabe常数都严格更小。",
+      "interest": []
+    },
+    {
+      "id": "f0d0eac1f8d49193",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "光滑同伦四球面的连通和幺半群",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The connected-sum monoid of smooth homotopy four-spheres",
+      "abstractEnglish": "The connected-sum monoid of oriented smooth homotopy four-spheres contains a free cyclic submonoid and is not finitely generated. We exhibit a sphere whose connected-sum powers are pairwise nondiffeomorphic, and an infinite family in which two sums with no index in common are nondiffeomorphic unless both are empty. Repetitions are allowed, and both distinctions persist after forgetting the orientations of the sums. The result on powers follows from polynomiality of a monopole degree. To distinguish sums, we use collisions of weights in Khovanov theory to recover arithmetic information from knot exteriors even when the decomposition of the manifold is forgotten.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "光滑同伦四球面的连通和幺半群",
+      "details": {
+        "overview": "稿件研究定向光滑同伦四球面在连通和运算下构成的幺半群。作者声称该幺半群包含一个自由循环子幺半群，并且该完整幺半群不是有限生成的；并给出一个球面，其连通和幂两两不微分同胚，还构造无限族使无公共指数的两个和除非都为空否则不微分同胚，且这些区分在忘记定向后仍成立。摘要表示，幂的结果来自单极子次数的多项式性，区分和则借助Khovanov理论中权重的碰撞，从纽结外部恢复算术信息。",
+        "keyPoints": [
+          "作者分别声称该幺半群含自由循环子幺半群，以及完整幺半群非有限生成；后一结论不单由前者逻辑推出。",
+          "构造球面使连通和幂两两不微分同胚，且忘定向后仍成立。",
+          "用单极子次数多项式性与Khovanov权重碰撞区分连通和。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "稿件研究定向光滑同伦四球面在连通和运算下构成的幺半群。",
       "interest": []
     }
   ]

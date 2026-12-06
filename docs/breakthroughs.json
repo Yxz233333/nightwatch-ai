@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T00:03:33.852Z",
+  "syncedAt": "2026-12-06T00:04:06.786Z",
   "articles": [
     {
       "id": "de60874b53a0db38",
@@ -465,6 +465,38 @@
       "breakthroughField": "数学物理与格点场论",
       "recommendedOn": "2026-11-16",
       "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "interest": []
+    },
+    {
+      "id": "8b7b652ce4913dfe",
+      "section": "papers",
+      "category": "几何与拓扑",
+      "title": "Khovanov 同调检测到的奇异四维球面",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "date": "2026-12-04",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Exotic four-spheres detected by Khovanov homology",
+      "abstractEnglish": "We disprove the smooth four-dimensional Poincaré conjecture. We construct homotopy four-spheres in which oppositely oriented pairs of parallel copies of a torus, taken in arbitrary multiplicity, give linearly independent classes in the rational skein lasagna module. Every handle decomposition requires both one- and three-handles. Removing the interior of a coordinate ball gives an exotic compact four-ball that admits no smooth embedding in standard $`S^4`$. The handle and embedding obstructions persist under connected sum with any homotopy four-sphere. We identify a tensor category in annular Khovanov theory with graded representations of the arc group of $`\\mathrm{PGL}_2`$ and use this description to show that powers of a squared trace on the pieces remain independent after gluing.",
+      "subjectDetail": "四维微分拓扑",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Khovanov 同调检测到的奇异四维球面",
+      "details": {
+        "overview": "该稿件声称否证了光滑四维庞加莱猜想。作者构造了一类同伦四维球面，其中环面的反向平行副本在任意重数下于有理 skein lasagna 模中给出线性无关的类；并称每个柄分解都同时需要一柄和三柄。挖去坐标球内部后得到奇异紧四维球，作者声称它不能光滑嵌入标准 S^4，且这些障碍在与任意同伦四维球作连通和后仍保持。文中还把环形 Khovanov 理论中的张量范畴与 PGL_2 弧群的 graded 表示对应起来。上述结果均为作者声称，尚未经本站独立验证或同行评议。",
+        "keyPoints": [
+          "稿件构造同伦四维球面，声称其柄分解必须同时含一柄与三柄。",
+          "作者称挖去坐标球内部所得奇异四维球无法光滑嵌入标准 S^4。",
+          "利用环形 Khovanov 理论与 PGL_2 弧群表示的对应证明粘合后独立性。",
+          "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称否证了光滑四维庞加莱猜想。",
+      "breakthrough": true,
+      "breakthroughField": "数学：四维微分拓扑（待独立核验的手稿主张）",
       "interest": []
     }
   ]

@@ -1,0 +1,30 @@
+{
+  "id": "dbe12514fda7f8f3",
+  "section": "papers",
+  "category": "几何与拓扑",
+  "title": "一个具有无限循环纽结群的光滑打结二维球面",
+  "url": "https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf",
+  "date": "2026-12-04",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "A smoothly knotted two-sphere with infinite cyclic knot group",
+  "abstractEnglish": "We disprove the smooth unknotting conjecture for two-knots. We construct a sphere in the standard smooth $`S^4`$ with infinite cyclic knot group. It is topologically unknotted but bounds no smoothly embedded three-ball. Surgery on the sphere gives an exotic $`S^1\\times S^3`$ that is not diffeomorphic to the connected sum of the standard product with any smooth homotopy four-sphere. The universal cover of the open knot complement is an exotic $`\\mathbb R^4`$. The obstruction comes from a framed torus in the knot exterior. In each finite cyclic cover of the surgery manifold, a Khovanov skein evaluation distinguishes the framed lifts of this torus and shows that none lies in a smooth four-ball.",
+  "subjectDetail": "四维微分拓扑",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "一个具有无限循环纽结群的光滑打结二维球面",
+  "details": {
+    "overview": "该稿件针对二维纽结的光滑解结猜想提出反例。作者声称在标准光滑S^4中构造了一个纽结群为无限循环群的球面，它拓扑上不打结，却不界定任何光滑嵌入的三维球。对该球面作手术可得到奇异S^1×S^3，其开纽结补集的万有覆盖是奇异R^4。摘要表示障碍来自纽结外部的一个带框环面，并借助有限循环覆盖中的Khovanov skein赋值加以区分。结果尚未经本站独立验证。",
+    "keyPoints": [
+      "稿件声称在标准光滑S^4中构造纽结群为无限循环群的二维球面：拓扑上不打结，光滑上却打结，即不界定光滑嵌入三维球。",
+      "对该球面手术得到奇异S^1×S^3，开补集万有覆盖为奇异R^4。",
+      "摘要称障碍来自纽结外部的带框环面，用Khovanov skein赋值在有限循环覆盖中区分其提升。",
+      "以上是AI研究手稿作者的主张；仓库收录或Lean链接不表示已获独立专家确认或同行评议。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件针对二维纽结的光滑解结猜想提出反例。",
+  "interest": []
+}
