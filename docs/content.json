@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-06T23:57:13.574Z",
-  "contentUpdatedAt": "2026-12-07T07:57:10+08:00",
+  "syncedAt": "2026-12-08T00:01:42.042Z",
+  "contentUpdatedAt": "2026-12-08T08:01:32+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-07",
+    "requestedThrough": "2026-12-08",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,8 +48,8 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1287,
-      "NVIDIA 官方博客": 388,
+      "Codex GitHub Releases": 1297,
+      "NVIDIA 官方博客": 390,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
@@ -77,22 +77,22 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 20,
+      "Google 官方博客": 21,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
       "OpenAI 官方发布": 24,
-      "Hugging Face 原作者博客": 23,
+      "Hugging Face 原作者博客": 24,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4418,
+    "total": 4432,
     "byMonth": {
       "2026-12": {
-        "news": 49,
-        "codex": 66,
+        "news": 53,
+        "codex": 76,
         "chatgpt": 8,
         "papers": 6
       },
@@ -177,27 +177,27 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-07T07:57:10+08:00",
+    "lastCheckedAt": "2026-12-08T08:01:32+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-07T07:57:10+08:00",
-      "addedArticles": 6,
-      "recommendationsAdded": 0,
+      "checkedAt": "2026-12-08T08:01:32+08:00",
+      "addedArticles": 14,
+      "recommendationsAdded": 3,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "ChatGPT发布说明最新仍12月4日，Learn正式版最新0.174均已收录。核查发布页实际时间，新增176alpha22至27共6版，正文仅版本号；alpha28仅标签暂缓。"
+          "result": "ChatGPT与Learn最新已收录；新增176alpha28至37共10个实际发布版本，alpha38仅标签暂缓。正文仅版本号，不猜测变更。"
         },
         {
-          "source": "OpenAI / Anthropic / Google / DeepMind / HF / NVIDIA",
-          "result": "刷新官方RSS及索引，未核实新增独立资讯。联合密码学声明已跨站去重，未重推旧闻为今日推荐。"
+          "source": "Google / HF / NVIDIA",
+          "result": "新增4篇原始资料：训练适配器、供应链人才、NeurIPS开放模型及2027年评估课程；保留pass@3条件、未来就业计划及GR00T尚待加入状态。"
+        },
+        {
+          "source": "OpenAI / Anthropic / Microsoft Research",
+          "result": "刷新索引；既有密码学声明不重复。Research首页最新仍11月30日研究。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77，736篇仓库手稿、376结果族；全库739篇论文及待独立核验状态保留。"
-        },
-        {
-          "source": "Microsoft Research",
-          "result": "首页最新仍11月30日研究，已归档。"
+          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿及全库739篇论文保留，未发现目录变化。"
         }
       ],
       "partialSources": [
@@ -206,18 +206,22 @@
           "result": "HTTP403。"
         },
         {
-          "url": "https://qwen.ai/research",
-          "result": "页面无可读正文。"
+          "url": "https://qwenlm.github.io/blog/",
+          "result": "本次读取不完整，未使用旧缓存冒充成功。"
         },
         {
-          "url": "https://api-docs.deepseek.com/news",
-          "result": "访问失败，未据此判定无更新。"
+          "url": "https://qwen.ai/research",
+          "result": "无可读正文。"
+        },
+        {
+          "url": "https://www.minimax.io/news",
+          "result": "仅导航页脚，无日期列表。"
         }
       ],
       "limitations": [
         "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "滚动24小时内未核实合适新资讯，今日推荐允许为空。",
-        "部分中文厂商动态页面及Meta分页仍未完整覆盖。"
+        "滚动24小时推荐严格按实际发布时间，不把课程举行时间作为新闻发布时间。",
+        "部分厂商动态页面、中文历史和Meta分页仍未完整覆盖。"
       ]
     }
   },
@@ -107820,6 +107824,343 @@
         ]
       },
       "publishedAt": "2026-12-06T21:49:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "46643cb508889d12",
+      "section": "news",
+      "category": "工具动态",
+      "title": "面向所有人的Harness适配器，现已开放！",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Harness Adapters for All, Now!",
+      "titleZh": "面向所有人的Harness适配器，现已开放！",
+      "summary": "该文介绍“harness适配器”：在冻结基座权重的前提下，用LoRA训练一小部分额外权重，让开放权重模型更高效地使用特定工具框架（harness）。",
+      "details": {
+        "overview": "该文介绍“harness适配器”：在冻结基座权重的前提下，用LoRA训练一小部分额外权重，让开放权重模型更高效地使用特定工具框架（harness）。作者以Inkling 2 Mini在Pi、Hermes Agent、Codex CLI等六个harness上训练适配器，并称在Terminal-Bench 2.1一小时限制下，Pi适配器三次尝试中至少一次解出70.8%的任务，基座为56.2%。文章还讨论任务难度筛选、GRPO训练监控信号、安全审计，并给出用LFM3-1.7B和Pi自行训练适配器的步骤。",
+        "keyPoints": [
+          "作者称Pi适配器在Terminal-Bench 2.1上三次尝试至少一次解出70.8%，基座模型为56.2%。",
+          "训练保持harness循环不变，仅更新LoRA权重，基座权重冻结，可合并权重简化部署。",
+          "作者强调按目标模型筛选难度适中的任务，以减少GRPO中全对或全错的无信号组。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f4baefc3bbba7274",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "NVIDIA供应商：美国制造业需要你",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "date": "2026-12-08",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-07T23:05:46+00:00",
+      "recommendedOn": "2026-12-08",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "titleZh": "NVIDIA供应商：美国制造业需要你",
+      "summary": "本文报道NVIDIA在GTC华盛顿特区一场讨论，其物理AI仿真副总裁Rev Lebaredian与Amkor、Corning、Micron、Rockwell Automation四家供应商代表谈美国再工业化。",
+      "details": {
+        "overview": "本文报道NVIDIA在GTC华盛顿特区一场讨论，其物理AI仿真副总裁Rev Lebaredian与Amkor、Corning、Micron、Rockwell Automation四家供应商代表谈美国再工业化。Rockwell代表谈自动化复杂制造，NVIDIA代表另谈工厂仿真，但能源扩容周期长于建厂周期，且人才缺口突出：文中引述半导体行业协会称2030年将缺6.7万名工人，Corning代表称制造业从业者不足劳动力10%。文章强调技能人才是这轮制造业回流的关键。",
+        "keyPoints": [
+          "Rockwell高管称自动化使此前无法自动化的复杂流程可行，提升新产能的经济可行性。",
+          "Amkor高管指出建晶圆厂或封装厂需两三年，而增加发电与输电需八到十年，差距待弥合。",
+          "Micron称已宣布逾2500亿美元投资，计划建最多六座存储晶圆厂并创造逾9万个美国岗位；不是已完成投资或就业统计。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d2dcdc7c8817d72c",
+      "section": "news",
+      "category": "模型动态",
+      "title": "NVIDIA开放模型邀请研究人员跨领域突破",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "date": "2026-12-08",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-07T22:09:17+00:00",
+      "recommendedOn": "2026-12-08",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "titleZh": "NVIDIA开放模型邀请研究人员跨领域突破",
+      "summary": "NVIDIA介绍NeurIPS上的智能体、机器人及气候开放模型研究。",
+      "details": {
+        "overview": "NVIDIA介绍NeurIPS上的智能体、机器人及气候开放模型研究。所报性能来自具体厂商基准，不代表各任务普遍领先；开放状态需逐项目区分。",
+        "keyPoints": [
+          "Nemotron-Cascade以级联方式逐领域训练，摘要称模型较少遗忘早期技能，14B模型在编码基准上超过教师模型。",
+          "Nemotron-Labs-Sigma按块生成文本，数学推理与编码每次超过16个token，面向智能体长循环提速。",
+          "STRATA以约50倍更少能耗生成约5公里分辨率24小时全球模拟，代码、权重与三个数据集公开。",
+          "Cascade获最佳论文类奖项，模型和训练数据可在HF获取；Sigma等已有开放材料，GR00T 2仍称将很快加入。STRATA公开代码、权重和三个数据集，能耗比较范围以原文为准。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2783b7992e905afb",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "加入 Google 与 Kaggle 全新 AI 评估强化课程",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "2026-12-08",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "recommendedOn": "2026-12-08",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "titleZh": "加入 Google 与 Kaggle 全新 AI 评估强化课程",
+      "summary": "Google 与 Kaggle 联合推出为期五天的免费课程“AI 评估强化课程”，时间为 2027 年 1 月 25 日至 29 日，现已开放报名。",
+      "details": {
+        "overview": "Google 与 Kaggle 联合推出为期五天的免费课程“AI 评估强化课程”，时间为 2027 年 1 月 25 日至 29 日，现已开放报名。课程面向已部署 AI 智能体的开发者与 AI 工程师，目标是帮助他们从凭感觉判断转向严谨、可重复的评估。课程由 Google 研究人员和工程师以及公共 Kaggle 基准背后的团队设计，不绑定特定平台，所学方法可迁移到任意模型、框架或技术栈。每天包含白皮书、配套播客、代码实验、真实 Kaggle 基准案例研究和直播。",
+        "keyPoints": [
+          "课程为五天免费项目，2027 年 1 月 25 日至 29 日举行，现已开放报名。",
+          "面向已部署智能体的开发者，强调构建严谨、可重复的评估而非凭感觉判断。",
+          "课程平台中立，内容含白皮书、播客、代码实验、案例研究与直播。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4792c0455f35dc51",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.28 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.28 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.28 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.28 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T00:00:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "6c03ba8dbe30ae74",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.29 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.29 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.29 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.29 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T02:09:12Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "fb3854af0b0cd196",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.30 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.30 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.30 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.30 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T04:22:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "59ff792a06ea1afa",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.31 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.31 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.31 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.31 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T07:06:03Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "b1e2be36e860bba1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.32 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.32 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.32 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.32 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T08:34:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "efef42efb1dd7b05",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.33 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.33 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.33 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.33 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T10:51:27Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "d34995f987c0b906",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.34 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.34 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.34 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.34 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T13:00:12Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "aab26380f5c65825",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.35 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "date": "2026-12-07",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.35 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.35 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.35 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T14:10:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f93cc99b28982b19",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.36 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.36 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.36 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.36 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T20:20:11Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "a6dcd8d3f4c8eef1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.37 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.37 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.37 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.37 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-07T22:36:11Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。",
       "interest": []

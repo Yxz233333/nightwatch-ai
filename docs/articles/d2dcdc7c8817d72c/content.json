@@ -1,0 +1,28 @@
+{
+  "id": "d2dcdc7c8817d72c",
+  "section": "news",
+  "category": "模型动态",
+  "title": "NVIDIA开放模型邀请研究人员跨领域突破",
+  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "date": "2026-12-08",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-07T22:09:17+00:00",
+  "recommendedOn": "2026-12-08",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "titleZh": "NVIDIA开放模型邀请研究人员跨领域突破",
+  "summary": "NVIDIA介绍NeurIPS上的智能体、机器人及气候开放模型研究。",
+  "details": {
+    "overview": "NVIDIA介绍NeurIPS上的智能体、机器人及气候开放模型研究。所报性能来自具体厂商基准，不代表各任务普遍领先；开放状态需逐项目区分。",
+    "keyPoints": [
+      "Nemotron-Cascade以级联方式逐领域训练，摘要称模型较少遗忘早期技能，14B模型在编码基准上超过教师模型。",
+      "Nemotron-Labs-Sigma按块生成文本，数学推理与编码每次超过16个token，面向智能体长循环提速。",
+      "STRATA以约50倍更少能耗生成约5公里分辨率24小时全球模拟，代码、权重与三个数据集公开。",
+      "Cascade获最佳论文类奖项，模型和训练数据可在HF获取；Sigma等已有开放材料，GR00T 2仍称将很快加入。STRATA公开代码、权重和三个数据集，能耗比较范围以原文为准。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

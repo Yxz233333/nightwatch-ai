@@ -1,0 +1,27 @@
+{
+  "id": "2783b7992e905afb",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "加入 Google 与 Kaggle 全新 AI 评估强化课程",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "date": "2026-12-08",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-07T18:00:00+00:00",
+  "recommendedOn": "2026-12-08",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "titleZh": "加入 Google 与 Kaggle 全新 AI 评估强化课程",
+  "summary": "Google 与 Kaggle 联合推出为期五天的免费课程“AI 评估强化课程”，时间为 2027 年 1 月 25 日至 29 日，现已开放报名。",
+  "details": {
+    "overview": "Google 与 Kaggle 联合推出为期五天的免费课程“AI 评估强化课程”，时间为 2027 年 1 月 25 日至 29 日，现已开放报名。课程面向已部署 AI 智能体的开发者与 AI 工程师，目标是帮助他们从凭感觉判断转向严谨、可重复的评估。课程由 Google 研究人员和工程师以及公共 Kaggle 基准背后的团队设计，不绑定特定平台，所学方法可迁移到任意模型、框架或技术栈。每天包含白皮书、配套播客、代码实验、真实 Kaggle 基准案例研究和直播。",
+    "keyPoints": [
+      "课程为五天免费项目，2027 年 1 月 25 日至 29 日举行，现已开放报名。",
+      "面向已部署智能体的开发者，强调构建严谨、可重复的评估而非凭感觉判断。",
+      "课程平台中立，内容含白皮书、播客、代码实验、案例研究与直播。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

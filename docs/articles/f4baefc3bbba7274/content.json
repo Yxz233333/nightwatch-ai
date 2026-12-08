@@ -1,0 +1,27 @@
+{
+  "id": "f4baefc3bbba7274",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "NVIDIA供应商：美国制造业需要你",
+  "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "date": "2026-12-08",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-07T23:05:46+00:00",
+  "recommendedOn": "2026-12-08",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "titleZh": "NVIDIA供应商：美国制造业需要你",
+  "summary": "本文报道NVIDIA在GTC华盛顿特区一场讨论，其物理AI仿真副总裁Rev Lebaredian与Amkor、Corning、Micron、Rockwell Automation四家供应商代表谈美国再工业化。",
+  "details": {
+    "overview": "本文报道NVIDIA在GTC华盛顿特区一场讨论，其物理AI仿真副总裁Rev Lebaredian与Amkor、Corning、Micron、Rockwell Automation四家供应商代表谈美国再工业化。Rockwell代表谈自动化复杂制造，NVIDIA代表另谈工厂仿真，但能源扩容周期长于建厂周期，且人才缺口突出：文中引述半导体行业协会称2030年将缺6.7万名工人，Corning代表称制造业从业者不足劳动力10%。文章强调技能人才是这轮制造业回流的关键。",
+    "keyPoints": [
+      "Rockwell高管称自动化使此前无法自动化的复杂流程可行，提升新产能的经济可行性。",
+      "Amkor高管指出建晶圆厂或封装厂需两三年，而增加发电与输电需八到十年，差距待弥合。",
+      "Micron称已宣布逾2500亿美元投资，计划建最多六座存储晶圆厂并创造逾9万个美国岗位；不是已完成投资或就业统计。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
