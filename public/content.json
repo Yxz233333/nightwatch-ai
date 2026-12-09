@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T08:01:32+08:00",
+  "updatedAt": "2026-12-09T08:09:45+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-08",
+    "requestedThrough": "2026-12-09",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,14 +45,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1297,
-      "NVIDIA 官方博客": 390,
+      "Codex GitHub Releases": 1305,
+      "NVIDIA 官方博客": 391,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 231,
+      "ChatGPT 官方发布说明": 233,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -62,7 +62,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 15,
+      "Google DeepMind 官方博客": 16,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 4,
       "ChatGPT Learn 官方变更日志": 11,
@@ -74,23 +74,23 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 21,
+      "Google 官方博客": 23,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 24,
-      "Hugging Face 原作者博客": 24,
+      "OpenAI 官方发布": 27,
+      "Hugging Face 原作者博客": 26,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4432,
+    "total": 4451,
     "byMonth": {
       "2026-12": {
-        "news": 53,
-        "codex": 76,
-        "chatgpt": 8,
+        "news": 62,
+        "codex": 84,
+        "chatgpt": 10,
         "papers": 6
       },
       "2026-11": {
@@ -174,27 +174,27 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-08T08:01:32+08:00",
+    "lastCheckedAt": "2026-12-09T08:09:45+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-08T08:01:32+08:00",
-      "addedArticles": 14,
-      "recommendationsAdded": 3,
+      "checkedAt": "2026-12-09T08:09:45+08:00",
+      "addedArticles": 19,
+      "recommendationsAdded": 8,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "ChatGPT与Learn最新已收录；新增176alpha28至37共10个实际发布版本，alpha38仅标签暂缓。正文仅版本号，不猜测变更。"
+          "result": "新增dot专用邮箱与房地产插件两项说明，保留套餐平台、逐步推出与Enterprise默认关闭条件。8个实际发布alpha（176alpha38至44及175alpha28.1），176alpha45仅标签暂缓；不猜测版本功能。"
         },
         {
-          "source": "Google / HF / NVIDIA",
-          "result": "新增4篇原始资料：训练适配器、供应链人才、NeurIPS开放模型及2027年评估课程；保留pass@3条件、未来就业计划及GR00T尚待加入状态。"
+          "source": "OpenAI / Google / DeepMind / HF / NVIDIA",
+          "result": "新增9篇一手资料，核对Nano Banana付费与整合条件、Search入口、SPECTER3比较设置、SSH未来轮换时间、Analytics英语属性Beta及合作案例口径。安全内容依据原文概述，不扩展漏洞操作。"
         },
         {
-          "source": "OpenAI / Anthropic / Microsoft Research",
-          "result": "刷新索引；既有密码学声明不重复。Research首页最新仍11月30日研究。"
+          "source": "Anthropic / Microsoft Research",
+          "result": "刷新官方索引并去重已有联合声明；Research首页最新11月30日研究已收录。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿及全库739篇论文保留，未发现目录变化。"
+          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿与全库739篇论文保留，未发现目录变化。"
         }
       ],
       "partialSources": [
@@ -203,22 +203,18 @@
           "result": "HTTP403。"
         },
         {
-          "url": "https://qwenlm.github.io/blog/",
-          "result": "本次读取不完整，未使用旧缓存冒充成功。"
-        },
-        {
           "url": "https://qwen.ai/research",
           "result": "无可读正文。"
         },
         {
-          "url": "https://www.minimax.io/news",
-          "result": "仅导航页脚，无日期列表。"
+          "url": "https://api-docs.deepseek.com/news",
+          "result": "访问失败。"
         }
       ],
       "limitations": [
         "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "滚动24小时推荐严格按实际发布时间，不把课程举行时间作为新闻发布时间。",
-        "部分厂商动态页面、中文历史和Meta分页仍未完整覆盖。"
+        "今日推荐只据精确发布时间，不以推荐编辑时间替换发布时刻。",
+        "部分中文厂商动态页及Meta分页仍未完整覆盖。"
       ]
     }
   },
@@ -103719,6 +103715,459 @@
       "publishedAt": "2026-12-07T22:36:11Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "3fcb9df81823cebe",
+      "section": "news",
+      "category": "工具动态",
+      "title": "扩大对关键漏洞的协同响应",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-09",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Scaling a coordinated response to critical vulnerabilities",
+      "titleZh": "扩大对关键漏洞的协同响应",
+      "summary": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。",
+      "details": {
+        "overview": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。文中以Searchlight Cyber研究员Adam Kues用Codex和Daybreak模型在Windows .NET中发现NemesIIS漏洞为例：该漏洞涉及Exchange Server与SharePoint Server共用软件中的逻辑缺陷链，两个产品受影响方式不同。OpenAI称用Codex分析两者二进制并在自有受控环境独立验证，发现所测Exchange服务器可未认证远程执行代码，所测SharePoint服务器则需具备站点内容编辑权限的账户。OpenAI与Searchlight Cyber联合向微软报告并通知CISA，还在微软开发补丁期间用Codex设计测试临时防护措施。",
+        "keyPoints": [
+          "NemesIIS为Exchange与SharePoint共用软件中的逻辑缺陷链，两产品受影响方式不同",
+          "OpenAI称用Codex分析二进制并在自有受控环境独立验证，所测Exchange可未认证RCE",
+          "OpenAI与Searchlight Cyber联合报告微软并通知CISA，补丁前用Codex测试临时防护"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "2db42417aa824cf0",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "titleZh": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+      "summary": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。",
+      "details": {
+        "overview": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。文章还提到 Perplexity 的 Computer 平台可让用户选用 GPT-6 Astra、GPT-6 Sol 等模型处理耗时较长的任务。内容属于厂商合作案例叙述，未给出独立评测或量化结果。",
+        "keyPoints": [
+          "Perplexity 工程团队用 Codex 和 GPT-6 模型覆盖写代码、测试、代码审查等开发环节。",
+          "安全团队测试 Cyber 模型与 Daybreak 平台，用于跨多个系统关联发现安全问题。",
+          "Computer 平台允许用户选择 GPT-6 Astra、GPT-6 Sol 等模型处理长周期任务。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "4a70e29bc3d988ab",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Millennium 扩大对 OpenAI 模型与专业能力的接入",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Millennium expands access to OpenAI models and expertise",
+      "titleZh": "Millennium 扩大对 OpenAI 模型与专业能力的接入",
+      "summary": "OpenAI 发布消息称，全球另类投资公司 Millennium 通过一项多年协议深化与 OpenAI 的合作，扩大对 ChatGPT、Codex 及 OpenAI 专业能力的接入。",
+      "details": {
+        "overview": "OpenAI 发布消息称，全球另类投资公司 Millennium 通过一项多年协议深化与 OpenAI 的合作，扩大对 ChatGPT、Codex 及 OpenAI 专业能力的接入。原文提到，该协议正值金融机构、银行和对冲基金加快采用 GPT‑6 Astra、GPT‑6.2 Sol 等 OpenAI 模型之际。Millennium 早期即采用 OpenAI 模型，其投资、技术和运营团队与 OpenAI 合作，将相关能力用于研究与分析等复杂工作流。协议还规定 OpenAI 的应用 AI 工程师将继续与 Millennium 技术和业务负责人协作，寻找产品与模型可发挥更大作用的场景。",
+        "keyPoints": [
+          "双方签署多年协议，扩大 Millennium 对 ChatGPT、Codex 及 OpenAI 专业能力的接入。",
+          "Millennium 早期采用 OpenAI 模型，已用于研究与分析等复杂工作流。",
+          "OpenAI 应用 AI 工程师将继续与 Millennium 团队协作，识别可扩大影响的场景。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "76458d6e91504eee",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Nano Banana 3 为图像带来精准的创意控制",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T14:20:38+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Nano Banana 3 brings precise creative control to your images",
+      "titleZh": "Nano Banana 3 为图像带来精准的创意控制",
+      "summary": "Google发布Nano Banana 3，介绍物体隔离、图层拆分、补全遮挡内容、指定颜色与字体及透明背景等能力。",
+      "details": {
+        "overview": "Google发布Nano Banana 3，介绍物体隔离、图层拆分、补全遮挡内容、指定颜色与字体及透明背景等能力。平台接入条件及推出阶段各异，不能理解为所有账号同时可用。",
+        "keyPoints": [
+          "官方称可点选或提示词隔离单个物体，编辑时其余场景保持不变。",
+          "支持将平面图拆分为背景、物体、文字图层，并补全被遮挡内容。",
+          "多轮编辑保持角色与构图一致，输出可放大至 4K 和 8K。",
+          "AI Studio体验需付费API key或Google AI Pro/Ultra订阅，Gemini API为付费层；Adobe、Figma Weave等整合正在逐步推出。",
+          "4K与8K为可选放大输出；每张该模型生成或编辑的图片均带SynthID水印与C2PA内容凭证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "d7577e7a691b87c4",
+      "section": "news",
+      "category": "模型动态",
+      "title": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-09",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T20:06:21+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "titleZh": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+      "summary": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。",
+      "details": {
+        "overview": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。以下来自作者SPECTER-Bench评测，比较条件不能外推所有检索任务。",
+        "keyPoints": [
+          "发布四个嵌入模型，参数从2.7亿到40亿，覆盖不同算力与成本需求。",
+          "SPECTER-Bench含11个训练任务、28个开发集和54个测试集，覆盖论文与专利检索。",
+          "作者报告SPECTER3-base在54个测试集上平均nDCG@10为0.828，SPECTER2为0.721。",
+          "Ranking设置54个测试集平均nDCG@10为0.828对0.721；Retrieval设置48个足够大的测试集Recall@100为82.4%对67.1%，均为SPECTER3-base与SPECTER2比较。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "085ef0c073954b67",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Hugging Face Hub 上线后量子 SSH",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Post-quantum SSH on the Hub",
+      "titleZh": "Hugging Face Hub 上线后量子 SSH",
+      "summary": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。",
+      "details": {
+        "overview": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。三个端点已提供混合后量子密钥交换 mlkem768x25519-sha256，用户也可选择添加 ssh-mldsa44-ed25519 账户密钥。公告说明了受影响范围、known_hosts 更新步骤、CI 中的固定密钥做法及新指纹，并强调 HTTPS 与令牌访问不受影响。",
+        "keyPoints": [
+          "三个 SSH 端点将同时轮换主机密钥，新密钥集包含后量子主机密钥。",
+          "服务器已提供 mlkem768x25519-sha256 混合密钥交换，后量子账户密钥为可选项。",
+          "公告给出 known_hosts 更新、CI 固定密钥与新指纹核对的具体操作。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "5a05011087039b92",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Perplexity Computer 运行于 NVIDIA 加速计算平台，提升 NVIDIA 内部生产力",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "date": "2026-12-09",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T16:12:03+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "titleZh": "Perplexity Computer 运行于 NVIDIA 加速计算平台，提升 NVIDIA 内部生产力",
+      "summary": "NVIDIA 发布文章介绍，Perplexity 通过 Perplexity Computer 将智能体从云端扩展到用户本地设备，运行在 NVIDIA 加速计算与 Nemotron 开放模型之上。",
+      "details": {
+        "overview": "NVIDIA 发布文章介绍，Perplexity 通过 Perplexity Computer 将智能体从云端扩展到用户本地设备，运行在 NVIDIA 加速计算与 Nemotron 开放模型之上。文章称，在 NVIDIA 内部，该平台把内部知识与外部研究连接起来，用于现场运营、高管战略、Cookie 合规和运营自动化等场景；全球内部可用后举办的混合启动活动推动四天内数千次注册。云端推理使用 NVIDIA GPU 及 Dynamo、FlashInfer 等优化，本地则可在 DGX Spark、RTX Spark 和 RTX GPU 上运行 Portable Computer，并通过 OpenShell 安全运行时限制文件系统与网络访问。",
+        "keyPoints": [
+          "Perplexity Computer 将智能体从云端延伸至本地设备，云端与本地均运行于 NVIDIA 加速计算平台。",
+          "NVIDIA 内部试点超过两百万次会话，平均每次约 15 个智能体动作，用于研究与报告自动化。",
+          "OpenShell 安全运行时为 Windows 上的 Portable Computer 提供隔离沙箱与策略治理。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "e35cf60130dc86cc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-09",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "titleZh": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+      "summary": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。",
+      "details": {
+        "overview": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。官方称该模型在指令遵循、角色一致性和现实世界知识方面有较大提升，并支持透明背景，强调更高的精确度与控制力。该功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。",
+        "keyPoints": [
+          "Nano Banana 3 在全球 Google 搜索中上线，支持直接生成与编辑图像。",
+          "官方称其在指令遵循、角色一致性和现实世界知识上有较大提升，并支持透明背景。",
+          "功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7df5697944ba7b9c",
+      "section": "news",
+      "category": "工具动态",
+      "title": "用 Google Analytics 中的 Ask Advisor，在规划 2027 前回顾 2026 成效",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-09",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "titleZh": "用 Google Analytics 中的 Ask Advisor，在规划 2027 前回顾 2026 成效",
+      "summary": "Google 在 Google Analytics 中推出 Ask Advisor，这是一项基于 Gemini 能力的对话式代理体验，定位为年终复盘助手。",
+      "details": {
+        "overview": "Google 在 Google Analytics 中推出 Ask Advisor，这是一项基于 Gemini 能力的对话式代理体验，定位为年终复盘助手。用户可用自然语言提问，例如查看 2026 年各月收入、哪些年龄组转化最好，或追问网络周转化率下降的原因与流失环节。原文称它能诊断变化而不只是报告数据，并支持持续追问，也可询问如何创建受众、有多少数据流等操作问题。该功能目前以 beta 形式面向英语属性的 Google Analytics 提供。",
+        "keyPoints": [
+          "Ask Advisor 是基于 Gemini 的对话式代理体验，用于年终复盘与洞察发现。",
+          "支持追问转化率下降原因和流失环节，原文称其诊断变化而非仅报告。",
+          "目前以 beta 形式面向英语属性的 Google Analytics 提供。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3ec4ab4d433262e7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.38 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.38 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.38 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.38 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T01:13:03Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "904283952994e6d6",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.39 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.39 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.39 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.39 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T04:11:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "cde5764070dfa2b5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.40 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.40 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.40 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.40 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T08:06:30Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "7c4b3466d893b9d1",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.41 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.41 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.41 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.41 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T12:09:01Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "4d5d690e3da03679",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.42 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+      "date": "2026-12-08",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.42 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.42 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.42 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T14:00:05Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "3a38e1a4b4d0228a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.43 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.43 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.43 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.43 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T16:45:47Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "c7519d05b920d27e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.44 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.44 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.44 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.44 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T19:36:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "46a7bd7857a6e65d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0-alpha.28.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0-alpha.28.1 测试版发布",
+      "summary": "Codex CLI 0.175.0-alpha.28.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.175.0-alpha.28.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-08T23:48:24Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "9f3ffdf279df67f7",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "可通过邮件给 dot 分派任务",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#email-your-dot-20261208",
+      "date": "2026-12-08",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "可通过邮件给 dot 分派任务",
+      "summary": "用户可为dot设置专用邮箱，通过转发邮件或附件、抄送对话并给出要求来分派任务；无需把收件箱连接到ChatGPT。",
+      "details": {
+        "overview": "用户可为dot设置专用邮箱，通过转发邮件或附件、抄送对话并给出要求来分派任务；无需把收件箱连接到ChatGPT。",
+        "keyPoints": [
+          "dot可邮件回复本人并发送进展，只响应本人邮件与指令；可在网页或桌面dot资料设置地址。",
+          "正向全球Pro与Business逐步推出；Enterprise预览期默认关闭，管理员可在工作区设置启用。"
+        ]
+      },
+      "status": "Pro与Business逐步推出；Enterprise预览且默认关闭。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "5a1f231b1ac50eed",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 新增房地产经纪人插件",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#real-estate-agent-20261208",
+      "date": "2026-12-08",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 新增房地产经纪人插件",
+      "summary": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
+      "details": {
+        "overview": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
+        "keyPoints": [
+          "网页和桌面可用，支持Plus、Pro及Business Standard和Premium。",
+          "部分流程需单独连接应用，或取决于账号拥有的工具；可在Plugins或Real Estate collection寻找。"
+        ]
+      },
+      "status": "已提供；限所列平台套餐，工作流依连接与工具而异。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
 }
