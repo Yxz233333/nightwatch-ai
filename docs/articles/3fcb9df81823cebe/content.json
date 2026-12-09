@@ -1,0 +1,27 @@
+{
+  "id": "3fcb9df81823cebe",
+  "section": "news",
+  "category": "工具动态",
+  "title": "扩大对关键漏洞的协同响应",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "date": "2026-12-09",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-08T18:00:00+00:00",
+  "recommendedOn": "2026-12-09",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Scaling a coordinated response to critical vulnerabilities",
+  "titleZh": "扩大对关键漏洞的协同响应",
+  "summary": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。",
+  "details": {
+    "overview": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。文中以Searchlight Cyber研究员Adam Kues用Codex和Daybreak模型在Windows .NET中发现NemesIIS漏洞为例：该漏洞涉及Exchange Server与SharePoint Server共用软件中的逻辑缺陷链，两个产品受影响方式不同。OpenAI称用Codex分析两者二进制并在自有受控环境独立验证，发现所测Exchange服务器可未认证远程执行代码，所测SharePoint服务器则需具备站点内容编辑权限的账户。OpenAI与Searchlight Cyber联合向微软报告并通知CISA，还在微软开发补丁期间用Codex设计测试临时防护措施。",
+    "keyPoints": [
+      "NemesIIS为Exchange与SharePoint共用软件中的逻辑缺陷链，两产品受影响方式不同",
+      "OpenAI称用Codex分析二进制并在自有受控环境独立验证，所测Exchange可未认证RCE",
+      "OpenAI与Searchlight Cyber联合报告微软并通知CISA，补丁前用Codex测试临时防护"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

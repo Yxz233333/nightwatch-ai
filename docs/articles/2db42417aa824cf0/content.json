@@ -1,0 +1,27 @@
+{
+  "id": "2db42417aa824cf0",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date": "2026-12-08",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-08T08:00:00+00:00",
+  "recommendedOn": "2026-12-09",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "titleZh": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+  "summary": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。",
+  "details": {
+    "overview": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。文章还提到 Perplexity 的 Computer 平台可让用户选用 GPT-6 Astra、GPT-6 Sol 等模型处理耗时较长的任务。内容属于厂商合作案例叙述，未给出独立评测或量化结果。",
+    "keyPoints": [
+      "Perplexity 工程团队用 Codex 和 GPT-6 模型覆盖写代码、测试、代码审查等开发环节。",
+      "安全团队测试 Cyber 模型与 Daybreak 平台，用于跨多个系统关联发现安全问题。",
+      "Computer 平台允许用户选择 GPT-6 Astra、GPT-6 Sol 等模型处理长周期任务。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

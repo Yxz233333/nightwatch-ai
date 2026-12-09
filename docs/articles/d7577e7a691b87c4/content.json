@@ -1,0 +1,28 @@
+{
+  "id": "d7577e7a691b87c4",
+  "section": "news",
+  "category": "模型动态",
+  "title": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "date": "2026-12-09",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-08T20:06:21+00:00",
+  "recommendedOn": "2026-12-09",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "titleZh": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+  "summary": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。",
+  "details": {
+    "overview": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。以下来自作者SPECTER-Bench评测，比较条件不能外推所有检索任务。",
+    "keyPoints": [
+      "发布四个嵌入模型，参数从2.7亿到40亿，覆盖不同算力与成本需求。",
+      "SPECTER-Bench含11个训练任务、28个开发集和54个测试集，覆盖论文与专利检索。",
+      "作者报告SPECTER3-base在54个测试集上平均nDCG@10为0.828，SPECTER2为0.721。",
+      "Ranking设置54个测试集平均nDCG@10为0.828对0.721；Retrieval设置48个足够大的测试集Recall@100为82.4%对67.1%，均为SPECTER3-base与SPECTER2比较。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

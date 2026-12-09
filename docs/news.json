@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T00:01:42.042Z",
+  "syncedAt": "2026-12-09T00:09:54.562Z",
   "articles": [
     {
       "id": "e985bef486a031bf",
@@ -49351,6 +49351,250 @@
           "课程为五天免费项目，2027 年 1 月 25 日至 29 日举行，现已开放报名。",
           "面向已部署智能体的开发者，强调构建严谨、可重复的评估而非凭感觉判断。",
           "课程平台中立，内容含白皮书、播客、代码实验、案例研究与直播。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "3fcb9df81823cebe",
+      "section": "news",
+      "category": "工具动态",
+      "title": "扩大对关键漏洞的协同响应",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-09",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Scaling a coordinated response to critical vulnerabilities",
+      "titleZh": "扩大对关键漏洞的协同响应",
+      "summary": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。",
+      "details": {
+        "overview": "OpenAI发布安全博客，介绍其利用Codex和前沿模型协调关键软件漏洞响应的做法。文中以Searchlight Cyber研究员Adam Kues用Codex和Daybreak模型在Windows .NET中发现NemesIIS漏洞为例：该漏洞涉及Exchange Server与SharePoint Server共用软件中的逻辑缺陷链，两个产品受影响方式不同。OpenAI称用Codex分析两者二进制并在自有受控环境独立验证，发现所测Exchange服务器可未认证远程执行代码，所测SharePoint服务器则需具备站点内容编辑权限的账户。OpenAI与Searchlight Cyber联合向微软报告并通知CISA，还在微软开发补丁期间用Codex设计测试临时防护措施。",
+        "keyPoints": [
+          "NemesIIS为Exchange与SharePoint共用软件中的逻辑缺陷链，两产品受影响方式不同",
+          "OpenAI称用Codex分析二进制并在自有受控环境独立验证，所测Exchange可未认证RCE",
+          "OpenAI与Searchlight Cyber联合报告微软并通知CISA，补丁前用Codex测试临时防护"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2db42417aa824cf0",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "titleZh": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+      "summary": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。",
+      "details": {
+        "overview": "OpenAI 发布的这篇创业公司案例介绍称，Perplexity 的工程团队使用 Codex 和 GPT-6 Astra 等模型参与软件开发，包括写代码与测试、审查代码以及检查拉取请求的安全影响；其安全团队则测试 Cyber 模型与 Daybreak 平台，用于跨系统排查安全问题。文章还提到 Perplexity 的 Computer 平台可让用户选用 GPT-6 Astra、GPT-6 Sol 等模型处理耗时较长的任务。内容属于厂商合作案例叙述，未给出独立评测或量化结果。",
+        "keyPoints": [
+          "Perplexity 工程团队用 Codex 和 GPT-6 模型覆盖写代码、测试、代码审查等开发环节。",
+          "安全团队测试 Cyber 模型与 Daybreak 平台，用于跨多个系统关联发现安全问题。",
+          "Computer 平台允许用户选择 GPT-6 Astra、GPT-6 Sol 等模型处理长周期任务。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4a70e29bc3d988ab",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Millennium 扩大对 OpenAI 模型与专业能力的接入",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Millennium expands access to OpenAI models and expertise",
+      "titleZh": "Millennium 扩大对 OpenAI 模型与专业能力的接入",
+      "summary": "OpenAI 发布消息称，全球另类投资公司 Millennium 通过一项多年协议深化与 OpenAI 的合作，扩大对 ChatGPT、Codex 及 OpenAI 专业能力的接入。",
+      "details": {
+        "overview": "OpenAI 发布消息称，全球另类投资公司 Millennium 通过一项多年协议深化与 OpenAI 的合作，扩大对 ChatGPT、Codex 及 OpenAI 专业能力的接入。原文提到，该协议正值金融机构、银行和对冲基金加快采用 GPT‑6 Astra、GPT‑6.2 Sol 等 OpenAI 模型之际。Millennium 早期即采用 OpenAI 模型，其投资、技术和运营团队与 OpenAI 合作，将相关能力用于研究与分析等复杂工作流。协议还规定 OpenAI 的应用 AI 工程师将继续与 Millennium 技术和业务负责人协作，寻找产品与模型可发挥更大作用的场景。",
+        "keyPoints": [
+          "双方签署多年协议，扩大 Millennium 对 ChatGPT、Codex 及 OpenAI 专业能力的接入。",
+          "Millennium 早期采用 OpenAI 模型，已用于研究与分析等复杂工作流。",
+          "OpenAI 应用 AI 工程师将继续与 Millennium 团队协作，识别可扩大影响的场景。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "76458d6e91504eee",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Nano Banana 3 为图像带来精准的创意控制",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T14:20:38+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Nano Banana 3 brings precise creative control to your images",
+      "titleZh": "Nano Banana 3 为图像带来精准的创意控制",
+      "summary": "Google发布Nano Banana 3，介绍物体隔离、图层拆分、补全遮挡内容、指定颜色与字体及透明背景等能力。",
+      "details": {
+        "overview": "Google发布Nano Banana 3，介绍物体隔离、图层拆分、补全遮挡内容、指定颜色与字体及透明背景等能力。平台接入条件及推出阶段各异，不能理解为所有账号同时可用。",
+        "keyPoints": [
+          "官方称可点选或提示词隔离单个物体，编辑时其余场景保持不变。",
+          "支持将平面图拆分为背景、物体、文字图层，并补全被遮挡内容。",
+          "多轮编辑保持角色与构图一致，输出可放大至 4K 和 8K。",
+          "AI Studio体验需付费API key或Google AI Pro/Ultra订阅，Gemini API为付费层；Adobe、Figma Weave等整合正在逐步推出。",
+          "4K与8K为可选放大输出；每张该模型生成或编辑的图片均带SynthID水印与C2PA内容凭证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d7577e7a691b87c4",
+      "section": "news",
+      "category": "模型动态",
+      "title": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-09",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T20:06:21+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "titleZh": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+      "summary": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。",
+      "details": {
+        "overview": "Ai2发布四个SPECTER3论文与专利嵌入模型，参数从2.7亿至40亿，处理最长32000 token全文，并用面向压缩的训练目标及蒸馏。以下来自作者SPECTER-Bench评测，比较条件不能外推所有检索任务。",
+        "keyPoints": [
+          "发布四个嵌入模型，参数从2.7亿到40亿，覆盖不同算力与成本需求。",
+          "SPECTER-Bench含11个训练任务、28个开发集和54个测试集，覆盖论文与专利检索。",
+          "作者报告SPECTER3-base在54个测试集上平均nDCG@10为0.828，SPECTER2为0.721。",
+          "Ranking设置54个测试集平均nDCG@10为0.828对0.721；Retrieval设置48个足够大的测试集Recall@100为82.4%对67.1%，均为SPECTER3-base与SPECTER2比较。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "085ef0c073954b67",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Hugging Face Hub 上线后量子 SSH",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Post-quantum SSH on the Hub",
+      "titleZh": "Hugging Face Hub 上线后量子 SSH",
+      "summary": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。",
+      "details": {
+        "overview": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。三个端点已提供混合后量子密钥交换 mlkem768x25519-sha256，用户也可选择添加 ssh-mldsa44-ed25519 账户密钥。公告说明了受影响范围、known_hosts 更新步骤、CI 中的固定密钥做法及新指纹，并强调 HTTPS 与令牌访问不受影响。",
+        "keyPoints": [
+          "三个 SSH 端点将同时轮换主机密钥，新密钥集包含后量子主机密钥。",
+          "服务器已提供 mlkem768x25519-sha256 混合密钥交换，后量子账户密钥为可选项。",
+          "公告给出 known_hosts 更新、CI 固定密钥与新指纹核对的具体操作。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "5a05011087039b92",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Perplexity Computer 运行于 NVIDIA 加速计算平台，提升 NVIDIA 内部生产力",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "date": "2026-12-09",
+      "source": "NVIDIA 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T16:12:03+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "titleZh": "Perplexity Computer 运行于 NVIDIA 加速计算平台，提升 NVIDIA 内部生产力",
+      "summary": "NVIDIA 发布文章介绍，Perplexity 通过 Perplexity Computer 将智能体从云端扩展到用户本地设备，运行在 NVIDIA 加速计算与 Nemotron 开放模型之上。",
+      "details": {
+        "overview": "NVIDIA 发布文章介绍，Perplexity 通过 Perplexity Computer 将智能体从云端扩展到用户本地设备，运行在 NVIDIA 加速计算与 Nemotron 开放模型之上。文章称，在 NVIDIA 内部，该平台把内部知识与外部研究连接起来，用于现场运营、高管战略、Cookie 合规和运营自动化等场景；全球内部可用后举办的混合启动活动推动四天内数千次注册。云端推理使用 NVIDIA GPU 及 Dynamo、FlashInfer 等优化，本地则可在 DGX Spark、RTX Spark 和 RTX GPU 上运行 Portable Computer，并通过 OpenShell 安全运行时限制文件系统与网络访问。",
+        "keyPoints": [
+          "Perplexity Computer 将智能体从云端延伸至本地设备，云端与本地均运行于 NVIDIA 加速计算平台。",
+          "NVIDIA 内部试点超过两百万次会话，平均每次约 15 个智能体动作，用于研究与报告自动化。",
+          "OpenShell 安全运行时为 Windows 上的 Portable Computer 提供隔离沙箱与策略治理。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "e35cf60130dc86cc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-09",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "titleZh": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+      "summary": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。",
+      "details": {
+        "overview": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。官方称该模型在指令遵循、角色一致性和现实世界知识方面有较大提升，并支持透明背景，强调更高的精确度与控制力。该功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。",
+        "keyPoints": [
+          "Nano Banana 3 在全球 Google 搜索中上线，支持直接生成与编辑图像。",
+          "官方称其在指令遵循、角色一致性和现实世界知识上有较大提升，并支持透明背景。",
+          "功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "7df5697944ba7b9c",
+      "section": "news",
+      "category": "工具动态",
+      "title": "用 Google Analytics 中的 Ask Advisor，在规划 2027 前回顾 2026 成效",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-09",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "recommendedOn": "2026-12-09",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "titleZh": "用 Google Analytics 中的 Ask Advisor，在规划 2027 前回顾 2026 成效",
+      "summary": "Google 在 Google Analytics 中推出 Ask Advisor，这是一项基于 Gemini 能力的对话式代理体验，定位为年终复盘助手。",
+      "details": {
+        "overview": "Google 在 Google Analytics 中推出 Ask Advisor，这是一项基于 Gemini 能力的对话式代理体验，定位为年终复盘助手。用户可用自然语言提问，例如查看 2026 年各月收入、哪些年龄组转化最好，或追问网络周转化率下降的原因与流失环节。原文称它能诊断变化而不只是报告数据，并支持持续追问，也可询问如何创建受众、有多少数据流等操作问题。该功能目前以 beta 形式面向英语属性的 Google Analytics 提供。",
+        "keyPoints": [
+          "Ask Advisor 是基于 Gemini 的对话式代理体验，用于年终复盘与洞察发现。",
+          "支持追问转化率下降原因和流失环节，原文称其诊断变化而非仅报告。",
+          "目前以 beta 形式面向英语属性的 Google Analytics 提供。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },

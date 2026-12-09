@@ -1,0 +1,22 @@
+{
+  "id": "5a1f231b1ac50eed",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT 新增房地产经纪人插件",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#real-estate-agent-20261208",
+  "date": "2026-12-08",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT 新增房地产经纪人插件",
+  "summary": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
+  "details": {
+    "overview": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
+    "keyPoints": [
+      "网页和桌面可用，支持Plus、Pro及Business Standard和Premium。",
+      "部分流程需单独连接应用，或取决于账号拥有的工具；可在Plugins或Real Estate collection寻找。"
+    ]
+  },
+  "status": "已提供；限所列平台套餐，工作流依连接与工具而异。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

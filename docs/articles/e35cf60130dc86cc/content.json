@@ -1,0 +1,27 @@
+{
+  "id": "e35cf60130dc86cc",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "date": "2026-12-09",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-08T17:00:00+00:00",
+  "recommendedOn": "2026-12-09",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "titleZh": "在搜索中用 Nano Banana 3 创建和编辑图像，这是我们迄今最好的图像模型",
+  "summary": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。",
+  "details": {
+    "overview": "谷歌宣布其图像模型 Nano Banana 3 在全球 Google 搜索中上线，用户可直接在搜索中生成图像，也可通过搜索框加号菜单或 AI 模式上传图片进行编辑，或在 Google Lens 中选择创建。官方称该模型在指令遵循、角色一致性和现实世界知识方面有较大提升，并支持透明背景，强调更高的精确度与控制力。该功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。",
+    "keyPoints": [
+      "Nano Banana 3 在全球 Google 搜索中上线，支持直接生成与编辑图像。",
+      "官方称其在指令遵循、角色一致性和现实世界知识上有较大提升，并支持透明背景。",
+      "功能面向已登录的 18 岁以上用户，覆盖所有支持 AI 模式的地区与语言。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

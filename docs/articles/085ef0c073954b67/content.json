@@ -1,0 +1,25 @@
+{
+  "id": "085ef0c073954b67",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Hugging Face Hub 上线后量子 SSH",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "date": "2026-12-08",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Post-quantum SSH on the Hub",
+  "titleZh": "Hugging Face Hub 上线后量子 SSH",
+  "summary": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。",
+  "details": {
+    "overview": "Hugging Face 发布公告称，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥集包含后量子主机密钥。三个端点已提供混合后量子密钥交换 mlkem768x25519-sha256，用户也可选择添加 ssh-mldsa44-ed25519 账户密钥。公告说明了受影响范围、known_hosts 更新步骤、CI 中的固定密钥做法及新指纹，并强调 HTTPS 与令牌访问不受影响。",
+    "keyPoints": [
+      "三个 SSH 端点将同时轮换主机密钥，新密钥集包含后量子主机密钥。",
+      "服务器已提供 mlkem768x25519-sha256 混合密钥交换，后量子账户密钥为可选项。",
+      "公告给出 known_hosts 更新、CI 固定密钥与新指纹核对的具体操作。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

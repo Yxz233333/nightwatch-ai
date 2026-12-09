@@ -1,0 +1,22 @@
+{
+  "id": "9f3ffdf279df67f7",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "可通过邮件给 dot 分派任务",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#email-your-dot-20261208",
+  "date": "2026-12-08",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "可通过邮件给 dot 分派任务",
+  "summary": "用户可为dot设置专用邮箱，通过转发邮件或附件、抄送对话并给出要求来分派任务；无需把收件箱连接到ChatGPT。",
+  "details": {
+    "overview": "用户可为dot设置专用邮箱，通过转发邮件或附件、抄送对话并给出要求来分派任务；无需把收件箱连接到ChatGPT。",
+    "keyPoints": [
+      "dot可邮件回复本人并发送进展，只响应本人邮件与指令；可在网页或桌面dot资料设置地址。",
+      "正向全球Pro与Business逐步推出；Enterprise预览期默认关闭，管理员可在工作区设置启用。"
+    ]
+  },
+  "status": "Pro与Business逐步推出；Enterprise预览且默认关闭。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}
