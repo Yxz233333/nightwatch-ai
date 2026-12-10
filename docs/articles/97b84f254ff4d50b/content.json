@@ -1,0 +1,28 @@
+{
+  "id": "97b84f254ff4d50b",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在符合条件的编程智能体中试用 Google AI Ultra 套餐",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "date": "2026-12-10",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T22:30:00+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Try your Google AI Ultra plan in eligible coding agents",
+  "titleZh": "在符合条件的编程智能体中试用 Google AI Ultra 套餐",
+  "summary": "谷歌宣布启动一项为期约30天的试点：Google AI Ultra 个人订阅用户可将自己的套餐连接到 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等第三方编程智能体，直接调用 Gemini 4 系列模型，并获得独立于 Antigravity、Gemini 应用和 AI Studio 的每月额度。",
+  "details": {
+    "overview": "谷歌宣布启动一项为期约30天的试点：Google AI Ultra 个人订阅用户可将自己的套餐连接到 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等第三方编程智能体，直接调用 Gemini 4 系列模型，并获得独立于 Antigravity、Gemini 应用和 AI Studio 的每月额度。连接仅授予推理权限，不涉及 Gmail、Drive 等数据。该试点面向支持地区的个人账户，家庭共享成员及 Workspace 等账户暂不符合条件。",
+    "keyPoints": [
+      "试点覆盖 Amp、OpenCode、Pi 等七款第三方编程智能体，持续至2027年1月9日。",
+      "Ultra 用户获得独立月度额度，不影响 Antigravity 等现有使用上限。",
+      "连接仅授予推理权限，不开放 Gmail、Drive、云账单或 API 密钥。",
+      "支持地区个人@gmail.com Ultra订阅者及家庭计划管理者可参加；共享家庭成员、AI Pro/Plus与Workspace等不适用。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

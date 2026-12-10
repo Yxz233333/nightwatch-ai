@@ -1,0 +1,26 @@
+{
+  "id": "7471a1bd513cd1c5",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.175.0 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+  "date": "2026-12-09",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.175.0 正式版发布",
+  "summary": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+  "details": {
+    "overview": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+    "keyPoints": [
+      "codex exec --cloud可从脚本运行云任务、恢复已有云聊天及以JSON流输出；旧codex cloud与codex apply移除。",
+      "/diff从子目录也展示全工作区已暂存、未暂存及未追踪变更；tui.max_conversation_width限制宽终端聊天及输入框宽度。",
+      "支持Unicode快捷键、自定义提供商速率限制状态；Agent Plugins可在plugin.json声明hooks并沿用审批流程。",
+      "修复WSL图片粘贴、非ASCII键盘中断及--add-dir保留；--approve-for-me不再带入/new或/resume后续聊天。",
+      "-c及--config被弃用且限旧配置键，其他设置使用专门旗标或config.toml。"
+    ]
+  },
+  "publishedAt": "2026-12-09T01:53:45Z",
+  "releaseChannel": "stable",
+  "status": "已发布正式版；兼容性变更见详情。",
+  "interest": []
+}

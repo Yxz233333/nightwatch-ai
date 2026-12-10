@@ -1,0 +1,27 @@
+{
+  "id": "452bf9a0d5094c64",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "AI到底消耗多少水和电？",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "date": "2026-12-09",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T09:00:00+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "How much water and electricity does AI use?",
+  "titleZh": "AI到底消耗多少水和电？",
+  "summary": "OpenAI以2026年7月真实请求及数据中心记录估算推理资源消耗，样本覆盖略超四分之一推理算力，不含训练、建楼与芯片制造。",
+  "details": {
+    "overview": "OpenAI以2026年7月真实请求及数据中心记录估算推理资源消耗，样本覆盖略超四分之一推理算力，不含训练、建楼与芯片制造。典型（中位数）与平均值相差较大，不能混用。",
+    "keyPoints": [
+      "单次查询耗电中位数0.33瓦时、平均2.9瓦时，长任务拉高均值。",
+      "数据中心直接耗水中位数0.002毫升、平均0.97毫升；仅美国站点的发电间接耗水中位数0.91毫升、平均11毫升。",
+      "报告称3月至7月单次查询平均耗电降27%、数据中心平均耗水降49%；首个同时报告两类用水为OpenAI自己的判断。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

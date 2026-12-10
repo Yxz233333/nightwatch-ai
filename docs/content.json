@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-09T00:09:54.562Z",
-  "contentUpdatedAt": "2026-12-09T08:09:45+08:00",
+  "syncedAt": "2026-12-10T00:07:15.726Z",
+  "contentUpdatedAt": "2026-12-10T08:07:06+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-09",
+    "requestedThrough": "2026-12-10",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,14 +48,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1305,
+      "Codex GitHub Releases": 1311,
       "NVIDIA 官方博客": 391,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 233,
+      "ChatGPT 官方发布说明": 234,
       "DeepSeek 官方更新": 11,
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -77,23 +77,23 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 23,
+      "Google 官方博客": 25,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 27,
-      "Hugging Face 原作者博客": 26,
+      "OpenAI 官方发布": 30,
+      "Hugging Face 原作者博客": 29,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4451,
+    "total": 4466,
     "byMonth": {
       "2026-12": {
-        "news": 62,
-        "codex": 84,
-        "chatgpt": 10,
+        "news": 70,
+        "codex": 90,
+        "chatgpt": 11,
         "papers": 6
       },
       "2026-11": {
@@ -177,27 +177,27 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-09T08:09:45+08:00",
+    "lastCheckedAt": "2026-12-10T08:07:06+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-09T08:09:45+08:00",
-      "addedArticles": 19,
-      "recommendationsAdded": 8,
+      "checkedAt": "2026-12-10T08:07:06+08:00",
+      "addedArticles": 15,
+      "recommendationsAdded": 7,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增dot专用邮箱与房地产插件两项说明，保留套餐平台、逐步推出与Enterprise默认关闭条件。8个实际发布alpha（176alpha38至44及175alpha28.1），176alpha45仅标签暂缓；不猜测版本功能。"
+          "result": "新增美国检验结果连接及预约查找，保留外站预约与逐步推出条件。同步既有房地产插件新增Free/Go资格，保留旧ID日期。CLI新增0.175正式版及5个已发布alpha，正文无详情不猜测功能。"
         },
         {
-          "source": "OpenAI / Google / DeepMind / HF / NVIDIA",
-          "result": "新增9篇一手资料，核对Nano Banana付费与整合条件、Search入口、SPECTER3比较设置、SSH未来轮换时间、Analytics英语属性Beta及合作案例口径。安全内容依据原文概述，不扩展漏洞操作。"
-        },
-        {
-          "source": "Anthropic / Microsoft Research",
-          "result": "刷新官方索引并去重已有联合声明；Research首页最新11月30日研究已收录。"
+          "source": "OpenAI / Google / HF",
+          "result": "新增8篇一手内容；核对汽车仿真与整车差异、资源消耗中位数及均值、PGX量化对象、CUGA事件层级、Ultra试点条件与政策研究原型状态。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿与全库739篇论文保留，未发现目录变化。"
+          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77；736篇仓库手稿和全库739篇论文保留。"
+        },
+        {
+          "source": "Anthropic / Microsoft Research",
+          "result": "索引核查及跨站去重；Research最新仍11月30日研究。"
         }
       ],
       "partialSources": [
@@ -216,8 +216,8 @@
       ],
       "limitations": [
         "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "今日推荐只据精确发布时间，不以推荐编辑时间替换发布时刻。",
-        "部分中文厂商动态页及Meta分页仍未完整覆盖。"
+        "按实际发布时间进行24小时推荐，历史消息不补位。",
+        "部分中文厂商与Meta分页覆盖仍不完整。"
       ]
     }
   },
@@ -108625,11 +108625,390 @@
       "details": {
         "overview": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
         "keyPoints": [
-          "网页和桌面可用，支持Plus、Pro及Business Standard和Premium。",
+          "网页和桌面可用；本次核查官方已列Free、Go、Plus、Pro及Business Standard和Premium。",
           "部分流程需单独连接应用，或取决于账号拥有的工具；可在Plugins或Real Estate collection寻找。"
         ]
       },
       "status": "已提供；限所列平台套餐，工作流依连接与工具而异。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "775f677e132ab3dd",
+      "section": "news",
+      "category": "工具动态",
+      "title": "OpenAI与Moonshot合作，引入更早干预以帮助预防与暴力相关的伤害",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T18:00:00+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "titleZh": "OpenAI与Moonshot合作，引入更早干预以帮助预防与暴力相关的伤害",
+      "summary": "OpenAI宣布与专注在线安全与暴力预防的机构Moonshot合作，在ChatGPT中推出更早的干预措施：当对话显示对暴力的持续关注时，系统可发出聊天内自动警告、结束对话，或在跨对话持续出现相关使用行为时暂停账户访问24小时。",
+      "details": {
+        "overview": "OpenAI宣布与专注在线安全与暴力预防的机构Moonshot合作，在ChatGPT中推出更早的干预措施：当对话显示对暴力的持续关注时，系统可发出聊天内自动警告、结束对话，或在跨对话持续出现相关使用行为时暂停账户访问24小时。OpenAI称，回溯被安全专家审查的账户，约60%本可在审查前触发这些干预；在逐步推出期间，启用保护的一组账户平均少发送43%的潜在伤害他人风险信息。作者强调，讨论暴力本身不构成结束对话的理由，这些措施针对持续且令人担忧的暴力兴趣。",
+        "keyPoints": [
+          "ChatGPT新增聊天内警告、结束对话和暂停账户访问等更早干预手段。",
+          "OpenAI称回溯估计约60%被审查账户本可提前触发干预。",
+          "推出期对比显示启用保护的账户相关风险信息平均少43%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "224a10aee15bfe57",
+      "section": "news",
+      "category": "工具动态",
+      "title": "马自达与OpenAI如何借助Astra重新思考汽车设计",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T16:00:00+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "titleZh": "马自达与OpenAI如何借助Astra重新思考汽车设计",
+      "summary": "OpenAI介绍其与马自达在汽车工程上的合作：Forward Deployed Engineers与马自达的空气动力学和碰撞安全团队协作，让Astra在Codex中调用既有设计规范，自主完成几何修改、网格划分与仿真迭代。",
+      "details": {
+        "overview": "OpenAI介绍其与马自达在汽车工程上的合作：Forward Deployed Engineers与马自达的空气动力学和碰撞安全团队协作，让Astra在Codex中调用既有设计规范，自主完成几何修改、网格划分与仿真迭代。稿件称，在碰撞罐算例中，Astra找到的造型在仿真中吸能接近矩形坯料的两倍、重量更轻且峰值力相同；在前脸面板算例中，局部总压亏损降低12.8%。文章还描述了多智能体团队优化整车风阻、用代理模型加速搜索，以及把仿真优化任务转为训练任务。",
+        "keyPoints": [
+          "Astra在西门子NX中改形、用HyperMesh划网格并跑碰撞仿真，据称吸能近两倍且峰值力不变。",
+          "前脸面板局部总压亏损降12.8%，但整车高保真仿真显示总阻力反而上升。",
+          "四组各四智能体协作优化CX-5，OpenFOAM估算阻力较基线低9.3%。",
+          "9.3%是候选设计较基线的OpenFOAM仿真估算，不是量产整车实测减阻；局部改良也可能使整车总阻力上升。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "452bf9a0d5094c64",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "AI到底消耗多少水和电？",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T09:00:00+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How much water and electricity does AI use?",
+      "titleZh": "AI到底消耗多少水和电？",
+      "summary": "OpenAI以2026年7月真实请求及数据中心记录估算推理资源消耗，样本覆盖略超四分之一推理算力，不含训练、建楼与芯片制造。",
+      "details": {
+        "overview": "OpenAI以2026年7月真实请求及数据中心记录估算推理资源消耗，样本覆盖略超四分之一推理算力，不含训练、建楼与芯片制造。典型（中位数）与平均值相差较大，不能混用。",
+        "keyPoints": [
+          "单次查询耗电中位数0.33瓦时、平均2.9瓦时，长任务拉高均值。",
+          "数据中心直接耗水中位数0.002毫升、平均0.97毫升；仅美国站点的发电间接耗水中位数0.91毫升、平均11毫升。",
+          "报告称3月至7月单次查询平均耗电降27%、数据中心平均耗水降49%；首个同时报告两类用水为OpenAI自己的判断。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "b651fe20d824ffac",
+      "section": "news",
+      "category": "工具动态",
+      "title": "在联想ThinkStation PGX（NVIDIA GB10）上24小时能用小语言模型构建什么",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T19:14:53+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "titleZh": "在联想ThinkStation PGX（NVIDIA GB10）上24小时能用小语言模型构建什么",
+      "summary": "Dharma-AI展示在11月28至29日黑客松用GB10、128GB统一内存PGX构建的网关原型。",
+      "details": {
+        "overview": "Dharma-AI展示在11月28至29日黑客松用GB10、128GB统一内存PGX构建的网关原型。不可匿名化请求留本地，可匿名化经占位符替换后可外发，不敏感请求直接外发，不等于所有企业数据绝不出本地。",
+        "keyPoints": [
+          "训练2B匿名化与600M决策模型；量化NVFP4的是DharmaOCR V2和匿名化模型，后者实际服务时未量化，不能说决策模型也采用NVFP4。",
+          "同时服务四个模型，两个持续学习循环夜间更新已训练模型四次；组件不可用时失败关闭，不静默回退云端。",
+          "作者报告决策模型合成测试98.5%、真实流量68.0%，一夜学习后87.6%；仍需真实数据重训，不视为生产安全保证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d275e11902369abd",
+      "section": "news",
+      "category": "工具动态",
+      "title": "会醒来的智能体：CUGA 如何监听、行动并回报结果",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T17:04:49+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "titleZh": "会醒来的智能体：CUGA 如何监听、行动并回报结果",
+      "summary": "IBM Research介绍CUGA的Events与Channels：以定时、推送或轮询唤醒，并在原聊天渠道报告。",
+      "details": {
+        "overview": "IBM Research介绍CUGA的Events与Channels：以定时、推送或轮询唤醒，并在原聊天渠道报告。GitHub Watcher是只读监控示例，企业使用需另配置组织身份与密钥管理。",
+        "keyPoints": [
+          "Events三类为CRON定时、PUSH webhook及POLL工具轮询；42个内置触发器属于PUSH，不是额外一类。",
+          "示例每日09:00日报、约30分钟轮询；webhook推送约一分钟，不表示所有PR变化都即时推送。",
+          "Channels支持多种聊天渠道；示例子智能体使用watsonx.ai上的gpt-oss-120b。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0d2f69b432bec9f0",
+      "section": "news",
+      "category": "工具动态",
+      "title": "你的智能体记忆能找到答案吗？recall-eval 简介",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "date": "2026-12-09",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "titleZh": "你的智能体记忆能找到答案吗？recall-eval 简介",
+      "summary": "Hugging Face 团队发布开源数据集 huggingface/recall-eval，用于衡量记忆工具能否在真实编码智能体会话记录中找回答案。",
+      "details": {
+        "overview": "Hugging Face 团队发布开源数据集 huggingface/recall-eval，用于衡量记忆工具能否在真实编码智能体会话记录中找回答案。作者指出 LongMemEval 基于聊天历史，不适合以工具调用和工具结果为主的编码会话，因此自建基准：含 676 个问题、六组英文/中文/葡萄牙语会话，附 Parquet 会话轨迹、消息级标准答案、零依赖评分脚本 score.py 和基线记忆工具 baseline.py。作者用 BM25 与交叉编码器重排做基线，并展示自家 funes 1.14.0 的得分，同时说明 funes 曾在该数据集上调优。",
+        "keyPoints": [
+          "数据集含 676 个问题、六组会话，覆盖英文、中文和葡萄牙语，其中四组来自真实编码智能体轨迹。",
+          "问题措辞刻意不含答案，且与含答案消息不共享连续四词（中文六字），答案常在后文复述。",
+          "评分以 found@8 为主，并同时报告 hit@1、hit@5、MRR 和回复字符中位数，防止靠堆上下文刷分。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "97b84f254ff4d50b",
+      "section": "news",
+      "category": "工具动态",
+      "title": "在符合条件的编程智能体中试用 Google AI Ultra 套餐",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "date": "2026-12-10",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T22:30:00+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Try your Google AI Ultra plan in eligible coding agents",
+      "titleZh": "在符合条件的编程智能体中试用 Google AI Ultra 套餐",
+      "summary": "谷歌宣布启动一项为期约30天的试点：Google AI Ultra 个人订阅用户可将自己的套餐连接到 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等第三方编程智能体，直接调用 Gemini 4 系列模型，并获得独立于 Antigravity、Gemini 应用和 AI Studio 的每月额度。",
+      "details": {
+        "overview": "谷歌宣布启动一项为期约30天的试点：Google AI Ultra 个人订阅用户可将自己的套餐连接到 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等第三方编程智能体，直接调用 Gemini 4 系列模型，并获得独立于 Antigravity、Gemini 应用和 AI Studio 的每月额度。连接仅授予推理权限，不涉及 Gmail、Drive 等数据。该试点面向支持地区的个人账户，家庭共享成员及 Workspace 等账户暂不符合条件。",
+        "keyPoints": [
+          "试点覆盖 Amp、OpenCode、Pi 等七款第三方编程智能体，持续至2027年1月9日。",
+          "Ultra 用户获得独立月度额度，不影响 Antigravity 等现有使用上限。",
+          "连接仅授予推理权限，不开放 Gmail、Drive、云账单或 API 密钥。",
+          "支持地区个人@gmail.com Ultra订阅者及家庭计划管理者可参加；共享家庭成员、AI Pro/Plus与Workspace等不适用。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "1b9a0ac19df38a91",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "我们正与政策制定者共同设计一款AI研究助手",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "date": "2026-12-10",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "recommendedOn": "2026-12-10",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "We’re co-designing an AI research assistant for policymakers.",
+      "titleZh": "我们正与政策制定者共同设计一款AI研究助手",
+      "summary": "谷歌研究院宣布与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计面向政策制定者的早期AI研究助手Policy Compass。",
+      "details": {
+        "overview": "谷歌研究院宣布与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计面向政策制定者的早期AI研究助手Policy Compass。双方在比勒陀利亚启动为期两年的研究合作与生活实验室，与总统府官员围绕真实政策案例开展工作，探索如何用真实公共数据检验政策草案并评估其潜在经济影响，以及用Google Earth AI地理空间模型捕捉传统政府数据可能遗漏的非正规经济活动。项目强调仅用公共数据、来源可追溯、决策权归人。",
+        "keyPoints": [
+          "与南非总统府和斯泰伦博斯大学政策创新实验室合作，共同设计Policy Compass。",
+          "在比勒陀利亚设生活实验室，用真实政策案例测试草案并评估经济影响。",
+          "内置护栏：仅用公共数据、来源可追溯，决策权始终归人。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8d3e4791c439e782",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:18:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "0326ef3858566ec9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.2 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T11:59:20Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f7179d7389fc8094",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T20:14:09Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "9b54f992be5d3768",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.45 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.45 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.45 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.45 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:08:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "02c03c93afd91233",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.10.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.10.1 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.10.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.10.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T20:29:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "7471a1bd513cd1c5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0 正式版发布",
+      "summary": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+      "details": {
+        "overview": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+        "keyPoints": [
+          "codex exec --cloud可从脚本运行云任务、恢复已有云聊天及以JSON流输出；旧codex cloud与codex apply移除。",
+          "/diff从子目录也展示全工作区已暂存、未暂存及未追踪变更；tui.max_conversation_width限制宽终端聊天及输入框宽度。",
+          "支持Unicode快捷键、自定义提供商速率限制状态；Agent Plugins可在plugin.json声明hooks并沿用审批流程。",
+          "修复WSL图片粘贴、非ASCII键盘中断及--add-dir保留；--approve-for-me不再带入/new或/resume后续聊天。",
+          "-c及--config被弃用且限旧配置键，其他设置使用专门旗标或config.toml。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:53:45Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；兼容性变更见详情。",
+      "interest": []
+    },
+    {
+      "id": "846d3d6b82f5d329",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Health 可连接检验结果并查找就医预约",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-lab-appointments-20261209",
+      "date": "2026-12-09",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Health 可连接检验结果并查找就医预约",
+      "summary": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+      "details": {
+        "overview": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+        "keyPoints": [
+          "医生预约通过Zocdoc、检验通过Labcorp和Quest网站链接完成，不是ChatGPT直接代为完成预约。",
+          "正向美国Free、Go、Plus与Pro用户逐步推出，其他地区与套餐不可据此推定可用。"
+        ]
+      },
+      "status": "美国所列套餐逐步推出。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

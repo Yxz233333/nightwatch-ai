@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T00:09:54.562Z",
+  "syncedAt": "2026-12-10T00:07:15.726Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5736,11 +5736,33 @@
       "details": {
         "overview": "Real Estate Agent帮助住宅经纪人准备房源营销材料、比较房产、整理交易截止时间及起草客户跟进。",
         "keyPoints": [
-          "网页和桌面可用，支持Plus、Pro及Business Standard和Premium。",
+          "网页和桌面可用；本次核查官方已列Free、Go、Plus、Pro及Business Standard和Premium。",
           "部分流程需单独连接应用，或取决于账号拥有的工具；可在Plugins或Real Estate collection寻找。"
         ]
       },
       "status": "已提供；限所列平台套餐，工作流依连接与工具而异。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "846d3d6b82f5d329",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Health 可连接检验结果并查找就医预约",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-lab-appointments-20261209",
+      "date": "2026-12-09",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Health 可连接检验结果并查找就医预约",
+      "summary": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+      "details": {
+        "overview": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+        "keyPoints": [
+          "医生预约通过Zocdoc、检验通过Labcorp和Quest网站链接完成，不是ChatGPT直接代为完成预约。",
+          "正向美国Free、Go、Plus与Pro用户逐步推出，其他地区与套餐不可据此推定可用。"
+        ]
+      },
+      "status": "美国所列套餐逐步推出。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

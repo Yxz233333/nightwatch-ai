@@ -1,0 +1,27 @@
+{
+  "id": "b651fe20d824ffac",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在联想ThinkStation PGX（NVIDIA GB10）上24小时能用小语言模型构建什么",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T19:14:53+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "titleZh": "在联想ThinkStation PGX（NVIDIA GB10）上24小时能用小语言模型构建什么",
+  "summary": "Dharma-AI展示在11月28至29日黑客松用GB10、128GB统一内存PGX构建的网关原型。",
+  "details": {
+    "overview": "Dharma-AI展示在11月28至29日黑客松用GB10、128GB统一内存PGX构建的网关原型。不可匿名化请求留本地，可匿名化经占位符替换后可外发，不敏感请求直接外发，不等于所有企业数据绝不出本地。",
+    "keyPoints": [
+      "训练2B匿名化与600M决策模型；量化NVFP4的是DharmaOCR V2和匿名化模型，后者实际服务时未量化，不能说决策模型也采用NVFP4。",
+      "同时服务四个模型，两个持续学习循环夜间更新已训练模型四次；组件不可用时失败关闭，不静默回退云端。",
+      "作者报告决策模型合成测试98.5%、真实流量68.0%，一夜学习后87.6%；仍需真实数据重训，不视为生产安全保证。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

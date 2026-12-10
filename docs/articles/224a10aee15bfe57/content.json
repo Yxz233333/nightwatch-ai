@@ -1,0 +1,28 @@
+{
+  "id": "224a10aee15bfe57",
+  "section": "news",
+  "category": "工具动态",
+  "title": "马自达与OpenAI如何借助Astra重新思考汽车设计",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "date": "2026-12-10",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T16:00:00+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "titleZh": "马自达与OpenAI如何借助Astra重新思考汽车设计",
+  "summary": "OpenAI介绍其与马自达在汽车工程上的合作：Forward Deployed Engineers与马自达的空气动力学和碰撞安全团队协作，让Astra在Codex中调用既有设计规范，自主完成几何修改、网格划分与仿真迭代。",
+  "details": {
+    "overview": "OpenAI介绍其与马自达在汽车工程上的合作：Forward Deployed Engineers与马自达的空气动力学和碰撞安全团队协作，让Astra在Codex中调用既有设计规范，自主完成几何修改、网格划分与仿真迭代。稿件称，在碰撞罐算例中，Astra找到的造型在仿真中吸能接近矩形坯料的两倍、重量更轻且峰值力相同；在前脸面板算例中，局部总压亏损降低12.8%。文章还描述了多智能体团队优化整车风阻、用代理模型加速搜索，以及把仿真优化任务转为训练任务。",
+    "keyPoints": [
+      "Astra在西门子NX中改形、用HyperMesh划网格并跑碰撞仿真，据称吸能近两倍且峰值力不变。",
+      "前脸面板局部总压亏损降12.8%，但整车高保真仿真显示总阻力反而上升。",
+      "四组各四智能体协作优化CX-5，OpenFOAM估算阻力较基线低9.3%。",
+      "9.3%是候选设计较基线的OpenFOAM仿真估算，不是量产整车实测减阻；局部改良也可能使整车总阻力上升。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

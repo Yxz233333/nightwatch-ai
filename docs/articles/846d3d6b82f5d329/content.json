@@ -1,0 +1,22 @@
+{
+  "id": "846d3d6b82f5d329",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT Health 可连接检验结果并查找就医预约",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-lab-appointments-20261209",
+  "date": "2026-12-09",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Health 可连接检验结果并查找就医预约",
+  "summary": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+  "details": {
+    "overview": "ChatGPT Health可连接Labcorp与Quest Diagnostics检验结果，用于比较变化及准备就医问题；同时支持寻找医生和检验预约。",
+    "keyPoints": [
+      "医生预约通过Zocdoc、检验通过Labcorp和Quest网站链接完成，不是ChatGPT直接代为完成预约。",
+      "正向美国Free、Go、Plus与Pro用户逐步推出，其他地区与套餐不可据此推定可用。"
+    ]
+  },
+  "status": "美国所列套餐逐步推出。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

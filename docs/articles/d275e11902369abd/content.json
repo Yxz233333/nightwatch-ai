@@ -1,0 +1,27 @@
+{
+  "id": "d275e11902369abd",
+  "section": "news",
+  "category": "工具动态",
+  "title": "会醒来的智能体：CUGA 如何监听、行动并回报结果",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T17:04:49+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "titleZh": "会醒来的智能体：CUGA 如何监听、行动并回报结果",
+  "summary": "IBM Research介绍CUGA的Events与Channels：以定时、推送或轮询唤醒，并在原聊天渠道报告。",
+  "details": {
+    "overview": "IBM Research介绍CUGA的Events与Channels：以定时、推送或轮询唤醒，并在原聊天渠道报告。GitHub Watcher是只读监控示例，企业使用需另配置组织身份与密钥管理。",
+    "keyPoints": [
+      "Events三类为CRON定时、PUSH webhook及POLL工具轮询；42个内置触发器属于PUSH，不是额外一类。",
+      "示例每日09:00日报、约30分钟轮询；webhook推送约一分钟，不表示所有PR变化都即时推送。",
+      "Channels支持多种聊天渠道；示例子智能体使用watsonx.ai上的gpt-oss-120b。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T00:09:54.562Z",
+  "syncedAt": "2026-12-10T00:07:15.726Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -33796,6 +33796,147 @@
       "publishedAt": "2026-12-08T23:48:24Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "8d3e4791c439e782",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:18:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "0326ef3858566ec9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.2 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T11:59:20Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "f7179d7389fc8094",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.3 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T20:14:09Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "9b54f992be5d3768",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.45 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.45 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.45 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.45 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:08:10Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "02c03c93afd91233",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0-alpha.10.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0-alpha.10.1 测试版发布",
+      "summary": "Codex CLI 0.176.0-alpha.10.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.176.0-alpha.10.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-09T20:29:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。",
+      "interest": []
+    },
+    {
+      "id": "7471a1bd513cd1c5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.175.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "date": "2026-12-09",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.175.0 正式版发布",
+      "summary": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+      "details": {
+        "overview": "Codex CLI 0.175.0正式版增强脚本化Cloud任务、全工作区差异、快捷键与插件钩子，并移除旧云命令。",
+        "keyPoints": [
+          "codex exec --cloud可从脚本运行云任务、恢复已有云聊天及以JSON流输出；旧codex cloud与codex apply移除。",
+          "/diff从子目录也展示全工作区已暂存、未暂存及未追踪变更；tui.max_conversation_width限制宽终端聊天及输入框宽度。",
+          "支持Unicode快捷键、自定义提供商速率限制状态；Agent Plugins可在plugin.json声明hooks并沿用审批流程。",
+          "修复WSL图片粘贴、非ASCII键盘中断及--add-dir保留；--approve-for-me不再带入/new或/resume后续聊天。",
+          "-c及--config被弃用且限旧配置键，其他设置使用专门旗标或config.toml。"
+        ]
+      },
+      "publishedAt": "2026-12-09T01:53:45Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；兼容性变更见详情。",
       "interest": []
     }
   ]

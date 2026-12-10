@@ -1,0 +1,25 @@
+{
+  "id": "0d2f69b432bec9f0",
+  "section": "news",
+  "category": "工具动态",
+  "title": "你的智能体记忆能找到答案吗？recall-eval 简介",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "date": "2026-12-09",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "titleZh": "你的智能体记忆能找到答案吗？recall-eval 简介",
+  "summary": "Hugging Face 团队发布开源数据集 huggingface/recall-eval，用于衡量记忆工具能否在真实编码智能体会话记录中找回答案。",
+  "details": {
+    "overview": "Hugging Face 团队发布开源数据集 huggingface/recall-eval，用于衡量记忆工具能否在真实编码智能体会话记录中找回答案。作者指出 LongMemEval 基于聊天历史，不适合以工具调用和工具结果为主的编码会话，因此自建基准：含 676 个问题、六组英文/中文/葡萄牙语会话，附 Parquet 会话轨迹、消息级标准答案、零依赖评分脚本 score.py 和基线记忆工具 baseline.py。作者用 BM25 与交叉编码器重排做基线，并展示自家 funes 1.14.0 的得分，同时说明 funes 曾在该数据集上调优。",
+    "keyPoints": [
+      "数据集含 676 个问题、六组会话，覆盖英文、中文和葡萄牙语，其中四组来自真实编码智能体轨迹。",
+      "问题措辞刻意不含答案，且与含答案消息不共享连续四词（中文六字），答案常在后文复述。",
+      "评分以 found@8 为主，并同时报告 hit@1、hit@5、MRR 和回复字符中位数，防止靠堆上下文刷分。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

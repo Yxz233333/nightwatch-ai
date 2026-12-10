@@ -1,0 +1,27 @@
+{
+  "id": "1b9a0ac19df38a91",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "我们正与政策制定者共同设计一款AI研究助手",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "date": "2026-12-10",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-09T17:00:00+00:00",
+  "recommendedOn": "2026-12-10",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "We’re co-designing an AI research assistant for policymakers.",
+  "titleZh": "我们正与政策制定者共同设计一款AI研究助手",
+  "summary": "谷歌研究院宣布与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计面向政策制定者的早期AI研究助手Policy Compass。",
+  "details": {
+    "overview": "谷歌研究院宣布与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计面向政策制定者的早期AI研究助手Policy Compass。双方在比勒陀利亚启动为期两年的研究合作与生活实验室，与总统府官员围绕真实政策案例开展工作，探索如何用真实公共数据检验政策草案并评估其潜在经济影响，以及用Google Earth AI地理空间模型捕捉传统政府数据可能遗漏的非正规经济活动。项目强调仅用公共数据、来源可追溯、决策权归人。",
+    "keyPoints": [
+      "与南非总统府和斯泰伦博斯大学政策创新实验室合作，共同设计Policy Compass。",
+      "在比勒陀利亚设生活实验室，用真实政策案例测试草案并评估经济影响。",
+      "内置护栏：仅用公共数据、来源可追溯，决策权始终归人。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
