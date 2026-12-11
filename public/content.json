@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T08:07:06+08:00",
+  "updatedAt": "2026-12-11T08:07:58+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-10",
+    "requestedThrough": "2026-12-11",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1311,
+      "Codex GitHub Releases": 1319,
       "NVIDIA 官方博客": 391,
       "Anthropic 官方新闻与研究": 256,
       "MiniMax 官方博客": 2,
@@ -62,7 +62,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 16,
+      "Google DeepMind 官方博客": 18,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 4,
       "ChatGPT Learn 官方变更日志": 11,
@@ -74,22 +74,22 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 25,
+      "Google 官方博客": 29,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 30,
-      "Hugging Face 原作者博客": 29,
+      "OpenAI 官方发布": 34,
+      "Hugging Face 原作者博客": 35,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4466,
+    "total": 4490,
     "byMonth": {
       "2026-12": {
-        "news": 70,
-        "codex": 90,
+        "news": 86,
+        "codex": 98,
         "chatgpt": 11,
         "papers": 6
       },
@@ -174,19 +174,19 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-10T08:07:06+08:00",
+    "lastCheckedAt": "2026-12-11T08:07:58+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-10T08:07:06+08:00",
-      "addedArticles": 15,
-      "recommendationsAdded": 7,
+      "checkedAt": "2026-12-11T08:07:58+08:00",
+      "addedArticles": 24,
+      "recommendationsAdded": 13,
       "checks": [
         {
           "source": "ChatGPT / Learn / Codex",
-          "result": "新增美国检验结果连接及预约查找，保留外站预约与逐步推出条件。同步既有房地产插件新增Free/Go资格，保留旧ID日期。CLI新增0.175正式版及5个已发布alpha，正文无详情不猜测功能。"
+          "result": "ChatGPT最新12月9日及Learn0.175均已归档；新增CLI0.176正式版和7个实际发布alpha。0.177正式版与179alpha1仅标签无正文暂缓。"
         },
         {
-          "source": "OpenAI / Google / HF",
-          "result": "新增8篇一手内容；核对汽车仿真与整车差异、资源消耗中位数及均值、PGX量化对象、CUGA事件层级、Ultra试点条件与政策研究原型状态。"
+          "source": "OpenAI / DeepMind / HF / Google",
+          "result": "新增16篇原始资料；审校分子重建指标、激酶中位排名、语音15分钟说话人限制、Phonon非商用许可、Color分辨率及Olmo未来发布状态。没有把普通模型更新全部标成重大突破。"
         },
         {
           "source": "OpenAI math",
@@ -194,7 +194,7 @@
         },
         {
           "source": "Anthropic / Microsoft Research",
-          "result": "索引核查及跨站去重；Research最新仍11月30日研究。"
+          "result": "刷新索引并去重已收录声明；Research首页最新仍11月30日。"
         }
       ],
       "partialSources": [
@@ -207,14 +207,14 @@
           "result": "无可读正文。"
         },
         {
-          "url": "https://api-docs.deepseek.com/news",
-          "result": "访问失败。"
+          "url": "https://www.minimax.io/news",
+          "result": "仅导航页脚，无可读日期列表。"
         }
       ],
       "limitations": [
         "保留2025-09-01起历史与稳定ID，不宣称全网穷尽。",
-        "按实际发布时间进行24小时推荐，历史消息不补位。",
-        "部分中文厂商与Meta分页覆盖仍不完整。"
+        "24小时推荐按真实精确发布时刻；历史与未来模型可用日期不冒充今日发布。",
+        "中文厂商部分动态页及Meta分页仍不完整。"
       ]
     }
   },
@@ -104532,6 +104532,595 @@
       },
       "status": "美国所列套餐逐步推出。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "d3a2e8186b506d78",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "投资旧金山",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T15:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Investing in San Francisco",
+      "titleZh": "投资旧金山",
+      "summary": "OpenAI发布公告称，将以最高1亿美元贷款支持旧金山的住房建设，配合由Housing Accelerator Fund牵头、市政府支持的SF Housing Catalyst Fund计划，为已获审批但因建筑与融资成本高而停滞的项目提供低成本融资，覆盖可负担、混合收入和市场价住房。",
+      "details": {
+        "overview": "OpenAI发布公告称，将以最高1亿美元贷款支持旧金山的住房建设，配合由Housing Accelerator Fund牵头、市政府支持的SF Housing Catalyst Fund计划，为已获审批但因建筑与融资成本高而停滞的项目提供低成本融资，覆盖可负担、混合收入和市场价住房。首笔计划投资为3000万美元，用于Mercy Housing California在金银岛建设面向老年人的可负担住房。公告还提到此前对旧金山Prop C和加州Prop 1的支持，以及与市政机构和社区伙伴开展的小企业AI培训、老年人AI教育等合作。",
+        "keyPoints": [
+          "承诺最高1亿美元贷款，支持旧金山住房项目开工建设",
+          "首笔计划投资3000万美元，用于金银岛老年人可负担住房",
+          "资金面向已获批但因高成本停滞的可负担、混合收入和市场价项目"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "91b432e53ae9cc44",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "致敬人权捍卫者",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Honoring human rights defenders",
+      "titleZh": "致敬人权捍卫者",
+      "summary": "OpenAI在国际人权日发布文章，介绍其为使用AI的人权捍卫者提供的资源与保障。",
+      "details": {
+        "overview": "OpenAI在国际人权日发布文章，介绍其为使用AI的人权捍卫者提供的资源与保障。文章以Justicia Lab开发Reclamo AI帮助移民工人理解工资盗窃为例，说明AI可协助翻译、梳理证据和发现线索。OpenAI同时列出账户安全、高级账户安全、锁定模式、数据控制与临时聊天等工具，并称正与各地区捍卫者举行圆桌会议，收集反馈以改进安全实践与产品。",
+        "keyPoints": [
+          "OpenAI称正与各地区人权捍卫者举行圆桌会议，收集其对AI风险与需求的反馈。",
+          "文章列举账户安全、锁定模式、数据控制与临时聊天等资源，说明其保护范围与局限。",
+          "OpenAI称6月封禁了疑似源自中国、用于骚扰异见人士的账户。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "09e730942aad4fb6",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "澳大利亚用户补充隐私说明",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Additional privacy information for Australian users",
+      "titleZh": "澳大利亚用户补充隐私说明",
+      "summary": "OpenAI发布面向澳大利亚用户的补充隐私说明，生效日期为2026年12月10日，称依据澳大利亚隐私法提升个人信息管理透明度。",
+      "details": {
+        "overview": "OpenAI发布面向澳大利亚用户的补充隐私说明，生效日期为2026年12月10日，称依据澳大利亚隐私法提升个人信息管理透明度。说明指出，其计算机程序可能使用用户个人信息协助管理账户关系，包括判断是否采取执法措施、是否标记潜在有害活动以供审查或转交执法机构、是否适用适龄保护，以及决定模型与功能访问、使用限额和退款权益；也可能用于个性化服务，如定制回复与广告。涉及信息包括账户与设置（含推断年龄）、登录与位置、设备及IP等使用数据、身份验证信息、提示词与上传文件、对话历史、保存记忆与自定义指令，以及支付交易信息。",
+        "keyPoints": [
+          "说明列出可能用于账户执法判断、有害活动标记与转交当局的信息用途。",
+          "个人信息还用于适龄保护、功能访问与限额、退款权益及个性化回复和广告。",
+          "涉及数据含推断年龄、提示词、对话历史、保存记忆与支付交易信息。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "e0dad1056dac06f3",
+      "section": "news",
+      "category": "模型动态",
+      "title": "用AI重建分子结构",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Reconstructing molecular structures with AI",
+      "titleZh": "用AI重建分子结构",
+      "summary": "OpenAI与Ligo Biosciences介绍100任务CryoAnalysisBench及GPT-6.2 Astra的冷冻电镜实验。",
+      "details": {
+        "overview": "OpenAI与Ligo Biosciences介绍100任务CryoAnalysisBench及GPT-6.2 Astra的冷冻电镜实验。作者报告部分较易复合物接近专家结果；可靠性和早期决策仍有局限，不视为已普遍替代专业结构分析。",
+        "keyPoints": [
+          "缺少RELION等专用包时，Astra自行编写运动校正、分类和重建软件；还展示无Coot建模工具的原子模型构建，不把全部步骤都归为自行编程。",
+          "作者称超过80%所测复合物的骨架Cα lDDT至少0.85；结论限本研究样本和指标。",
+          "部分标准样本校正半图分辨率与已存分辨率相差0.1 Å以内，不是原子坐标误差0.1 Å。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3b65c5699ce1fc3b",
+      "section": "news",
+      "category": "模型动态",
+      "title": "面向真实场景音频的精准、稳健转写",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-11",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T17:06:40+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Accurate, robust transcription for real-world audio",
+      "titleZh": "面向真实场景音频的精准、稳健转写",
+      "summary": "Google发布Gemini Transcribe Live 1实时流式与Transcribe 1批量转写，入口可用性依产品逐项区分。",
+      "details": {
+        "overview": "Google发布Gemini Transcribe Live 1实时流式与Transcribe 1批量转写，入口可用性依产品逐项区分。",
+        "keyPoints": [
+          "Live 1支持88种语言，针对8kHz电话、噪声及短口语回复优化。",
+          "Transcribe 1最长8小时音频并提供词级时间戳；区分最多8位说话人仅限15分钟以内录音。",
+          "两款支持最多1000个自定义术语；YouTube自动字幕称当日可用，Chrome与Antigravity仍在逐步推出。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "f7b60ba19f252768",
+      "section": "news",
+      "category": "模型动态",
+      "title": "AlphaFold Kinome：绘制细胞内部信号连接图",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T13:59:25+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "titleZh": "AlphaFold Kinome：绘制细胞内部信号连接图",
+      "summary": "Google基于AlphaFold 3介绍激酶—靶蛋白磷酸化预测模型AlphaFold Kinome。",
+      "details": {
+        "overview": "Google基于AlphaFold 3介绍激酶—靶蛋白磷酸化预测模型AlphaFold Kinome。六物种逾1.5亿条预计算预测免费提供非商业研究，预测不是全部位点已实验确认。",
+        "keyPoints": [
+          "联合建模激酶、全长靶蛋白及辅因子，给出候选排序和置信评分。",
+          "在人类所测位点，已知激酶中位排名在前12，对照湿实验肽筛为前33；不是平均排名。",
+          "裂殖酵母零样本结果接近ground truth的表述限可信位点；合作活细胞实验支持部分新靶点，不能外推全部预测。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "64d4903b61a17c5d",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Nemotron 模型背后的开放数据",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-11",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T19:15:09+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The Open Data Behind Nemotron Models",
+      "titleZh": "Nemotron 模型背后的开放数据",
+      "summary": "英伟达发布文章，介绍 Nemotron 3 与 3.5 系列模型所用训练数据的构建方式与公开情况。",
+      "details": {
+        "overview": "英伟达发布文章，介绍 Nemotron 3 与 3.5 系列模型所用训练数据的构建方式与公开情况。文中称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均得 83 分；Mozilla 2026 年 9 月报告审查 16 个开放模型发布，称 Nemotron 是唯一公开部分训练数据的模型家族。文章说明预训练与后训练数据的来源、合成数据生成与校验流程，并称相关 72 个数据集已在 Hugging Face 公开。",
+        "keyPoints": [
+          "文章称 Nemotron 3 Nano 与 3 Super 预训练约 25 万亿 token，3 Ultra 约 20 万亿 token。",
+          "公开数据含 Nemotron-CC 网页文本、代码、数学及后训练 SFT 与 RL 提示集。",
+          "合成数据经结构检查、自动验证与定向过滤，生成模型在数据集卡中标注。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "6ddd273a0e77a51f",
+      "section": "news",
+      "category": "模型动态",
+      "title": "用 Google Cloud TPU 训练下一代 Olmo",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "预训练研究进展；目标2027年初发布，尚非模型正式发布。",
+      "publishedAt": "2026-12-10T15:05:52+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Training the next Olmo with Google Cloud TPUs",
+      "titleZh": "用 Google Cloud TPU 训练下一代 Olmo",
+      "summary": "Ai2 与 Google Cloud 合作，在 3072 块 Cloud TPU v4 组成的单一切片上预训练下一代 Olmo。",
+      "details": {
+        "overview": "Ai2 与 Google Cloud 合作，在 3072 块 Cloud TPU v4 组成的单一切片上预训练下一代 Olmo。该模型采用混合专家架构，总参数 726 亿、每 token 激活 41 亿，用 17.8 天在 14 万亿 token 上完成预训练。作者称初步评测中其表现与 Olmo 3 32B 相当或更好，而训练算力约少 70%。文章还介绍了 PyTorch 与 MaxText 两套框架损失曲线对齐、混合注意力与 EMO 专家路由调整等经验，目标 2027 年初发布。",
+        "keyPoints": [
+          "模型为混合专家架构，总参数 726 亿，每 token 仅激活 41 亿参数。",
+          "预训练用 3072 块 TPU v4，14 万亿 token，耗时 17.8 天。",
+          "作者称初步评测与 Olmo 3 32B 相当或更优，训练算力约少 70%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "7ad0863f73a7a17f",
+      "section": "news",
+      "category": "模型动态",
+      "title": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T09:18:08+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "titleZh": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
+      "summary": "Tether AI Research发布开源语音识别系列第二代TranscribePsy2，含两个模型：627M参数的TranscribePsy2-0.6B覆盖25种欧洲语言，254M参数的TranscribePsy2-250M-EU-sub覆盖8种语言。",
+      "details": {
+        "overview": "Tether AI Research发布开源语音识别系列第二代TranscribePsy2，含两个模型：627M参数的TranscribePsy2-0.6B覆盖25种欧洲语言，254M参数的TranscribePsy2-250M-EU-sub覆盖8种语言。作者声称0.6B版在Open ASR Leaderboard全部25个测试集上优于NVIDIA Parakeet-TDT-0.6B-v3，英语错误率低19%；250M版较第一代同尺寸英语错误率低27%。两模型以GGUF形式在手机、笔记本和工作站运行，也可经NeMo或TensorRT在GPU上推理，权重以Apache 2.0开放，面向研究与教育。",
+        "keyPoints": [
+          "0.6B版覆盖25种欧洲语言，作者称在Open ASR Leaderboard全部25个测试集上优于Parakeet-TDT-0.6B-v3。",
+          "250M版覆盖8种语言，同尺寸下较第一代英语错误率低27%、多语言低25%。",
+          "提供GGUF（16位至4位）与PyTorch/TensorRT版本，可在手机、笔记本和GPU上运行。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "d265e1f7be431f1e",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Phonon TTS 现已支持 15 种语言",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Phonon TTS now speaks 15 languages",
+      "titleZh": "Phonon TTS 现已支持 15 种语言",
+      "summary": "Phonon 是今年 10 月发布的可在本地设备运行的小型文本转语音模型，作者称其在 Hugging Face 下载量已超过一百万。",
+      "details": {
+        "overview": "Phonon 是今年 10 月发布的可在本地设备运行的小型文本转语音模型，作者称其在 Hugging Face 下载量已超过一百万。此次新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语十种语言，加上原有的英语、法语、德语、西班牙语和葡萄牙语共 15 种。作者表示，在盲测中母语听者更偏好 Phonon 而非所对比的开源端侧模型；每个语种模型约 40M 参数，可在手机、笔记本或浏览器 CPU 上离线运行，并以 CC BY-NC 4.0 许可发布，供研究和非商业使用。",
+        "keyPoints": [
+          "新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语十种语言。",
+          "作者自然度盲测中，十种语言的九种Phonon获78%至97%偏好票，挪威语61%；仅限所测模型和听者条件。",
+          "每个语种模型约 40M 参数，可在 CPU 上离线运行，采用 CC BY-NC 4.0 许可。 免费范围为研究与非商业使用，不暗示可免费商用。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "6d6132775956e48b",
+      "section": "news",
+      "category": "工具动态",
+      "title": "用开放模型加速 Color 的 beta 开发",
+      "url": "https://huggingface.co/blog/color-speech",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Accelerating Color’s beta development with open models",
+      "titleZh": "用开放模型加速 Color 的 beta 开发",
+      "summary": "Color介绍Beta语音管线调整，保留LiveKit管理房间、工具和打断；端点改为Pipecat Smart Turn v3.2。",
+      "details": {
+        "overview": "Color介绍Beta语音管线调整，保留LiveKit管理房间、工具和打断；端点改为Pipecat Smart Turn v3.2。新方案改用HF S2S Qwen speech client并保持原版vLLM-Omni镜像，并非首次使用vLLM-Omni。",
+        "keyPoints": [
+          "作者配对实验端点等待中位数92ms至36ms，过早打断仍在继续说话的比例33%至25%，限其测试。",
+          "语音输入路径启动时间由 1.63 秒降至 178 毫秒，处理一分钟音频的 CPU 时间由 6.33 秒降至 3.45 秒。",
+          "口型同步改为每 200 毫秒音频执行一次 GPU 推理，作者称完整对齐回复的中位交付时间由 23 秒降至 7.6 秒。 每次GPU处理五帧，仍保持40ms分辨率，不是改成200ms分辨率。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "62f6f41b9ad02175",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "为欧盟AI办公室有害操纵评估提供开放、标准化报告",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "date": "2026-12-10",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "titleZh": "为欧盟AI办公室有害操纵评估提供开放、标准化报告",
+      "summary": "该文介绍欧盟委员会于2026年12月9日发布的《评估AI模型的有害操纵》报告，由欧洲AI办公室委托多家评估机构完成。",
+      "details": {
+        "overview": "该文介绍欧盟委员会于2026年12月9日发布的《评估AI模型的有害操纵》报告，由欧洲AI办公室委托多家评估机构完成。作者团队将报告首批16项评估的运行细节以Every Eval Ever模式公开，并发布在Evaluation Cards上，供研究者查看评估设置与结果。文章以MASK、Pressure Reveals Character等基准为例，说明公开运行级记录有助于审计评分、区分模型回答与API安全过滤的影响，并呼吁社区按统一格式共享评估运行。",
+        "keyPoints": [
+          "完整报告19个基准、十类场景；公开Evaluation Cards集合为首批16个Inspect AI基准，并非19个全都公开。",
+          "作者以MASK为例展示运行级记录可揭示模型在压力下自相矛盾的具体样本。",
+          "文章指出API内容过滤是否计为失败会改变模型排名，强调公开设置的必要性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "ec9304bfe600aaa9",
+      "section": "news",
+      "category": "工具动态",
+      "title": "SynthID Detector 新更新",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-11",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "New updates to SynthID Detector",
+      "titleZh": "SynthID Detector 新更新",
+      "summary": "谷歌发布 SynthID Detector 更新：上传图片、视频和音频时，除检测谷歌及合作伙伴（含 OpenAI、NVIDIA、Kakao、Apple 及新伙伴 HeyGen）的不可感知 SynthID 水印外，还会一并检查 C2PA Content Credentials，让用户在一处获得更多背景信息。",
+      "details": {
+        "overview": "谷歌发布 SynthID Detector 更新：上传图片、视频和音频时，除检测谷歌及合作伙伴（含 OpenAI、NVIDIA、Kakao、Apple 及新伙伴 HeyGen）的不可感知 SynthID 水印外，还会一并检查 C2PA Content Credentials，让用户在一处获得更多背景信息。同时，Google Cloud 将面向图像的 Verify AI API 正式开放，把 C2PA Content Credentials 与更广泛的 AI 图像检测整合进单一 API。",
+        "keyPoints": [
+          "SynthID Detector 现可对上传的图片、视频和音频同时检查 C2PA Content Credentials 与 SynthID 水印。",
+          "水印来源涵盖谷歌及 OpenAI、NVIDIA、Kakao、Apple、HeyGen 等合作伙伴。",
+          "Google Cloud 的 Verify AI API 面向图像正式开放，整合 C2PA 与 AI 图像检测。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "43aae1aa20536c22",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Playground 正在扩展到全球更多国家和语言",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "date": "2026-12-11",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Playground is expanding to more countries and languages around the world.",
+      "titleZh": "Playground 正在扩展到全球更多国家和语言",
+      "summary": "谷歌宣布，其无需编写代码即可创建游戏的工具 Playground 自今年10月在美国上线后，将扩展至印度、加拿大、阿根廷、智利、瑞士、南非等30多个新国家，并支持40多种语言。",
+      "details": {
+        "overview": "谷歌宣布，其无需编写代码即可创建游戏的工具 Playground 自今年10月在美国上线后，将扩展至印度、加拿大、阿根廷、智利、瑞士、南非等30多个新国家，并支持40多种语言。用户只需描述想法即可构建游戏，可通过链接分享、参与排行榜竞争或发布到全球社区；由于完全基于浏览器，移动端和桌面端均可游玩与创作。",
+        "keyPoints": [
+          "Playground 新增30多个国家支持，覆盖印度、加拿大、阿根廷、智利、瑞士、南非等。",
+          "新增支持40多种语言，用户可通过自然语言描述创建游戏。",
+          "产品完全基于浏览器，支持移动端与桌面端游玩和创作。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "4b370a6a419f1370",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Search Live 为语音对话新增可视化回复",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "date": "2026-12-11",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Search Live adds new visual responses for your voice conversations.",
+      "titleZh": "Search Live 为语音对话新增可视化回复",
+      "summary": "谷歌搜索产品经理 Tejas Mehta 在博文中介绍，Search Live 借助新的 Gemini 4 Live 模型，在语音对话的同时于屏幕呈现可快速浏览的可视化回复。",
+      "details": {
+        "overview": "谷歌搜索产品经理 Tejas Mehta 在博文中介绍，Search Live 借助新的 Gemini 4 Live 模型，在语音对话的同时于屏幕呈现可快速浏览的可视化回复。用户在 Google 应用（Android 与 iOS）点击 Live 图标并开启视频后提问，屏幕会实时显示与问题相关的关键细节和网页链接，例如分步说明、对比信息或本地商店列表，且不打断语音交流。博文称该更新已在全球上线，可视化回复覆盖所有受支持的 AI Mode 地区与语言。",
+        "keyPoints": [
+          "Search Live 由 Gemini 4 Live 模型驱动，在语音对话中同步给出屏幕可视化回复。",
+          "用户点击 Google 应用 Live 图标并开启视频即可提问，屏幕实时显示关键细节与网页链接。",
+          "博文称更新已全球上线，覆盖所有受支持的 AI Mode 地区与语言。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "8f91d0df72e62a68",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "我们与美国农业局联合会合作支持美国农民",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "date": "2026-12-11",
+      "source": "Google 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "recommendedOn": "2026-12-11",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Our work with the Farm Bureau to support U.S. farmers",
+      "titleZh": "我们与美国农业局联合会合作支持美国农民",
+      "summary": "该公告介绍谷歌与美国农业局联合会（AFBF）达成的多年合作，围绕四项举措展开：赞助2027年AFBF农业创新挑战赛；为决赛入围的乡村农业科技初创企业提供资金、工程指导和每家最高20万美元的Google Cloud额度；向AFBF员工及会员家庭免费开放Google AI专业证书课程；并设立内部资源收集各州县级农业局对谷歌本地运营与技术的反馈。",
+      "details": {
+        "overview": "该公告介绍谷歌与美国农业局联合会（AFBF）达成的多年合作，围绕四项举措展开：赞助2027年AFBF农业创新挑战赛；为决赛入围的乡村农业科技初创企业提供资金、工程指导和每家最高20万美元的Google Cloud额度；向AFBF员工及会员家庭免费开放Google AI专业证书课程；并设立内部资源收集各州县级农业局对谷歌本地运营与技术的反馈。文中还列举Earth Engine、WeatherNext 3、GraphCast等工具在作物监测、灌溉节水和天气预报上的应用案例，属企业合作与工具动态。",
+        "keyPoints": [
+          "赞助2027年AFBF农业创新挑战赛，并为决赛初创企业提供资金、工程指导及每家最高20万美元云额度。",
+          "向AFBF员工及全国会员家庭免费提供Google AI专业证书课程，帮助其将AI用于日常经营。",
+          "Earth Engine和WeatherNext提供作物与天气洞察；节水案例另涉及Arable、N-Drip等合作方，不把节水效果直接归因这些AI工具。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "b87fb218ae7538a9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.2 测试版发布",
+      "summary": "Codex CLI 0.178.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.178.0-alpha.2 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T23:58:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "9d697b55b3153ac8",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.1 测试版发布",
+      "summary": "Codex CLI 0.178.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.178.0-alpha.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T17:31:44Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "30d63491e37c54e8",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.7 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.7 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.7 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.7 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T10:56:12Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "23ac0ca46654d2cc",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.6 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.6 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.6 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.6 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T08:44:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "fced6e21bc6757c9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.5 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.5 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.5 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T05:18:30Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "09e96ea96bd7a9eb",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.4 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.4 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T02:40:24Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "1cdf443fb40204e4",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0-alpha.2.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "date": "2026-12-10",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0-alpha.2.1 测试版发布",
+      "summary": "Codex CLI 0.177.0-alpha.2.1 alpha测试版已发布，正文仅列版本号。",
+      "details": {
+        "overview": "Codex CLI 0.177.0-alpha.2.1 alpha测试版已发布，正文仅列版本号。",
+        "keyPoints": [
+          "归入已发布功能更新，不作未来预告。",
+          "官方无详细变更说明，不猜测功能或修复。"
+        ]
+      },
+      "publishedAt": "2026-12-10T05:27:36Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版；无详细变更。"
+    },
+    {
+      "id": "17f610ea75aacf0f",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.0 正式版发布",
+      "summary": "Codex CLI 0.176.0正式版调整默认审批、归档聊天检索及图片操作，并修复线程切换和云端恢复。",
+      "details": {
+        "overview": "Codex CLI 0.176.0正式版调整默认审批、归档聊天检索及图片操作，并修复线程切换和云端恢复。",
+        "keyPoints": [
+          "审批请求默认直接交给用户；仍可通过approvals_reviewer使用自动审查。",
+          "Agents概览可搜索归档聊天、浏览历史并按R恢复；支持一次粘贴多张图片及在转录分页器查看。",
+          "启用config_tools时可编辑审批提议的推理强度与子智能体限制，应用当前会话或保存默认值。",
+          "codex exec --json报告消息阶段与子智能体创建事件；修复线程切换流式回复、待发送消息归属、云重连及旧MCP兼容。",
+          "修复Windows深层插件路径、SDK类型依赖，并减少大补丁预览重绘和冗余技能发现。"
+        ]
+      },
+      "publishedAt": "2026-12-10T19:52:23Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版；配置条件见详情。"
     }
   ]
 }
