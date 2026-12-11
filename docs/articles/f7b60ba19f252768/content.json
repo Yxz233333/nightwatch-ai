@@ -1,0 +1,27 @@
+{
+  "id": "f7b60ba19f252768",
+  "section": "news",
+  "category": "模型动态",
+  "title": "AlphaFold Kinome：绘制细胞内部信号连接图",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "date": "2026-12-10",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T13:59:25+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "titleZh": "AlphaFold Kinome：绘制细胞内部信号连接图",
+  "summary": "Google基于AlphaFold 3介绍激酶—靶蛋白磷酸化预测模型AlphaFold Kinome。",
+  "details": {
+    "overview": "Google基于AlphaFold 3介绍激酶—靶蛋白磷酸化预测模型AlphaFold Kinome。六物种逾1.5亿条预计算预测免费提供非商业研究，预测不是全部位点已实验确认。",
+    "keyPoints": [
+      "联合建模激酶、全长靶蛋白及辅因子，给出候选排序和置信评分。",
+      "在人类所测位点，已知激酶中位排名在前12，对照湿实验肽筛为前33；不是平均排名。",
+      "裂殖酵母零样本结果接近ground truth的表述限可信位点；合作活细胞实验支持部分新靶点，不能外推全部预测。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

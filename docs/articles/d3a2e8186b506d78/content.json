@@ -1,0 +1,27 @@
+{
+  "id": "d3a2e8186b506d78",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "投资旧金山",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "date": "2026-12-10",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T15:00:00+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Investing in San Francisco",
+  "titleZh": "投资旧金山",
+  "summary": "OpenAI发布公告称，将以最高1亿美元贷款支持旧金山的住房建设，配合由Housing Accelerator Fund牵头、市政府支持的SF Housing Catalyst Fund计划，为已获审批但因建筑与融资成本高而停滞的项目提供低成本融资，覆盖可负担、混合收入和市场价住房。",
+  "details": {
+    "overview": "OpenAI发布公告称，将以最高1亿美元贷款支持旧金山的住房建设，配合由Housing Accelerator Fund牵头、市政府支持的SF Housing Catalyst Fund计划，为已获审批但因建筑与融资成本高而停滞的项目提供低成本融资，覆盖可负担、混合收入和市场价住房。首笔计划投资为3000万美元，用于Mercy Housing California在金银岛建设面向老年人的可负担住房。公告还提到此前对旧金山Prop C和加州Prop 1的支持，以及与市政机构和社区伙伴开展的小企业AI培训、老年人AI教育等合作。",
+    "keyPoints": [
+      "承诺最高1亿美元贷款，支持旧金山住房项目开工建设",
+      "首笔计划投资3000万美元，用于金银岛老年人可负担住房",
+      "资金面向已获批但因高成本停滞的可负担、混合收入和市场价项目"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "7ad0863f73a7a17f",
+  "section": "news",
+  "category": "模型动态",
+  "title": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T09:18:08+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "titleZh": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
+  "summary": "Tether AI Research发布开源语音识别系列第二代TranscribePsy2，含两个模型：627M参数的TranscribePsy2-0.6B覆盖25种欧洲语言，254M参数的TranscribePsy2-250M-EU-sub覆盖8种语言。",
+  "details": {
+    "overview": "Tether AI Research发布开源语音识别系列第二代TranscribePsy2，含两个模型：627M参数的TranscribePsy2-0.6B覆盖25种欧洲语言，254M参数的TranscribePsy2-250M-EU-sub覆盖8种语言。作者声称0.6B版在Open ASR Leaderboard全部25个测试集上优于NVIDIA Parakeet-TDT-0.6B-v3，英语错误率低19%；250M版较第一代同尺寸英语错误率低27%。两模型以GGUF形式在手机、笔记本和工作站运行，也可经NeMo或TensorRT在GPU上推理，权重以Apache 2.0开放，面向研究与教育。",
+    "keyPoints": [
+      "0.6B版覆盖25种欧洲语言，作者称在Open ASR Leaderboard全部25个测试集上优于Parakeet-TDT-0.6B-v3。",
+      "250M版覆盖8种语言，同尺寸下较第一代英语错误率低27%、多语言低25%。",
+      "提供GGUF（16位至4位）与PyTorch/TensorRT版本，可在手机、笔记本和GPU上运行。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

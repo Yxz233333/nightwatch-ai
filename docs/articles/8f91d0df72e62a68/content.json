@@ -1,0 +1,27 @@
+{
+  "id": "8f91d0df72e62a68",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "我们与美国农业局联合会合作支持美国农民",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "date": "2026-12-11",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T16:00:00+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Our work with the Farm Bureau to support U.S. farmers",
+  "titleZh": "我们与美国农业局联合会合作支持美国农民",
+  "summary": "该公告介绍谷歌与美国农业局联合会（AFBF）达成的多年合作，围绕四项举措展开：赞助2027年AFBF农业创新挑战赛；为决赛入围的乡村农业科技初创企业提供资金、工程指导和每家最高20万美元的Google Cloud额度；向AFBF员工及会员家庭免费开放Google AI专业证书课程；并设立内部资源收集各州县级农业局对谷歌本地运营与技术的反馈。",
+  "details": {
+    "overview": "该公告介绍谷歌与美国农业局联合会（AFBF）达成的多年合作，围绕四项举措展开：赞助2027年AFBF农业创新挑战赛；为决赛入围的乡村农业科技初创企业提供资金、工程指导和每家最高20万美元的Google Cloud额度；向AFBF员工及会员家庭免费开放Google AI专业证书课程；并设立内部资源收集各州县级农业局对谷歌本地运营与技术的反馈。文中还列举Earth Engine、WeatherNext 3、GraphCast等工具在作物监测、灌溉节水和天气预报上的应用案例，属企业合作与工具动态。",
+    "keyPoints": [
+      "赞助2027年AFBF农业创新挑战赛，并为决赛初创企业提供资金、工程指导及每家最高20万美元云额度。",
+      "向AFBF员工及全国会员家庭免费提供Google AI专业证书课程，帮助其将AI用于日常经营。",
+      "Earth Engine和WeatherNext提供作物与天气洞察；节水案例另涉及Arable、N-Drip等合作方，不把节水效果直接归因这些AI工具。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "17f610ea75aacf0f",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.176.0 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+  "date": "2026-12-11",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.176.0 正式版发布",
+  "summary": "Codex CLI 0.176.0正式版调整默认审批、归档聊天检索及图片操作，并修复线程切换和云端恢复。",
+  "details": {
+    "overview": "Codex CLI 0.176.0正式版调整默认审批、归档聊天检索及图片操作，并修复线程切换和云端恢复。",
+    "keyPoints": [
+      "审批请求默认直接交给用户；仍可通过approvals_reviewer使用自动审查。",
+      "Agents概览可搜索归档聊天、浏览历史并按R恢复；支持一次粘贴多张图片及在转录分页器查看。",
+      "启用config_tools时可编辑审批提议的推理强度与子智能体限制，应用当前会话或保存默认值。",
+      "codex exec --json报告消息阶段与子智能体创建事件；修复线程切换流式回复、待发送消息归属、云重连及旧MCP兼容。",
+      "修复Windows深层插件路径、SDK类型依赖，并减少大补丁预览重绘和冗余技能发现。"
+    ]
+  },
+  "publishedAt": "2026-12-10T19:52:23Z",
+  "releaseChannel": "stable",
+  "status": "已发布正式版；配置条件见详情。",
+  "interest": []
+}

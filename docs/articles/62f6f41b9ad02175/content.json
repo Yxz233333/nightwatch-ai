@@ -1,0 +1,25 @@
+{
+  "id": "62f6f41b9ad02175",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "为欧盟AI办公室有害操纵评估提供开放、标准化报告",
+  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "titleZh": "为欧盟AI办公室有害操纵评估提供开放、标准化报告",
+  "summary": "该文介绍欧盟委员会于2026年12月9日发布的《评估AI模型的有害操纵》报告，由欧洲AI办公室委托多家评估机构完成。",
+  "details": {
+    "overview": "该文介绍欧盟委员会于2026年12月9日发布的《评估AI模型的有害操纵》报告，由欧洲AI办公室委托多家评估机构完成。作者团队将报告首批16项评估的运行细节以Every Eval Ever模式公开，并发布在Evaluation Cards上，供研究者查看评估设置与结果。文章以MASK、Pressure Reveals Character等基准为例，说明公开运行级记录有助于审计评分、区分模型回答与API安全过滤的影响，并呼吁社区按统一格式共享评估运行。",
+    "keyPoints": [
+      "完整报告19个基准、十类场景；公开Evaluation Cards集合为首批16个Inspect AI基准，并非19个全都公开。",
+      "作者以MASK为例展示运行级记录可揭示模型在压力下自相矛盾的具体样本。",
+      "文章指出API内容过滤是否计为失败会改变模型排名，强调公开设置的必要性。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "4b370a6a419f1370",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Search Live 为语音对话新增可视化回复",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "date": "2026-12-11",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T17:00:00+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Search Live adds new visual responses for your voice conversations.",
+  "titleZh": "Search Live 为语音对话新增可视化回复",
+  "summary": "谷歌搜索产品经理 Tejas Mehta 在博文中介绍，Search Live 借助新的 Gemini 4 Live 模型，在语音对话的同时于屏幕呈现可快速浏览的可视化回复。",
+  "details": {
+    "overview": "谷歌搜索产品经理 Tejas Mehta 在博文中介绍，Search Live 借助新的 Gemini 4 Live 模型，在语音对话的同时于屏幕呈现可快速浏览的可视化回复。用户在 Google 应用（Android 与 iOS）点击 Live 图标并开启视频后提问，屏幕会实时显示与问题相关的关键细节和网页链接，例如分步说明、对比信息或本地商店列表，且不打断语音交流。博文称该更新已在全球上线，可视化回复覆盖所有受支持的 AI Mode 地区与语言。",
+    "keyPoints": [
+      "Search Live 由 Gemini 4 Live 模型驱动，在语音对话中同步给出屏幕可视化回复。",
+      "用户点击 Google 应用 Live 图标并开启视频即可提问，屏幕实时显示关键细节与网页链接。",
+      "博文称更新已全球上线，覆盖所有受支持的 AI Mode 地区与语言。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

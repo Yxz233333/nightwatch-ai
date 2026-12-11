@@ -1,0 +1,27 @@
+{
+  "id": "ec9304bfe600aaa9",
+  "section": "news",
+  "category": "工具动态",
+  "title": "SynthID Detector 新更新",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "date": "2026-12-11",
+  "source": "Google 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T17:00:00+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "New updates to SynthID Detector",
+  "titleZh": "SynthID Detector 新更新",
+  "summary": "谷歌发布 SynthID Detector 更新：上传图片、视频和音频时，除检测谷歌及合作伙伴（含 OpenAI、NVIDIA、Kakao、Apple 及新伙伴 HeyGen）的不可感知 SynthID 水印外，还会一并检查 C2PA Content Credentials，让用户在一处获得更多背景信息。",
+  "details": {
+    "overview": "谷歌发布 SynthID Detector 更新：上传图片、视频和音频时，除检测谷歌及合作伙伴（含 OpenAI、NVIDIA、Kakao、Apple 及新伙伴 HeyGen）的不可感知 SynthID 水印外，还会一并检查 C2PA Content Credentials，让用户在一处获得更多背景信息。同时，Google Cloud 将面向图像的 Verify AI API 正式开放，把 C2PA Content Credentials 与更广泛的 AI 图像检测整合进单一 API。",
+    "keyPoints": [
+      "SynthID Detector 现可对上传的图片、视频和音频同时检查 C2PA Content Credentials 与 SynthID 水印。",
+      "水印来源涵盖谷歌及 OpenAI、NVIDIA、Kakao、Apple、HeyGen 等合作伙伴。",
+      "Google Cloud 的 Verify AI API 面向图像正式开放，整合 C2PA 与 AI 图像检测。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

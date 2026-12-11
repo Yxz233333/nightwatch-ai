@@ -1,0 +1,27 @@
+{
+  "id": "64d4903b61a17c5d",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Nemotron 模型背后的开放数据",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "date": "2026-12-11",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T19:15:09+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The Open Data Behind Nemotron Models",
+  "titleZh": "Nemotron 模型背后的开放数据",
+  "summary": "英伟达发布文章，介绍 Nemotron 3 与 3.5 系列模型所用训练数据的构建方式与公开情况。",
+  "details": {
+    "overview": "英伟达发布文章，介绍 Nemotron 3 与 3.5 系列模型所用训练数据的构建方式与公开情况。文中称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均得 83 分；Mozilla 2026 年 9 月报告审查 16 个开放模型发布，称 Nemotron 是唯一公开部分训练数据的模型家族。文章说明预训练与后训练数据的来源、合成数据生成与校验流程，并称相关 72 个数据集已在 Hugging Face 公开。",
+    "keyPoints": [
+      "文章称 Nemotron 3 Nano 与 3 Super 预训练约 25 万亿 token，3 Ultra 约 20 万亿 token。",
+      "公开数据含 Nemotron-CC 网页文本、代码、数学及后训练 SFT 与 RL 提示集。",
+      "合成数据经结构检查、自动验证与定向过滤，生成模型在数据集卡中标注。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

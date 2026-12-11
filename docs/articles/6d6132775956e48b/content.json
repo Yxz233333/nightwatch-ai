@@ -1,0 +1,25 @@
+{
+  "id": "6d6132775956e48b",
+  "section": "news",
+  "category": "工具动态",
+  "title": "用开放模型加速 Color 的 beta 开发",
+  "url": "https://huggingface.co/blog/color-speech",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Accelerating Color’s beta development with open models",
+  "titleZh": "用开放模型加速 Color 的 beta 开发",
+  "summary": "Color介绍Beta语音管线调整，保留LiveKit管理房间、工具和打断；端点改为Pipecat Smart Turn v3.2。",
+  "details": {
+    "overview": "Color介绍Beta语音管线调整，保留LiveKit管理房间、工具和打断；端点改为Pipecat Smart Turn v3.2。新方案改用HF S2S Qwen speech client并保持原版vLLM-Omni镜像，并非首次使用vLLM-Omni。",
+    "keyPoints": [
+      "作者配对实验端点等待中位数92ms至36ms，过早打断仍在继续说话的比例33%至25%，限其测试。",
+      "语音输入路径启动时间由 1.63 秒降至 178 毫秒，处理一分钟音频的 CPU 时间由 6.33 秒降至 3.45 秒。",
+      "口型同步改为每 200 毫秒音频执行一次 GPU 推理，作者称完整对齐回复的中位交付时间由 23 秒降至 7.6 秒。 每次GPU处理五帧，仍保持40ms分辨率，不是改成200ms分辨率。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

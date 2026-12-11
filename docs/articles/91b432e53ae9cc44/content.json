@@ -1,0 +1,27 @@
+{
+  "id": "91b432e53ae9cc44",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "致敬人权捍卫者",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "date": "2026-12-10",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T14:00:00+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Honoring human rights defenders",
+  "titleZh": "致敬人权捍卫者",
+  "summary": "OpenAI在国际人权日发布文章，介绍其为使用AI的人权捍卫者提供的资源与保障。",
+  "details": {
+    "overview": "OpenAI在国际人权日发布文章，介绍其为使用AI的人权捍卫者提供的资源与保障。文章以Justicia Lab开发Reclamo AI帮助移民工人理解工资盗窃为例，说明AI可协助翻译、梳理证据和发现线索。OpenAI同时列出账户安全、高级账户安全、锁定模式、数据控制与临时聊天等工具，并称正与各地区捍卫者举行圆桌会议，收集反馈以改进安全实践与产品。",
+    "keyPoints": [
+      "OpenAI称正与各地区人权捍卫者举行圆桌会议，收集其对AI风险与需求的反馈。",
+      "文章列举账户安全、锁定模式、数据控制与临时聊天等资源，说明其保护范围与局限。",
+      "OpenAI称6月封禁了疑似源自中国、用于骚扰异见人士的账户。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

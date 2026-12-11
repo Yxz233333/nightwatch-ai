@@ -1,0 +1,27 @@
+{
+  "id": "6ddd273a0e77a51f",
+  "section": "news",
+  "category": "模型动态",
+  "title": "用 Google Cloud TPU 训练下一代 Olmo",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "date": "2026-12-10",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "预训练研究进展；目标2027年初发布，尚非模型正式发布。",
+  "publishedAt": "2026-12-10T15:05:52+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Training the next Olmo with Google Cloud TPUs",
+  "titleZh": "用 Google Cloud TPU 训练下一代 Olmo",
+  "summary": "Ai2 与 Google Cloud 合作，在 3072 块 Cloud TPU v4 组成的单一切片上预训练下一代 Olmo。",
+  "details": {
+    "overview": "Ai2 与 Google Cloud 合作，在 3072 块 Cloud TPU v4 组成的单一切片上预训练下一代 Olmo。该模型采用混合专家架构，总参数 726 亿、每 token 激活 41 亿，用 17.8 天在 14 万亿 token 上完成预训练。作者称初步评测中其表现与 Olmo 3 32B 相当或更好，而训练算力约少 70%。文章还介绍了 PyTorch 与 MaxText 两套框架损失曲线对齐、混合注意力与 EMO 专家路由调整等经验，目标 2027 年初发布。",
+    "keyPoints": [
+      "模型为混合专家架构，总参数 726 亿，每 token 仅激活 41 亿参数。",
+      "预训练用 3072 块 TPU v4，14 万亿 token，耗时 17.8 天。",
+      "作者称初步评测与 Olmo 3 32B 相当或更优，训练算力约少 70%。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

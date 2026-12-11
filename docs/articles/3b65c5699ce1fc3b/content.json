@@ -1,0 +1,27 @@
+{
+  "id": "3b65c5699ce1fc3b",
+  "section": "news",
+  "category": "模型动态",
+  "title": "面向真实场景音频的精准、稳健转写",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "date": "2026-12-11",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-10T17:06:40+00:00",
+  "recommendedOn": "2026-12-11",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Accurate, robust transcription for real-world audio",
+  "titleZh": "面向真实场景音频的精准、稳健转写",
+  "summary": "Google发布Gemini Transcribe Live 1实时流式与Transcribe 1批量转写，入口可用性依产品逐项区分。",
+  "details": {
+    "overview": "Google发布Gemini Transcribe Live 1实时流式与Transcribe 1批量转写，入口可用性依产品逐项区分。",
+    "keyPoints": [
+      "Live 1支持88种语言，针对8kHz电话、噪声及短口语回复优化。",
+      "Transcribe 1最长8小时音频并提供词级时间戳；区分最多8位说话人仅限15分钟以内录音。",
+      "两款支持最多1000个自定义术语；YouTube自动字幕称当日可用，Chrome与Antigravity仍在逐步推出。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
