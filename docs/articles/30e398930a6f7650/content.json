@@ -1,0 +1,25 @@
+{
+  "id": "30e398930a6f7650",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.177.0 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+  "date": "2026-12-11",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.177.0 正式版发布",
+  "summary": "Codex CLI 0.177.0正式版增强云端插件、聊天切换及Vim操作。",
+  "details": {
+    "overview": "Codex CLI 0.177.0正式版增强云端插件、聊天切换及Vim操作。",
+    "keyPoints": [
+      "Cloud可用/plugins搜索已装ChatGPT插件，并通过自动补全提及。",
+      "切换聊天、侧聊及Command Center任务时保留实时输出与编辑状态；Vim支持数字计数和P、X、S。",
+      "Dot对话展示自动化审核卡和状态；修复自动压缩中途指导传达、插件提及及沙箱元数据保护。",
+      "项目指令加载超时改为五分钟；受管理网关可用既有凭据导出OpenTelemetry。"
+    ]
+  },
+  "publishedAt": "2026-12-11T00:32:06Z",
+  "releaseChannel": "stable",
+  "status": "已发布；详情与条件见原文。",
+  "interest": []
+}

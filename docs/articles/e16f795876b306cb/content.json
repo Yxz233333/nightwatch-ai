@@ -1,0 +1,22 @@
+{
+  "id": "e16f795876b306cb",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT Images 可订购设计周边",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#images-merch-20261211",
+  "date": "2026-12-10",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Images 可订购设计周边",
+  "summary": "用户可将新生成图片用于自定义礼物，经Fourthwall结账、印制和配送；正仅在美国推出。",
+  "details": {
+    "overview": "用户可将新生成图片用于自定义礼物，经Fourthwall结账、印制和配送；正仅在美国推出。",
+    "keyPoints": [
+      "Instant创建图片后用购物袋或Shop入口选商品、预览并结账。",
+      "只支持该聊天新创建图片；旧图需上传或从图库选择并要求重建，非全部商品种类可用。"
+    ]
+  },
+  "status": "已发布说明；逐步推出、资格或例外见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

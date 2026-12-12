@@ -1,0 +1,25 @@
+{
+  "id": "63dce3e3a67ac43d",
+  "section": "news",
+  "category": "工具动态",
+  "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "date": "2026-12-11",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "titleZh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+  "summary": "HF开源hf-s3ream在HF Jobs执行S3至Buckets并行复制，不经用户本机网络。",
+  "details": {
+    "overview": "HF开源hf-s3ream在HF Jobs执行S3至Buckets并行复制，不经用户本机网络。原文最大测试与作者一次PB级实际复制的数据须区分。",
+    "keyPoints": [
+      "CLI扩展和网页Space可启动复制，关闭本机界面后任务仍继续；先dry-run估计成本并在结束核对数量字节。",
+      "最大测试称超过1000TiB、1170万文件、不到六小时，Jobs费用每TiB低于一美元。",
+      "另一次作者12月10日自有桶复制为1017TiB、五小时40分；不把最大测试费用直接当作这次已核实账单。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

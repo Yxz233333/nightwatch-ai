@@ -1,0 +1,21 @@
+{
+  "id": "97444ffe176cd3c4",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "微软介绍 NeurIPS 2026 研究成果",
+  "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+  "date": "2026-12-10",
+  "source": "Microsoft Research 官方博客",
+  "recommended": false,
+  "titleZh": "微软介绍 NeurIPS 2026 研究成果",
+  "summary": "微软汇总NeurIPS 2026录用研究，称共有175篇录用、七篇口头报告，涵盖视觉导航、视觉推理和评测等。",
+  "details": {
+    "overview": "微软汇总NeurIPS 2026录用研究，称共有175篇录用、七篇口头报告，涵盖视觉导航、视觉推理和评测等。",
+    "keyPoints": [
+      "页面介绍语言条件世界模型和连续坐标视觉推理等研究方向。",
+      "成果是论文及特定实验结论，不等于所有技术已进入微软产品。"
+    ]
+  },
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

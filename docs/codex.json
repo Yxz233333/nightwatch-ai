@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T00:08:33.789Z",
+  "syncedAt": "2026-12-12T00:09:13.760Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -34124,6 +34124,123 @@
       "publishedAt": "2026-12-10T19:52:23Z",
       "releaseChannel": "stable",
       "status": "已发布正式版；配置条件见详情。",
+      "interest": []
+    },
+    {
+      "id": "85d61b01db1b4542",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.178.0-alpha.3 alpha测试版已发布，正文仅版本号。",
+      "details": {
+        "overview": "Codex CLI 0.178.0-alpha.3 alpha测试版已发布，正文仅版本号。",
+        "keyPoints": [
+          "已发布测试版，不是未来预告。",
+          "无详细变更说明，不猜测功能。"
+        ]
+      },
+      "publishedAt": "2026-12-11T03:19:47Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布；详情与条件见原文。",
+      "interest": []
+    },
+    {
+      "id": "6f236b9f58cdc8f5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.3 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "date": "2026-12-12",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.3 正式版发布",
+      "summary": "Codex CLI 0.177.3正式版把GPT-6.3 Astra设为内置目录默认模型，并支持Bedrock与Vertex AI。",
+      "details": {
+        "overview": "Codex CLI 0.177.3正式版把GPT-6.3 Astra设为内置目录默认模型，并支持Bedrock与Vertex AI。",
+        "keyPoints": [
+          "默认目录模型调整不代表所有账号和工作区即时获同样权限。",
+          "在Bedrock与Vertex隐藏不支持的Persistent推理选项，在Vertex隐藏Fast模式。"
+        ]
+      },
+      "publishedAt": "2026-12-11T23:26:08Z",
+      "releaseChannel": "stable",
+      "status": "已发布；详情与条件见原文。",
+      "interest": []
+    },
+    {
+      "id": "1701d11b21b61c98",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.1 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.1 正式版发布",
+      "summary": "Codex CLI 0.177.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+      "details": {
+        "overview": "Codex CLI 0.177.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+        "keyPoints": [
+          "官方页面未给逐项功能说明。",
+          "保留原始对比链接供核对，不推断额外修复。"
+        ]
+      },
+      "publishedAt": "2026-12-11T05:52:49Z",
+      "releaseChannel": "stable",
+      "status": "已发布；详情与条件见原文。",
+      "interest": []
+    },
+    {
+      "id": "1bc71c26f6ec0ccf",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.176.1 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.176.1 正式版发布",
+      "summary": "Codex CLI 0.176.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+      "details": {
+        "overview": "Codex CLI 0.176.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+        "keyPoints": [
+          "官方页面未给逐项功能说明。",
+          "保留原始对比链接供核对，不推断额外修复。"
+        ]
+      },
+      "publishedAt": "2026-12-11T04:46:14Z",
+      "releaseChannel": "stable",
+      "status": "已发布；详情与条件见原文。",
+      "interest": []
+    },
+    {
+      "id": "30e398930a6f7650",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "date": "2026-12-11",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.0 正式版发布",
+      "summary": "Codex CLI 0.177.0正式版增强云端插件、聊天切换及Vim操作。",
+      "details": {
+        "overview": "Codex CLI 0.177.0正式版增强云端插件、聊天切换及Vim操作。",
+        "keyPoints": [
+          "Cloud可用/plugins搜索已装ChatGPT插件，并通过自动补全提及。",
+          "切换聊天、侧聊及Command Center任务时保留实时输出与编辑状态；Vim支持数字计数和P、X、S。",
+          "Dot对话展示自动化审核卡和状态；修复自动压缩中途指导传达、插件提及及沙箱元数据保护。",
+          "项目指令加载超时改为五分钟；受管理网关可用既有凭据导出OpenTelemetry。"
+        ]
+      },
+      "publishedAt": "2026-12-11T00:32:06Z",
+      "releaseChannel": "stable",
+      "status": "已发布；详情与条件见原文。",
       "interest": []
     }
   ]

@@ -1,0 +1,23 @@
+{
+  "id": "1701d11b21b61c98",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.177.1 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+  "date": "2026-12-11",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.177.1 正式版发布",
+  "summary": "Codex CLI 0.177.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+  "details": {
+    "overview": "Codex CLI 0.177.1正式版已发布，正文仅提供版本间完整变更对比链接。",
+    "keyPoints": [
+      "官方页面未给逐项功能说明。",
+      "保留原始对比链接供核对，不推断额外修复。"
+    ]
+  },
+  "publishedAt": "2026-12-11T05:52:49Z",
+  "releaseChannel": "stable",
+  "status": "已发布；详情与条件见原文。",
+  "interest": []
+}

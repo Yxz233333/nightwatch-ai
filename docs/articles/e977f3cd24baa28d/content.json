@@ -1,0 +1,22 @@
+{
+  "id": "e977f3cd24baa28d",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT Advanced 与 Standard Voice 退役",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#voice-retired-20261211",
+  "date": "2026-12-11",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Advanced 与 Standard Voice 退役",
+  "summary": "官方宣布Advanced与Standard Voice退役，ChatGPT Voice默认GPT-Live。",
+  "details": {
+    "overview": "官方宣布Advanced与Standard Voice退役，ChatGPT Voice默认GPT-Live。",
+    "keyPoints": [
+      "符合资格订阅者仍可在iOS与Android语音中分享实时视频或屏幕。",
+      "原文同时注明这些实时视频屏幕功能仍用Advanced Voice；保留此例外，不称所有相关技术已移除。"
+    ]
+  },
+  "status": "已发布说明；逐步推出、资格或例外见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

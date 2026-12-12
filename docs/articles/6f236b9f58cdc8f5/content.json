@@ -1,0 +1,23 @@
+{
+  "id": "6f236b9f58cdc8f5",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "Codex CLI 0.177.3 正式版发布",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+  "date": "2026-12-12",
+  "source": "Codex GitHub Releases",
+  "recommended": false,
+  "titleZh": "Codex CLI 0.177.3 正式版发布",
+  "summary": "Codex CLI 0.177.3正式版把GPT-6.3 Astra设为内置目录默认模型，并支持Bedrock与Vertex AI。",
+  "details": {
+    "overview": "Codex CLI 0.177.3正式版把GPT-6.3 Astra设为内置目录默认模型，并支持Bedrock与Vertex AI。",
+    "keyPoints": [
+      "默认目录模型调整不代表所有账号和工作区即时获同样权限。",
+      "在Bedrock与Vertex隐藏不支持的Persistent推理选项，在Vertex隐藏Fast模式。"
+    ]
+  },
+  "publishedAt": "2026-12-11T23:26:08Z",
+  "releaseChannel": "stable",
+  "status": "已发布；详情与条件见原文。",
+  "interest": []
+}

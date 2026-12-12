@@ -1,0 +1,25 @@
+{
+  "id": "eec28afc0308baa1",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "更新8月风险报告中的对齐与AI研发风险评估",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "date": "2026-12-10",
+  "source": "Anthropic 官方新闻与研究",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "titleZh": "更新8月风险报告中的对齐与AI研发风险评估",
+  "summary": "Anthropic更新八月风险报告：对齐灾难风险评级仍为低，但称风险增加；AI研发自动化风险由低改为不确定。",
+  "details": {
+    "overview": "Anthropic更新八月风险报告：对齐灾难风险评级仍为低，但称风险增加；AI研发自动化风险由低改为不确定。作者说明安全问题是核心原因之一，以下属于公司自己的风险判断。",
+    "keyPoints": [
+      "八月证据曾倾向极低，但当时出于预防正式评为低；本次仍评低，并非正式评级从极低上调。",
+      "Model 7能力更强使评估更不确定，公司称不是由内部事件触发此次对齐判断变化。",
+      "AI研发风险改变的一项核心理由是模型权重等资产安全；另称推迟下一代预训练至一月、试验14天等待期并加强防护。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

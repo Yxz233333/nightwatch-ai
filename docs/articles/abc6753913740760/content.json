@@ -1,0 +1,25 @@
+{
+  "id": "abc6753913740760",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "date": "2026-12-11",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "titleZh": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+  "summary": "OpenAI 发布的企业案例称，Mozilla 围绕 GPT-6 Cyber 搭建了代理式工作流，在约三周的实时测试中于当前 Firefox 代码里发现 146 个漏洞，其中 17 个为高危。",
+  "details": {
+    "overview": "OpenAI 发布的企业案例称，Mozilla 围绕 GPT-6 Cyber 搭建了代理式工作流，在约三周的实时测试中于当前 Firefox 代码里发现 146 个漏洞，其中 17 个为高危。流程由 Codex SDK 的轻量 Python 封装编排：代理在独立虚拟机中读取源码、用 Mozilla 的模糊测试工具验证猜想，须产出能令 Firefox 崩溃的测试用例，再由第二个代理复核是否篡改代码并评估严重度，最后交由浏览器工程师判断证据、完善补丁并走同行评审。Mozilla 称该流程误报率极低，并已用于变体扫描。",
+    "keyPoints": [
+      "约三周测试发现 146 个 Firefox 漏洞，其中 17 个被列为高危。",
+      "双代理把关：先要求可复现崩溃用例，再复核是否改代码并评估严重度。",
+      "变体扫描以 2023 年高危漏洞衍生 198 个目标，新发现 14 个漏洞。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

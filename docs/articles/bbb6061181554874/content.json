@@ -1,0 +1,22 @@
+{
+  "id": "bbb6061181554874",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "GPT-6.3 Astra 逐步支持上传音频理解",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#audio-understanding-20261211",
+  "date": "2026-12-11",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "GPT-6.3 Astra 逐步支持上传音频理解",
+  "summary": "音频理解正向Work与Codex的Plus、Pro、Business及Enterprise逐步推出。",
+  "details": {
+    "overview": "音频理解正向Work与Codex的Plus、Pro、Business及Enterprise逐步推出。",
+    "keyPoints": [
+      "桌面应用用6.3 Astra新建聊天并附音频，可分析背景噪声和重叠说话。",
+      "Work与Codex可用性不同；不把逐步推出写成全部账号已可用。"
+    ]
+  },
+  "status": "已发布说明；逐步推出、资格或例外见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

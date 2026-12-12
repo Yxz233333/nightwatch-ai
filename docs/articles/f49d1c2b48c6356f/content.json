@@ -1,0 +1,22 @@
+{
+  "id": "f49d1c2b48c6356f",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "GPT-6.3 Astra 向符合资格账号逐步推出",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt63-astra-20261211",
+  "date": "2026-12-11",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "GPT-6.3 Astra 向符合资格账号逐步推出",
+  "summary": "GPT-6.3 Astra改善编码、视觉设计及分析，正分阶段向符合资格Plus、Pro、Business、Enterprise与Edu账号推出。",
+  "details": {
+    "overview": "GPT-6.3 Astra改善编码、视觉设计及分析，正分阶段向符合资格Plus、Pro、Business、Enterprise与Edu账号推出。",
+    "keyPoints": [
+      "Work模型选择器或Codex应用、CLI /model选择；Plus与Pro中可替换已保存6.2选择，但已有移动聊天可能仍显示旧模型。",
+      "并非所有账号同时可用，需检查实际模型选择器。"
+    ]
+  },
+  "status": "已发布说明；逐步推出、资格或例外见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

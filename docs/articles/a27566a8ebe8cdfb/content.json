@@ -1,0 +1,27 @@
+{
+  "id": "a27566a8ebe8cdfb",
+  "section": "news",
+  "category": "工具动态",
+  "title": "缓解电网拥堵",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "date": "2026-12-11",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-11T14:59:34+00:00",
+  "recommendedOn": "2026-12-12",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Easing power grid congestion",
+  "titleZh": "缓解电网拥堵",
+  "summary": "Google研究CANOS-PST和CANOS-Switch用于缓解电网线路过载，结果限合成电网实验，进入真实调度仍需专家离线测试。",
+  "details": {
+    "overview": "Google研究CANOS-PST和CANOS-Switch用于缓解电网线路过载，结果限合成电网实验，进入真实调度仍需专家离线测试。",
+    "keyPoints": [
+      "所述基于美国网络的合成系统超过千个变电站、数千线路及29个PST，CANOS-PST过载削减31%。",
+      "CANOS-PST与传统优化器相近而快二至三个数量级；Switch报告类似加速，不能当成同一逐项测量。",
+      "Switch过载削减21%，快速近似求解器10%；机器学习预测仍受潮流物理约束。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

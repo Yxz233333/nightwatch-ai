@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T00:08:33.789Z",
+  "syncedAt": "2026-12-12T00:09:13.760Z",
   "articles": [
     {
       "id": "e985bef486a031bf",
@@ -50240,6 +50240,182 @@
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },
+      "interest": []
+    },
+    {
+      "id": "45e7444086744736",
+      "section": "news",
+      "category": "模型动态",
+      "title": "GPT-6.3 Astra 正式发布",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-11T19:00:00+00:00",
+      "recommendedOn": "2026-12-12",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing GPT‑6.3 Astra",
+      "titleZh": "GPT-6.3 Astra 正式发布",
+      "summary": "OpenAI发布GPT-6.3 Astra并逐步在ChatGPT、Codex及API提供。",
+      "details": {
+        "overview": "OpenAI发布GPT-6.3 Astra并逐步在ChatGPT、Codex及API提供。官方报告编码、视觉与多模态进展，基准优势限具体测试，不能称所有基准全面领先。",
+        "keyPoints": [
+          "Terminal-Bench 4.1官方成绩67.3%、每任务4.40美元，所述对比不外推其他榜单。",
+          "Astra系列此次可直接感知声音与运动，按需回看更高帧率片段或重听短对话；不是所有OpenAI模型首次支持多模态。",
+          "Codex及Responses API引入persistent mode，作者称可独立工作数小时、有时一天以上，非所有任务时长保证。",
+          "Plus、Pro、Business的6.3用量为6.2的三倍；API标准及Fast服务速度提高25%，每百万token输入8美元、缓存0.40美元、输出40美元。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "abc6753913740760",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "titleZh": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+      "summary": "OpenAI 发布的企业案例称，Mozilla 围绕 GPT-6 Cyber 搭建了代理式工作流，在约三周的实时测试中于当前 Firefox 代码里发现 146 个漏洞，其中 17 个为高危。",
+      "details": {
+        "overview": "OpenAI 发布的企业案例称，Mozilla 围绕 GPT-6 Cyber 搭建了代理式工作流，在约三周的实时测试中于当前 Firefox 代码里发现 146 个漏洞，其中 17 个为高危。流程由 Codex SDK 的轻量 Python 封装编排：代理在独立虚拟机中读取源码、用 Mozilla 的模糊测试工具验证猜想，须产出能令 Firefox 崩溃的测试用例，再由第二个代理复核是否篡改代码并评估严重度，最后交由浏览器工程师判断证据、完善补丁并走同行评审。Mozilla 称该流程误报率极低，并已用于变体扫描。",
+        "keyPoints": [
+          "约三周测试发现 146 个 Firefox 漏洞，其中 17 个被列为高危。",
+          "双代理把关：先要求可复现崩溃用例，再复核是否改代码并评估严重度。",
+          "变体扫描以 2023 年高危漏洞衍生 198 个目标，新发现 14 个漏洞。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a27566a8ebe8cdfb",
+      "section": "news",
+      "category": "工具动态",
+      "title": "缓解电网拥堵",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "recommendedOn": "2026-12-12",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Easing power grid congestion",
+      "titleZh": "缓解电网拥堵",
+      "summary": "Google研究CANOS-PST和CANOS-Switch用于缓解电网线路过载，结果限合成电网实验，进入真实调度仍需专家离线测试。",
+      "details": {
+        "overview": "Google研究CANOS-PST和CANOS-Switch用于缓解电网线路过载，结果限合成电网实验，进入真实调度仍需专家离线测试。",
+        "keyPoints": [
+          "所述基于美国网络的合成系统超过千个变电站、数千线路及29个PST，CANOS-PST过载削减31%。",
+          "CANOS-PST与传统优化器相近而快二至三个数量级；Switch报告类似加速，不能当成同一逐项测量。",
+          "Switch过载削减21%，快速近似求解器10%；机器学习预测仍受潮流物理约束。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0aff6f02426118d8",
+      "section": "news",
+      "category": "工具动态",
+      "title": "群体、单体、留言板与工件库：让智能体群体对话何时有用？",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "titleZh": "群体、单体、留言板与工件库：让智能体群体对话何时有用？",
+      "summary": "作者用同一四比特Qwen3-4B在60题HiddenBench比较同预算的单体、四智能体独立投票及通信团队。",
+      "details": {
+        "overview": "作者用同一四比特Qwen3-4B在60题HiddenBench比较同预算的单体、四智能体独立投票及通信团队。小规模本地结果不代表所有多智能体任务都有收益。",
+        "keyPoints": [
+          "拆分线索时，留言板比独立投票多解10/60题，即16.7个百分点；配对95%区间为增加3.3至30.0个百分点。",
+          "共享线索下，两种token上限留言板均29题、独立投票18题；128-token单体串行24题，增益依基线。",
+          "共享线索实验隐藏留言板后29降17；训练能否改善协作仍待验证。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "63dce3e3a67ac43d",
+      "section": "news",
+      "category": "工具动态",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "titleZh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+      "summary": "HF开源hf-s3ream在HF Jobs执行S3至Buckets并行复制，不经用户本机网络。",
+      "details": {
+        "overview": "HF开源hf-s3ream在HF Jobs执行S3至Buckets并行复制，不经用户本机网络。原文最大测试与作者一次PB级实际复制的数据须区分。",
+        "keyPoints": [
+          "CLI扩展和网页Space可启动复制，关闭本机界面后任务仍继续；先dry-run估计成本并在结束核对数量字节。",
+          "最大测试称超过1000TiB、1170万文件、不到六小时，Jobs费用每TiB低于一美元。",
+          "另一次作者12月10日自有桶复制为1017TiB、五小时40分；不把最大测试费用直接当作这次已核实账单。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "eec28afc0308baa1",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "更新8月风险报告中的对齐与AI研发风险评估",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-10",
+      "source": "Anthropic 官方新闻与研究",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "titleZh": "更新8月风险报告中的对齐与AI研发风险评估",
+      "summary": "Anthropic更新八月风险报告：对齐灾难风险评级仍为低，但称风险增加；AI研发自动化风险由低改为不确定。",
+      "details": {
+        "overview": "Anthropic更新八月风险报告：对齐灾难风险评级仍为低，但称风险增加；AI研发自动化风险由低改为不确定。作者说明安全问题是核心原因之一，以下属于公司自己的风险判断。",
+        "keyPoints": [
+          "八月证据曾倾向极低，但当时出于预防正式评为低；本次仍评低，并非正式评级从极低上调。",
+          "Model 7能力更强使评估更不确定，公司称不是由内部事件触发此次对齐判断变化。",
+          "AI研发风险改变的一项核心理由是模型权重等资产安全；另称推迟下一代预训练至一月、试验14天等待期并加强防护。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "97444ffe176cd3c4",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "微软介绍 NeurIPS 2026 研究成果",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "date": "2026-12-10",
+      "source": "Microsoft Research 官方博客",
+      "recommended": false,
+      "titleZh": "微软介绍 NeurIPS 2026 研究成果",
+      "summary": "微软汇总NeurIPS 2026录用研究，称共有175篇录用、七篇口头报告，涵盖视觉导航、视觉推理和评测等。",
+      "details": {
+        "overview": "微软汇总NeurIPS 2026录用研究，称共有175篇录用、七篇口头报告，涵盖视觉导航、视觉推理和评测等。",
+        "keyPoints": [
+          "页面介绍语言条件世界模型和连续坐标视觉推理等研究方向。",
+          "成果是论文及特定实验结论，不等于所有技术已进入微软产品。"
+        ]
+      },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
   ]

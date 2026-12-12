@@ -1,0 +1,25 @@
+{
+  "id": "0aff6f02426118d8",
+  "section": "news",
+  "category": "工具动态",
+  "title": "群体、单体、留言板与工件库：让智能体群体对话何时有用？",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "date": "2026-12-11",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "titleZh": "群体、单体、留言板与工件库：让智能体群体对话何时有用？",
+  "summary": "作者用同一四比特Qwen3-4B在60题HiddenBench比较同预算的单体、四智能体独立投票及通信团队。",
+  "details": {
+    "overview": "作者用同一四比特Qwen3-4B在60题HiddenBench比较同预算的单体、四智能体独立投票及通信团队。小规模本地结果不代表所有多智能体任务都有收益。",
+    "keyPoints": [
+      "拆分线索时，留言板比独立投票多解10/60题，即16.7个百分点；配对95%区间为增加3.3至30.0个百分点。",
+      "共享线索下，两种token上限留言板均29题、独立投票18题；128-token单体串行24题，增益依基线。",
+      "共享线索实验隐藏留言板后29降17；训练能否改善协作仍待验证。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

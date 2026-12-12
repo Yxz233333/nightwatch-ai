@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T00:08:33.789Z",
+  "syncedAt": "2026-12-12T00:09:13.760Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5763,6 +5763,116 @@
         ]
       },
       "status": "美国所列套餐逐步推出。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "f49d1c2b48c6356f",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "GPT-6.3 Astra 向符合资格账号逐步推出",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt63-astra-20261211",
+      "date": "2026-12-11",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "GPT-6.3 Astra 向符合资格账号逐步推出",
+      "summary": "GPT-6.3 Astra改善编码、视觉设计及分析，正分阶段向符合资格Plus、Pro、Business、Enterprise与Edu账号推出。",
+      "details": {
+        "overview": "GPT-6.3 Astra改善编码、视觉设计及分析，正分阶段向符合资格Plus、Pro、Business、Enterprise与Edu账号推出。",
+        "keyPoints": [
+          "Work模型选择器或Codex应用、CLI /model选择；Plus与Pro中可替换已保存6.2选择，但已有移动聊天可能仍显示旧模型。",
+          "并非所有账号同时可用，需检查实际模型选择器。"
+        ]
+      },
+      "status": "已发布说明；逐步推出、资格或例外见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "59479d1c878d6f42",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "GPT-6.3 Astra 支持上传视频理解",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#video-understanding-20261211",
+      "date": "2026-12-11",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "GPT-6.3 Astra 支持上传视频理解",
+      "summary": "符合资格Plus、Pro、Business与Enterprise用户可在Work与Codex用视频理解分析上传录屏等文件。",
+      "details": {
+        "overview": "符合资格Plus、Pro、Business与Enterprise用户可在Work与Codex用视频理解分析上传录屏等文件。",
+        "keyPoints": [
+          "可结合时间戳询问画面及声音；结果可能不完整或错误，重要细节对照原视频。",
+          "Work与Codex音视频权限可不同，受客户端、模型及工作区设置影响。"
+        ]
+      },
+      "status": "已发布说明；逐步推出、资格或例外见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "bbb6061181554874",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "GPT-6.3 Astra 逐步支持上传音频理解",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#audio-understanding-20261211",
+      "date": "2026-12-11",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "GPT-6.3 Astra 逐步支持上传音频理解",
+      "summary": "音频理解正向Work与Codex的Plus、Pro、Business及Enterprise逐步推出。",
+      "details": {
+        "overview": "音频理解正向Work与Codex的Plus、Pro、Business及Enterprise逐步推出。",
+        "keyPoints": [
+          "桌面应用用6.3 Astra新建聊天并附音频，可分析背景噪声和重叠说话。",
+          "Work与Codex可用性不同；不把逐步推出写成全部账号已可用。"
+        ]
+      },
+      "status": "已发布说明；逐步推出、资格或例外见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "e977f3cd24baa28d",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Advanced 与 Standard Voice 退役",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#voice-retired-20261211",
+      "date": "2026-12-11",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Advanced 与 Standard Voice 退役",
+      "summary": "官方宣布Advanced与Standard Voice退役，ChatGPT Voice默认GPT-Live。",
+      "details": {
+        "overview": "官方宣布Advanced与Standard Voice退役，ChatGPT Voice默认GPT-Live。",
+        "keyPoints": [
+          "符合资格订阅者仍可在iOS与Android语音中分享实时视频或屏幕。",
+          "原文同时注明这些实时视频屏幕功能仍用Advanced Voice；保留此例外，不称所有相关技术已移除。"
+        ]
+      },
+      "status": "已发布说明；逐步推出、资格或例外见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "e16f795876b306cb",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Images 可订购设计周边",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#images-merch-20261211",
+      "date": "2026-12-10",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Images 可订购设计周边",
+      "summary": "用户可将新生成图片用于自定义礼物，经Fourthwall结账、印制和配送；正仅在美国推出。",
+      "details": {
+        "overview": "用户可将新生成图片用于自定义礼物，经Fourthwall结账、印制和配送；正仅在美国推出。",
+        "keyPoints": [
+          "Instant创建图片后用购物袋或Shop入口选商品、预览并结账。",
+          "只支持该聊天新创建图片；旧图需上传或从图库选择并要求重建，非全部商品种类可用。"
+        ]
+      },
+      "status": "已发布说明；逐步推出、资格或例外见详情。",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

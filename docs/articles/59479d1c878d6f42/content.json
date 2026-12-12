@@ -1,0 +1,22 @@
+{
+  "id": "59479d1c878d6f42",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "GPT-6.3 Astra 支持上传视频理解",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#video-understanding-20261211",
+  "date": "2026-12-11",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "GPT-6.3 Astra 支持上传视频理解",
+  "summary": "符合资格Plus、Pro、Business与Enterprise用户可在Work与Codex用视频理解分析上传录屏等文件。",
+  "details": {
+    "overview": "符合资格Plus、Pro、Business与Enterprise用户可在Work与Codex用视频理解分析上传录屏等文件。",
+    "keyPoints": [
+      "可结合时间戳询问画面及声音；结果可能不完整或错误，重要细节对照原视频。",
+      "Work与Codex音视频权限可不同，受客户端、模型及工作区设置影响。"
+    ]
+  },
+  "status": "已发布说明；逐步推出、资格或例外见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

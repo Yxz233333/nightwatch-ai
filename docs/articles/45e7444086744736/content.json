@@ -1,0 +1,28 @@
+{
+  "id": "45e7444086744736",
+  "section": "news",
+  "category": "模型动态",
+  "title": "GPT-6.3 Astra 正式发布",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "date": "2026-12-12",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-11T19:00:00+00:00",
+  "recommendedOn": "2026-12-12",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Introducing GPT‑6.3 Astra",
+  "titleZh": "GPT-6.3 Astra 正式发布",
+  "summary": "OpenAI发布GPT-6.3 Astra并逐步在ChatGPT、Codex及API提供。",
+  "details": {
+    "overview": "OpenAI发布GPT-6.3 Astra并逐步在ChatGPT、Codex及API提供。官方报告编码、视觉与多模态进展，基准优势限具体测试，不能称所有基准全面领先。",
+    "keyPoints": [
+      "Terminal-Bench 4.1官方成绩67.3%、每任务4.40美元，所述对比不外推其他榜单。",
+      "Astra系列此次可直接感知声音与运动，按需回看更高帧率片段或重听短对话；不是所有OpenAI模型首次支持多模态。",
+      "Codex及Responses API引入persistent mode，作者称可独立工作数小时、有时一天以上，非所有任务时长保证。",
+      "Plus、Pro、Business的6.3用量为6.2的三倍；API标准及Fast服务速度提高25%，每百万token输入8美元、缓存0.40美元、输出40美元。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
