@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T08:09:09+08:00",
+  "updatedAt": "2026-12-13T07:59:33+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-12",
+    "requestedThrough": "2026-12-13",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1324,
+      "Codex GitHub Releases": 1327,
       "NVIDIA 官方博客": 391,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
@@ -57,7 +57,7 @@
       "此前已核实内容": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 19,
+      "OpenAI 数学仓库": 31,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
@@ -85,13 +85,13 @@
       "ChatGPT Learn changelog": 1
     },
     "excludedNonAINews": 33,
-    "total": 4507,
+    "total": 4522,
     "byMonth": {
       "2026-12": {
         "news": 93,
-        "codex": 103,
+        "codex": 106,
         "chatgpt": 16,
-        "papers": 6
+        "papers": 18
       },
       "2026-11": {
         "codex": 76,
@@ -174,23 +174,23 @@
         "chatgpt": 9
       }
     },
-    "lastCheckedAt": "2026-12-12T08:09:09+08:00",
+    "lastCheckedAt": "2026-12-13T07:59:33+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-12T08:09:09+08:00",
-      "addedArticles": 17,
-      "recommendationsAdded": 2,
+      "checkedAt": "2026-12-13T07:59:33+08:00",
+      "addedArticles": 15,
+      "recommendationsAdded": 0,
       "checks": [
         {
-          "source": "ChatGPT / Codex",
-          "result": "补5项ChatGPT说明（6.3 Astra、音视频、语音退役例外及美国Images周边）；新增CLI0.177、0.176.1、0.177.1、0.177.3及178alpha3，177.2与179alpha1仅标签暂缓。"
-        },
-        {
-          "source": "OpenAI / Google / HF / Anthropic / Microsoft",
-          "result": "新增7篇资讯含NeurIPS历史补漏与风险报告。修订用量倍数、对齐评级未变、电网合成实验、留言板基线及PB复制测试口径。Anthropic采用正文12月10日，未伪造精确发布时间。微软直取403，网页原文回退核验。"
+          "source": "ChatGPT / Learn / Codex",
+          "result": "收录0.177.4与0.178.0-alpha.4、.5；逐页核对发布时间，正式版仅提供版本对比，测试版仅版本号。"
         },
         {
           "source": "OpenAI math",
-          "result": "目录blob仍4437c312534cbac5a213f2025c677db21a009a77，736篇仓库手稿及全库739篇论文保留。"
+          "result": "目录更新至e8bb2694a12b67458f60f2f4fe7b039e113f2893，748篇仓库手稿、379个结果族。新增12篇12月11日手稿，PDF均可读。三处旧标题与一处摘要为数学排版修订，原链接与ID保留。猜想证明均属待独立核验的作者主张。"
+        },
+        {
+          "source": "OpenAI / Anthropic / DeepMind / Google / HF / NVIDIA",
+          "result": "刷新可读索引，未核实应新增的独立资讯。"
         }
       ],
       "partialSources": [
@@ -199,18 +199,14 @@
           "result": "HTTP403。"
         },
         {
-          "url": "https://qwen.ai/research",
-          "result": "无可读正文。"
-        },
-        {
-          "url": "https://www.minimax.io/news",
-          "result": "仅导航页脚。"
+          "url": "https://qwenlm.github.io/blog/",
+          "result": "页面可读，动态研究及新发布覆盖有限。"
         }
       ],
       "limitations": [
-        "保留2025-09-01起历史及稳定ID，不宣称全网穷尽。",
-        "滚动24小时推荐仅实际发布时刻，历史与日期未详不补位。",
-        "中文厂商动态页及Meta分页仍不完整。"
+        "延续2025-09-01起的已核实历史，不宣称全网穷尽。",
+        "未用旧闻填充24小时推荐。",
+        "Meta、微软其他频道及中文厂商覆盖有限。"
       ]
     }
   },
@@ -105503,6 +105499,417 @@
         ]
       },
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "e63b5d6aa5974c66",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.4 测试版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T17:32:19Z",
+      "releaseChannel": "prerelease"
+    },
+    {
+      "id": "30099bb6ff0aee6d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.5 测试版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T20:04:12Z",
+      "releaseChannel": "prerelease"
+    },
+    {
+      "id": "2afa9ae4399dfb4a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.4 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.4 正式版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。官方正文仅提供版本对比链接。",
+        "keyPoints": [
+          "官方正文仅提供版本对比链接。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "releaseChannel": "stable"
+    },
+    {
+      "id": "d03d2c1a1d53bee5",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "算术张量几何",
+      "url": "https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Arithmetic tensor geometry",
+      "abstractEnglish": "We study how accurately an algebraic tensor can reproduce shared indices at one embedding of a number field when it admits simple approximations at other places. Place the tensor factors at points of a plane. The cost of a shared index is half the perimeter of the convex hull of its points times the binary logarithm of the number of possible values. A wire shares an index between two points. In this case the half-perimeter is their distance. Costs add under tensor product. Let <i>Y</i> be a product of shared indices of total cost <i>w</i>. Approximate <i>Y</i><sup>⊗<i>n</i></sup> by a dyadic tensor that is a sum of subexponentially many images of wire products under linear maps acting separately at each point. Allow two errors, one tending to zero in relative Euclidean norm and one with entries divisible by 2<sup><i>q</i></sup> for an integer <i>q</i> ≥ 1. If the dyadic tensor has <i>o</i>(<i>q</i>) binary fractional places, some wire product costs at least <i>nw</i> − <i>o</i>(<i>n</i>). Thus sharing <i>n</i> bits among the vertices of a unit equilateral triangle requires at least 3<i>n</i>/2 − <i>o</i>(<i>n</i>) bits of wire capacity in some summand. We apply the bound to limit the accuracy of simultaneous approximations at archimedean places and at places above a fixed prime.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "算术张量几何",
+      "details": {
+        "overview": "稿件研究代数张量在一个数域的某个嵌入处复现共享指标时的精度问题：当张量在其他位点存在简单逼近时，它能多准确地复现这些共享指标。作者把张量因子放在平面上，用其点集凸包半周长乘以取值个数的二进制对数来定义共享指标的成本，并证明在允许两类误差、且二进制张量小数位为 o(q) 的条件下，某个线乘积的成本至少为 nw−o(n)；以单位等边三角形三顶点共享 n 位为例，需至少 3n/2−o(n) 位线容量。作者据此限制阿基米德位点与固定素数上方位点同时逼近的精度。",
+        "keyPoints": [
+          "以平面点集凸包半周长乘取值个数的二进制对数定义共享指标成本，线连接两点时即为两点距离。",
+          "在两类误差与 o(q) 位二进制小数的条件下，证明某线乘积成本至少为 nw−o(n)。",
+          "单位等边三角形三顶点共享 n 位需至少 3n/2−o(n) 位线容量，并用于限制同时逼近精度。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "稿件研究代数张量在一个数域的某个嵌入处复现共享指标时的精度问题：当张量在其他位点存在简单逼近时，它能多准确地复现这些共享指标。"
+    },
+    {
+      "id": "33d98eeded251ba4",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "张量与霍奇滤过的阿代尔比较",
+      "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Adelic comparison for tensors and Hodge filtrations",
+      "abstractEnglish": "We extend the product formula to a comparison of tensor measurements that are additive under tensor product. We place the factors of a tensor over a totally imaginary number field at points of a plane. For a nonzero matrix placed at two points a unit distance apart, the global measurement is the logarithm of its rank. For each λ &gt; 0 we construct a distribution of local measurements at each place. For a nonzero tensor the local value is at most the global value plus λ times the logarithm of the local coefficient norm. The weighted sum of the expected gaps in these bounds is at most λ times the logarithmic height of the tensor. We compare Hodge filtrations of polarized integral variations of weight zero on punctured lines. Fix two sets of embeddings and a bounded list of admissible tests. Under the hypotheses of Section H1, including a height bound, we choose one embedding from each set at each scale. The same pair works for every test in the list. For each test, the normalized squared displacements of the encoded filtration at the two embeddings have the same limit along a fixed nonprincipal ultrafilter.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "张量与霍奇滤过的阿代尔比较",
+      "details": {
+        "overview": "稿件提出将乘积公式推广到在张量积下可加的张量度量比较。作者把全虚数域上张量的各因子置于平面上的点，对相距单位长度的两个点上的非零矩阵，整体度量取为其秩的对数；并对每个λ>0构造各素位局部度量的分布，声称非零张量的局部值不超过整体值加λ倍局部系数范数的对数，且这些界中期望间隙的加权和不超过λ倍张量对数高度。文中还比较穿孔直线上权零极化整变化的Hodge滤子，在H1节假设（含高度界）下于每个尺度从两组嵌入中各选一个，使同一对嵌入对列表中每个检验都适用，并称编码滤子在这两个嵌入处的归一化平方位移沿固定非主超滤子有相同极限。",
+        "keyPoints": [
+          "将乘积公式推广为张量积下可加的张量度量比较，整体度量取矩阵秩的对数。",
+          "对每个λ>0构造局部度量分布，声称局部值受整体值加λ倍局部系数范数对数控制。",
+          "在H1节假设下选取嵌入对，使Hodge滤子的归一化平方位移沿非主超滤子同极限。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "稿件提出将乘积公式推广到在张量积下可加的张量度量比较。"
+    },
+    {
+      "id": "1214a580d586a017",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "单值化与周期之间的代数关系",
+      "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Monodromy and algebraic relations among periods",
+      "abstractEnglish": "We study polynomial relations over the algebraic numbers among periods of smooth quasi-projective varieties over number fields, including periods relative to smooth divisors. We allow systems built from their cohomology and Tate lines by sums, tensor products and subquotients with compatible Betti, de Rham and 2-adic maps. We prove that the connected 2-adic algebraic monodromy group is defined over the rationals in Betti coordinates and that every such relation holds on the entire orbit of the period matrix under this group. The dimension of the group therefore gives a lower bound for the transcendence degree of the period matrix. For an elliptic curve over a number field with no geometric complex multiplication, the two periods and two quasiperiods are algebraically independent. In families we bound the mean order of vanishing of functions by studying the arithmetic translates of a single evaluation. We compare a finite list of filtrations simultaneously using the same embeddings.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "单值化与周期之间的代数关系",
+      "details": {
+        "overview": "该稿件研究数域上光滑拟射影簇的周期（含相对于光滑除子的周期）在代数数上的多项式关系。作者允许由上同调与Tate线经和、张量积及子商构造的系统，并配备相容的Betti、de Rham与2-adic映射。摘要表示，作者证明了连通的2-adic代数单值化群在Betti坐标下可由有理数定义，且每个此类关系在该群作用于周期矩阵的整个轨道上成立，因此群的维数给出周期矩阵超越次数的下界。作者还声称，对无几何复乘的数域上椭圆曲线，两个周期与两个拟周期代数无关；并在族的情形通过研究单个赋值点的算术平移来界定函数平均消没阶。",
+        "keyPoints": [
+          "证明连通2-adic代数单值化群在Betti坐标下由有理数定义，关系在其轨道上保持。",
+          "由单值化群维数得到周期矩阵超越次数的下界。",
+          "声称无几何复乘的椭圆曲线的两周期与两拟周期代数无关。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究数域上光滑拟射影簇的周期（含相对于光滑除子的周期）在代数数上的多项式关系。"
+    },
+    {
+      "id": "f583dc8fbc2c417c",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Schanuel猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Schanuel’s conjecture",
+      "abstractEnglish": "We prove Schanuel’s conjecture. If <i>m</i> complex numbers are linearly independent over the rationals, then among these numbers and their exponentials at least <i>m</i> are algebraically independent over ℚ. In particular, <i>e</i>, π, log π, <i>e</i><sup>π</sup>, π<sup><i>e</i></sup> are jointly algebraically independent. We also prove the four exponentials conjecture and its strong form. By a theorem of Macintyre and Wilkie, Schanuel’s conjecture implies that the first-order theory of the real exponential field is decidable. The proof treats <i>z</i> as an integral of <i>du</i>/<i>u</i> along a path from 1 to <i>e</i><sup><i>z</i></sup> and uses arithmetic estimates for periods.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Schanuel猜想",
+      "details": {
+        "overview": "该稿件声称证明了Schanuel猜想：若m个复数在有理数上线性无关，则这些数与其指数中至少有m个在ℚ上代数无关；摘要还称由此可得e、π、log π、e^π、π^e联合代数无关，并证明四指数猜想及其强形式。作者表示证明把z视为沿1到e^z路径对du/u的积分，并使用周期的算术估计；并援引Macintyre与Wilkie定理说明该猜想蕴含实指数域一阶理论可判定。上述结果尚未经本站独立验证。",
+        "keyPoints": [
+          "稿件声称证明Schanuel猜想，并推出e、π、log π、e^π、π^e联合代数无关。",
+          "摘要称同时证明四指数猜想及其强形式。",
+          "证明思路为将z写成沿路径的du/u积分，并使用周期的算术估计。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称证明了Schanuel猜想：若m个复数在有理数上线性无关，则这些数与其指数中至少有m个在ℚ上代数无关；摘要还称由此可得e、π、log π、e^π、π^e联合代数无关，并证明四指数猜想及其强形式。"
+    },
+    {
+      "id": "579182c63b163499",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "阿贝尔簇的Mumford–Tate猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Mumford–Tate conjecture for abelian varieties",
+      "abstractEnglish": "We prove the Mumford–Tate conjecture for abelian varieties over number fields at every prime. For such an abelian variety <i>A</i>, the full period matrix of <i>H</i><sup>1</sup>(<i>A</i>) has transcendence degree over the algebraic numbers equal to the dimension of the Mumford–Tate group of <i>A</i>. By specialization and Jossen’s reduction to the abelian case we obtain the conjecture for 1-motives over finitely generated subfields of ℂ.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "阿贝尔簇的Mumford–Tate猜想",
+      "details": {
+        "overview": "该稿件研究数域上阿贝尔簇的Mumford–Tate猜想，作者声称已在所有素数处证明该猜想。摘要表示，对数域上的阿贝尔簇A，其H^1(A)的完整周期矩阵在代数数上的超越次数等于A的Mumford–Tate群的维数。作者还称，借助特殊化与Jossen将问题归约到阿贝尔簇情形的结果，得到有限生成ℂ子域上1-动机的相应猜想。该结果若成立，将为算术几何中关于伽罗瓦表示像与周期关系的核心问题提供统一处理；但这是AI产生的研究手稿，尚未经本站独立验证或同行评议。",
+        "keyPoints": [
+          "作者声称在所有素数处证明了数域上阿贝尔簇的Mumford–Tate猜想。",
+          "核心陈述：H^1(A)完整周期矩阵的超越次数等于Mumford–Tate群的维数。",
+          "经特殊化与Jossen归约，称得到有限生成ℂ子域上1-动机的猜想。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究数域上阿贝尔簇的Mumford–Tate猜想，作者声称已在所有素数处证明该猜想。"
+    },
+    {
+      "id": "d8a3947753ed0063",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "奇数zeta值的代数独立性",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Algebraic independence of odd zeta values",
+      "abstractEnglish": "We prove that π, ζ(3), ζ(5), … are algebraically independent over the algebraic numbers. We also prove that the multiple zeta values indexed by words in 2 and 3, including the empty word, form a basis for the algebra of multiple zeta values over either ℚ or the algebraic numbers. In particular, its dimension in weight <i>w</i> is the coefficient of <i>t</i><sup><i>w</i></sup> in 1/(1 − <i>t</i><sup>2</sup> − <i>t</i><sup>3</sup>), as Zagier conjectured over ℚ.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "奇数zeta值的代数独立性",
+      "details": {
+        "overview": "该稿件研究zeta值之间的代数关系，作者声称证明了π、ζ(3)、ζ(5)……在代数数域上代数独立，并称由2和3构成的词（含空词）所索引的多重zeta值构成多重zeta值代数在ℚ或代数数上的基，从而重量w的维数等于1/(1−t²−t³)中t^w的系数，与Zagier在ℚ上的猜想一致。若成立，这将刻画多重zeta值代数的结构。需注意：这是AI产生的手稿，结果尚未经本站独立验证，也未表明已同行评议。",
+        "keyPoints": [
+          "作者声称π与所有奇数zeta值在代数数上代数独立。",
+          "声称由2和3构成的词索引的多重zeta值构成代数基。",
+          "重量w的维数等于1/(1−t²−t³)中t^w的系数，对应Zagier猜想。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究zeta值之间的代数关系，作者声称证明了π、ζ(3)、ζ(5)……在代数数域上代数独立，并称由2和3构成的词（含空词）所索引的多重zeta值构成多重zeta值代数在ℚ或代数数上的基，从而重量w的维数等于1/(1−t²−t³)中t^w的系数，与Zagier在ℚ上的猜想一致。"
+    },
+    {
+      "id": "8c552cd84ef8f288",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Leopoldt 与 Gross–Kuz'min 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The conjectures of Leopoldt and Gross–Kuz’min",
+      "abstractEnglish": "Fix a prime <i>p</i> and normalize the <i>p</i>-adic logarithm by log<sub><i>p</i></sub> <i>p</i> = 0. Let <i>L</i><sub>1</sub>, …, <i>L</i><sub><i>s</i></sub> be <i>p</i>-adic logarithms of nonzero algebraic numbers. We prove that if the <i>L</i><sub><i>i</i></sub> are linearly independent over ℚ, then they are algebraically independent over the algebraic numbers. For an arbitrary list, the rational linear relations among the <i>L</i><sub><i>i</i></sub> generate the ideal of polynomial relations over the algebraic numbers. We deduce the regulator rank formulas conjectured by Leopoldt and Gross–Kuz’min for every number field and every prime. For totally odd Artin representations over totally real fields, we also prove Gross’s formulas for the order of vanishing and the leading term at zero of the associated <i>p</i>-adic <i>L</i>-functions. We prove the <i>p</i>-adic four exponentials conjecture on the disc of convergence of the exponential.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Leopoldt 与 Gross–Kuz'min 猜想",
+      "details": {
+        "overview": "稿件研究 p 进对数的代数独立性：固定素数 p 并将 p 进对数正规化为 log_p p = 0，取非零代数数的 p 进对数 L_1,…,L_s。作者声称证明了若这些 L_i 在 ℚ 上线性无关，则它们在代数数上代数无关；对任意列表，L_i 间的有理线性关系生成其多项式关系理想。由此作者声称推出对每个数域和每个素数成立的 Leopoldt 与 Gross–Kuz'min 调节子秩公式，并对全实域上的全奇 Artin 表示证明 Gross 关于 p 进 L 函数在零点消没阶与首项的公式，以及在指数收敛圆盘上的 p 进四指数猜想。",
+        "keyPoints": [
+          "作者声称：ℚ 上线性无关的 p 进对数在代数数上代数无关。",
+          "任意列表中，有理线性关系生成多项式关系理想。",
+          "由此推出 Leopoldt 与 Gross–Kuz'min 的调节子秩公式。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "稿件研究 p 进对数的代数独立性：固定素数 p 并将 p 进对数正规化为 log_p p = 0，取非零代数数的 p 进对数 L_1,…,L_s。"
+    },
+    {
+      "id": "9a2d677fd2023fed",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "p进Schanuel猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The p-adic Schanuel conjecture",
+      "abstractEnglish": "We prove the full <i>p</i>-adic Schanuel conjecture for every prime <i>p</i>. Let <i>z</i><sub>1</sub>, …, <i>z</i><sub><i>n</i></sub> lie in the open disk of convergence of the <i>p</i>-adic exponential in ℂ<sub><i>p</i></sub>. If the <i>z</i><sub><i>i</i></sub> are linearly independent over ℚ, at least <i>n</i> of the 2<i>n</i> numbers <i>z</i><sub><i>i</i></sub>, exp<sub><i>p</i></sub>(<i>z</i><sub><i>i</i></sub>) are algebraically independent over ℚ. For arbitrary <i>z</i><sub><i>i</i></sub> in the disk, the transcendence degree is the sum of two dimensions. One is the dimension of the rational span of the <i>z</i><sub><i>i</i></sub>. The other is the local dimension of the intersection of the exponential graph with the algebraic locus of the point over the algebraic numbers. On a fixed variety of dimension <i>D</i> over the algebraic numbers, only finitely many graph points have arguments spanning a rational vector space of dimension <i>D</i>.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "p进Schanuel猜想",
+      "details": {
+        "overview": "该稿件声称对每个素数p证明了完整的p进Schanuel猜想。摘要设定z₁,…,zₙ位于ℂₚ中p进指数收敛开圆盘内：若这些zᵢ在ℚ上线性无关，则2n个数zᵢ与expₚ(zᵢ)中至少有n个在ℚ上代数无关；对任意zᵢ，超越次数等于两个维数之和，即zᵢ有理张成空间的维数，与指数图同该点代数轨迹交集的局部维数。作者还称在维数D的固定代数簇上，仅有有限个图点的参数张成D维有理空间。该结果若成立，将为p进超越数论提供统一框架，但尚未经独立验证或同行评议。",
+        "keyPoints": [
+          "稿件声称对每个素数p证明完整p进Schanuel猜想，尚待独立验证。",
+          "线性无关情形下，2n个数中至少n个在ℚ上代数无关。",
+          "一般情形超越次数分解为有理张成维数与局部交维数之和。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称对每个素数p证明了完整的p进Schanuel猜想。"
+    },
+    {
+      "id": "e4077111d5b66d67",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "abc猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The abc conjecture",
+      "abstractEnglish": "For coprime positive integers <i>a</i>, <i>b</i>, <i>c</i> with <i>a</i> + <i>b</i> = <i>c</i> we give an explicit upper bound for <i>c</i>/rad(<i>abc</i>)<sup>1+ε</sup> for each real ε &gt; 0, where the radical counts each prime factor once. For rational ε &gt; 0 we show how to compute the least such bound. These results use the effective truncated Vojta inequality and its numerical specialization to the line marked at 0, 1, ∞. An independent proof of the <i>abc</i> conjecture gives an explicit bound on the number of dyadic intervals of logarithmic height containing triples with rad(<i>abc</i>) ≤ <i>c</i><sup>1−η</sup> for fixed 0 &lt; η &lt; 1. We also prove a height inequality for marked curves over number fields of bounded degree, counting each prime of contact once. With the ambient dimension, curve degree, number and degrees of the equations, and number of marks bounded, the error is linear in the heights of the equations and marks and in the logarithmic root discriminant. In particular, we prove the <i>abc</i> conjecture over every fixed number field.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "abc猜想",
+      "details": {
+        "overview": "该稿件研究互素正整数a、b、c满足a+b=c时的abc猜想，其中rad(abc)为abc的不同素因子之积。作者声称对每个实数ε>0给出c/rad(abc)^(1+ε)的显式上界，并对有理ε说明如何计算最小上界；方法基于有效截断Vojta不等式及其在0、1、∞标记直线上的数值特化。稿件还给出标记曲线上高度不等式，并声称在每个固定数域上证明abc猜想。这些结果尚未经独立验证。",
+        "keyPoints": [
+          "对互素a+b=c，作者声称给出c/rad(abc)^(1+ε)的显式上界，ε为任意正实数。",
+          "方法依赖有效截断Vojta不等式及其在标记为0、1、∞的直线上的数值特化。",
+          "作者进一步声称证明有界次数数域上标记曲线的高度不等式，并由此在每个固定数域上证明abc猜想。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究互素正整数a、b、c满足a+b=c时的abc猜想，其中rad(abc)为abc的不同素因子之积。"
+    },
+    {
+      "id": "9ba8e2e7fdbb99a6",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Vojta猜想与强Bombieri–Lang",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vojta’s conjecture and strong Bombieri–Lang",
+      "abstractEnglish": "We prove an effective form of Vojta’s truncated height conjecture over number fields. For points of bounded degree we compute both a proper exceptional set and an additive constant. Each nonexcluded prime of contact with the boundary counts once, and the logarithmic root discriminant has coefficient one. On the three-marked line we obtain effective <i>abc</i> and give an explicit bound for integer triples. We also prove Lang’s geometric conjecture. On a projective variety of general type over an algebraically closed field of characteristic zero, the union of positive-dimensional subvarieties that fail to be of general type is a proper closed subset. For projective pairs of log general type we bound an ample height in terms of the truncated count and discriminant outside a single geometric exceptional locus. We deduce strong Bombieri–Lang over finitely generated fields of characteristic zero and finiteness of integral points off the same locus over finitely generated rings.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Vojta猜想与强Bombieri–Lang",
+      "details": {
+        "overview": "该稿件研究数域上Vojta截断高度猜想，作者声称证明了其有效形式：对次数有界的点，给出一个真例外集与一个加性常数，边界接触的非例外素数各计一次，对数根判别式系数为一。在三标记直线上，稿件称得到有效abc并给出整数三元组的显式界。作者还声称证明Lang几何猜想：特征零代数闭域上一般型射影簇中，非一般型的正维子簇之并是真闭子集；并对对数一般型射影对，在单一几何例外轨迹外以截断计数和判别式界定丰沛高度，进而推出有限生成域上的强Bombieri–Lang及有限生成环上积分点的有限性。",
+        "keyPoints": [
+          "作者声称证明数域上Vojta截断高度猜想的有效形式，并计算真例外集与加性常数。",
+          "在三标记直线上，稿件称得到有效abc及整数三元组的显式界。",
+          "由对数一般型射影对的高度界，推出强Bombieri–Lang与积分点有限性。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件研究数域上Vojta截断高度猜想，作者声称证明了其有效形式：对次数有界的点，给出一个真例外集与一个加性常数，边界接触的非例外素数各计一次，对数根判别式系数为一。"
+    },
+    {
+      "id": "b937571a4c8ce139",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "混合志村簇上的有效 Zilber–Pink 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Effective Zilber–Pink for mixed Shimura varieties",
+      "abstractEnglish": "We prove an effective form of Pink’s conjecture for complex mixed Shimura varieties. Fix such a variety and a locally closed embedding in projective space. The defect of an irreducible subvariety is its codimension in its special closure, the smallest special subvariety containing it. An irreducible subvariety closed in a locally closed subset <i>Y</i> is optimal if its defect is less than that of every strictly larger irreducible subvariety closed in <i>Y</i>. For irreducible <i>Y</i> we bound the sum of the degrees of its optima, including points, by a recursive function of deg <i>Y</i>. On a connected component at congruence level, with embedding and <i>Y</i> over the algebraic numbers, we list each optimum with its defect and special closure, even for reducible <i>Y</i>.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "混合志村簇上的有效 Zilber–Pink 猜想",
+      "details": {
+        "overview": "该稿件针对复混合Shimura簇证明Pink猜想的一种有效形式。作者固定此类簇及其在射影空间中的局部闭嵌入，用子簇在其特殊闭包中的余维数定义“缺陷”，并称缺陷小于Y内所有严格更大子簇者为“最优子簇”。摘要表示，对不可约Y，其全部最优子簇（含点）的次数之和可由deg Y的递归函数控制；在余模层面的连通分支上，若嵌入与Y定义在代数数上，则可列出每个最优子簇及其缺陷与特殊闭包，即使Y可约。结果尚未经本站独立验证。",
+        "keyPoints": [
+          "以特殊闭包中的余维数定义子簇缺陷，并据此定义最优子簇。",
+          "对不可约Y，用deg Y的递归函数控制其最优子簇次数之和。",
+          "在代数数域情形下可列出最优子簇的缺陷与特殊闭包，允许Y可约。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件针对复混合Shimura簇证明Pink猜想的一种有效形式。"
+    },
+    {
+      "id": "5a5270d82045f7eb",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Dedekind zeta 函数的扩展黎曼假设",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+      "date": "2026-12-11",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The extended Riemann hypothesis for Dedekind zeta functions",
+      "abstractEnglish": "We give a proof of the extended Riemann hypothesis for Dedekind zeta functions. For every number field <i>K</i>, each zero of ζ<sub><i>K</i></sub>(<i>s</i>) in 0 &lt; Re <i>s</i> &lt; 1 has real part 1/2.",
+      "subjectDetail": "算术张量几何与数论猜想",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Dedekind zeta 函数的扩展黎曼假设",
+      "details": {
+        "overview": "该稿件声称给出了 Dedekind zeta 函数扩展黎曼假设的一个证明。摘要表示，对每个数域 K，ζ_K(s) 在 0 < Re s < 1 内的每个零点的实部均为 1/2。这一表述若成立，将把经典黎曼假设推广到任意数域的 Dedekind zeta 函数；但需注意，该结果是作者声称的证明，尚未经本站独立验证，也不表示已通过同行评议，因此不能视为已获确认的结论。",
+        "keyPoints": [
+          "稿件声称证明了 Dedekind zeta 函数的扩展黎曼假设。",
+          "摘要表示：对每个数域 K，ζ_K(s) 在 0<Re s<1 内零点的实部均为 1/2。",
+          "该结果为作者声称，尚未经独立验证或同行评议。",
+          "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "summary": "该稿件声称给出了 Dedekind zeta 函数扩展黎曼假设的一个证明。"
     }
   ]
 }
