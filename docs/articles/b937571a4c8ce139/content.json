@@ -1,0 +1,30 @@
+{
+  "id": "b937571a4c8ce139",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "混合志村簇上的有效 Zilber–Pink 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Effective Zilber–Pink for mixed Shimura varieties",
+  "abstractEnglish": "We prove an effective form of Pink’s conjecture for complex mixed Shimura varieties. Fix such a variety and a locally closed embedding in projective space. The defect of an irreducible subvariety is its codimension in its special closure, the smallest special subvariety containing it. An irreducible subvariety closed in a locally closed subset <i>Y</i> is optimal if its defect is less than that of every strictly larger irreducible subvariety closed in <i>Y</i>. For irreducible <i>Y</i> we bound the sum of the degrees of its optima, including points, by a recursive function of deg <i>Y</i>. On a connected component at congruence level, with embedding and <i>Y</i> over the algebraic numbers, we list each optimum with its defect and special closure, even for reducible <i>Y</i>.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "混合志村簇上的有效 Zilber–Pink 猜想",
+  "details": {
+    "overview": "该稿件针对复混合Shimura簇证明Pink猜想的一种有效形式。作者固定此类簇及其在射影空间中的局部闭嵌入，用子簇在其特殊闭包中的余维数定义“缺陷”，并称缺陷小于Y内所有严格更大子簇者为“最优子簇”。摘要表示，对不可约Y，其全部最优子簇（含点）的次数之和可由deg Y的递归函数控制；在余模层面的连通分支上，若嵌入与Y定义在代数数上，则可列出每个最优子簇及其缺陷与特殊闭包，即使Y可约。结果尚未经本站独立验证。",
+    "keyPoints": [
+      "以特殊闭包中的余维数定义子簇缺陷，并据此定义最优子簇。",
+      "对不可约Y，用deg Y的递归函数控制其最优子簇次数之和。",
+      "在代数数域情形下可列出最优子簇的缺陷与特殊闭包，允许Y可约。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件针对复混合Shimura簇证明Pink猜想的一种有效形式。",
+  "interest": []
+}

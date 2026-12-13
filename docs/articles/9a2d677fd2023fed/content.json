@@ -1,0 +1,30 @@
+{
+  "id": "9a2d677fd2023fed",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "p进Schanuel猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The p-adic Schanuel conjecture",
+  "abstractEnglish": "We prove the full <i>p</i>-adic Schanuel conjecture for every prime <i>p</i>. Let <i>z</i><sub>1</sub>, …, <i>z</i><sub><i>n</i></sub> lie in the open disk of convergence of the <i>p</i>-adic exponential in ℂ<sub><i>p</i></sub>. If the <i>z</i><sub><i>i</i></sub> are linearly independent over ℚ, at least <i>n</i> of the 2<i>n</i> numbers <i>z</i><sub><i>i</i></sub>, exp<sub><i>p</i></sub>(<i>z</i><sub><i>i</i></sub>) are algebraically independent over ℚ. For arbitrary <i>z</i><sub><i>i</i></sub> in the disk, the transcendence degree is the sum of two dimensions. One is the dimension of the rational span of the <i>z</i><sub><i>i</i></sub>. The other is the local dimension of the intersection of the exponential graph with the algebraic locus of the point over the algebraic numbers. On a fixed variety of dimension <i>D</i> over the algebraic numbers, only finitely many graph points have arguments spanning a rational vector space of dimension <i>D</i>.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "p进Schanuel猜想",
+  "details": {
+    "overview": "该稿件声称对每个素数p证明了完整的p进Schanuel猜想。摘要设定z₁,…,zₙ位于ℂₚ中p进指数收敛开圆盘内：若这些zᵢ在ℚ上线性无关，则2n个数zᵢ与expₚ(zᵢ)中至少有n个在ℚ上代数无关；对任意zᵢ，超越次数等于两个维数之和，即zᵢ有理张成空间的维数，与指数图同该点代数轨迹交集的局部维数。作者还称在维数D的固定代数簇上，仅有有限个图点的参数张成D维有理空间。该结果若成立，将为p进超越数论提供统一框架，但尚未经独立验证或同行评议。",
+    "keyPoints": [
+      "稿件声称对每个素数p证明完整p进Schanuel猜想，尚待独立验证。",
+      "线性无关情形下，2n个数中至少n个在ℚ上代数无关。",
+      "一般情形超越次数分解为有理张成维数与局部交维数之和。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件声称对每个素数p证明了完整的p进Schanuel猜想。",
+  "interest": []
+}

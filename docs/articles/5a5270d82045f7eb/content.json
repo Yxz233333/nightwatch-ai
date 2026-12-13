@@ -1,0 +1,30 @@
+{
+  "id": "5a5270d82045f7eb",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Dedekind zeta 函数的扩展黎曼假设",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The extended Riemann hypothesis for Dedekind zeta functions",
+  "abstractEnglish": "We give a proof of the extended Riemann hypothesis for Dedekind zeta functions. For every number field <i>K</i>, each zero of ζ<sub><i>K</i></sub>(<i>s</i>) in 0 &lt; Re <i>s</i> &lt; 1 has real part 1/2.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Dedekind zeta 函数的扩展黎曼假设",
+  "details": {
+    "overview": "该稿件声称给出了 Dedekind zeta 函数扩展黎曼假设的一个证明。摘要表示，对每个数域 K，ζ_K(s) 在 0 < Re s < 1 内的每个零点的实部均为 1/2。这一表述若成立，将把经典黎曼假设推广到任意数域的 Dedekind zeta 函数；但需注意，该结果是作者声称的证明，尚未经本站独立验证，也不表示已通过同行评议，因此不能视为已获确认的结论。",
+    "keyPoints": [
+      "稿件声称证明了 Dedekind zeta 函数的扩展黎曼假设。",
+      "摘要表示：对每个数域 K，ζ_K(s) 在 0<Re s<1 内零点的实部均为 1/2。",
+      "该结果为作者声称，尚未经独立验证或同行评议。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件声称给出了 Dedekind zeta 函数扩展黎曼假设的一个证明。",
+  "interest": []
+}

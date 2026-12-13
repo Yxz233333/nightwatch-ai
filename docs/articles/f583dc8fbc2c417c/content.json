@@ -1,0 +1,30 @@
+{
+  "id": "f583dc8fbc2c417c",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Schanuel猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Schanuel’s conjecture",
+  "abstractEnglish": "We prove Schanuel’s conjecture. If <i>m</i> complex numbers are linearly independent over the rationals, then among these numbers and their exponentials at least <i>m</i> are algebraically independent over ℚ. In particular, <i>e</i>, π, log π, <i>e</i><sup>π</sup>, π<sup><i>e</i></sup> are jointly algebraically independent. We also prove the four exponentials conjecture and its strong form. By a theorem of Macintyre and Wilkie, Schanuel’s conjecture implies that the first-order theory of the real exponential field is decidable. The proof treats <i>z</i> as an integral of <i>du</i>/<i>u</i> along a path from 1 to <i>e</i><sup><i>z</i></sup> and uses arithmetic estimates for periods.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Schanuel猜想",
+  "details": {
+    "overview": "该稿件声称证明了Schanuel猜想：若m个复数在有理数上线性无关，则这些数与其指数中至少有m个在ℚ上代数无关；摘要还称由此可得e、π、log π、e^π、π^e联合代数无关，并证明四指数猜想及其强形式。作者表示证明把z视为沿1到e^z路径对du/u的积分，并使用周期的算术估计；并援引Macintyre与Wilkie定理说明该猜想蕴含实指数域一阶理论可判定。上述结果尚未经本站独立验证。",
+    "keyPoints": [
+      "稿件声称证明Schanuel猜想，并推出e、π、log π、e^π、π^e联合代数无关。",
+      "摘要称同时证明四指数猜想及其强形式。",
+      "证明思路为将z写成沿路径的du/u积分，并使用周期的算术估计。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件声称证明了Schanuel猜想：若m个复数在有理数上线性无关，则这些数与其指数中至少有m个在ℚ上代数无关；摘要还称由此可得e、π、log π、e^π、π^e联合代数无关，并证明四指数猜想及其强形式。",
+  "interest": []
+}

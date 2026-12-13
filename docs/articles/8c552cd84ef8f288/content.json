@@ -1,0 +1,30 @@
+{
+  "id": "8c552cd84ef8f288",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Leopoldt 与 Gross–Kuz'min 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The conjectures of Leopoldt and Gross–Kuz’min",
+  "abstractEnglish": "Fix a prime <i>p</i> and normalize the <i>p</i>-adic logarithm by log<sub><i>p</i></sub> <i>p</i> = 0. Let <i>L</i><sub>1</sub>, …, <i>L</i><sub><i>s</i></sub> be <i>p</i>-adic logarithms of nonzero algebraic numbers. We prove that if the <i>L</i><sub><i>i</i></sub> are linearly independent over ℚ, then they are algebraically independent over the algebraic numbers. For an arbitrary list, the rational linear relations among the <i>L</i><sub><i>i</i></sub> generate the ideal of polynomial relations over the algebraic numbers. We deduce the regulator rank formulas conjectured by Leopoldt and Gross–Kuz’min for every number field and every prime. For totally odd Artin representations over totally real fields, we also prove Gross’s formulas for the order of vanishing and the leading term at zero of the associated <i>p</i>-adic <i>L</i>-functions. We prove the <i>p</i>-adic four exponentials conjecture on the disc of convergence of the exponential.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Leopoldt 与 Gross–Kuz'min 猜想",
+  "details": {
+    "overview": "稿件研究 p 进对数的代数独立性：固定素数 p 并将 p 进对数正规化为 log_p p = 0，取非零代数数的 p 进对数 L_1,…,L_s。作者声称证明了若这些 L_i 在 ℚ 上线性无关，则它们在代数数上代数无关；对任意列表，L_i 间的有理线性关系生成其多项式关系理想。由此作者声称推出对每个数域和每个素数成立的 Leopoldt 与 Gross–Kuz'min 调节子秩公式，并对全实域上的全奇 Artin 表示证明 Gross 关于 p 进 L 函数在零点消没阶与首项的公式，以及在指数收敛圆盘上的 p 进四指数猜想。",
+    "keyPoints": [
+      "作者声称：ℚ 上线性无关的 p 进对数在代数数上代数无关。",
+      "任意列表中，有理线性关系生成多项式关系理想。",
+      "由此推出 Leopoldt 与 Gross–Kuz'min 的调节子秩公式。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "稿件研究 p 进对数的代数独立性：固定素数 p 并将 p 进对数正规化为 log_p p = 0，取非零代数数的 p 进对数 L_1,…,L_s。",
+  "interest": []
+}

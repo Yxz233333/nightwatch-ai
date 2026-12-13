@@ -1,0 +1,30 @@
+{
+  "id": "1214a580d586a017",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "单值化与周期之间的代数关系",
+  "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Monodromy and algebraic relations among periods",
+  "abstractEnglish": "We study polynomial relations over the algebraic numbers among periods of smooth quasi-projective varieties over number fields, including periods relative to smooth divisors. We allow systems built from their cohomology and Tate lines by sums, tensor products and subquotients with compatible Betti, de Rham and 2-adic maps. We prove that the connected 2-adic algebraic monodromy group is defined over the rationals in Betti coordinates and that every such relation holds on the entire orbit of the period matrix under this group. The dimension of the group therefore gives a lower bound for the transcendence degree of the period matrix. For an elliptic curve over a number field with no geometric complex multiplication, the two periods and two quasiperiods are algebraically independent. In families we bound the mean order of vanishing of functions by studying the arithmetic translates of a single evaluation. We compare a finite list of filtrations simultaneously using the same embeddings.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "单值化与周期之间的代数关系",
+  "details": {
+    "overview": "该稿件研究数域上光滑拟射影簇的周期（含相对于光滑除子的周期）在代数数上的多项式关系。作者允许由上同调与Tate线经和、张量积及子商构造的系统，并配备相容的Betti、de Rham与2-adic映射。摘要表示，作者证明了连通的2-adic代数单值化群在Betti坐标下可由有理数定义，且每个此类关系在该群作用于周期矩阵的整个轨道上成立，因此群的维数给出周期矩阵超越次数的下界。作者还声称，对无几何复乘的数域上椭圆曲线，两个周期与两个拟周期代数无关；并在族的情形通过研究单个赋值点的算术平移来界定函数平均消没阶。",
+    "keyPoints": [
+      "证明连通2-adic代数单值化群在Betti坐标下由有理数定义，关系在其轨道上保持。",
+      "由单值化群维数得到周期矩阵超越次数的下界。",
+      "声称无几何复乘的椭圆曲线的两周期与两拟周期代数无关。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究数域上光滑拟射影簇的周期（含相对于光滑除子的周期）在代数数上的多项式关系。",
+  "interest": []
+}

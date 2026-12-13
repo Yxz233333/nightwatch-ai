@@ -1,0 +1,30 @@
+{
+  "id": "d8a3947753ed0063",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "奇数zeta值的代数独立性",
+  "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Algebraic independence of odd zeta values",
+  "abstractEnglish": "We prove that π, ζ(3), ζ(5), … are algebraically independent over the algebraic numbers. We also prove that the multiple zeta values indexed by words in 2 and 3, including the empty word, form a basis for the algebra of multiple zeta values over either ℚ or the algebraic numbers. In particular, its dimension in weight <i>w</i> is the coefficient of <i>t</i><sup><i>w</i></sup> in 1/(1 − <i>t</i><sup>2</sup> − <i>t</i><sup>3</sup>), as Zagier conjectured over ℚ.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "奇数zeta值的代数独立性",
+  "details": {
+    "overview": "该稿件研究zeta值之间的代数关系，作者声称证明了π、ζ(3)、ζ(5)……在代数数域上代数独立，并称由2和3构成的词（含空词）所索引的多重zeta值构成多重zeta值代数在ℚ或代数数上的基，从而重量w的维数等于1/(1−t²−t³)中t^w的系数，与Zagier在ℚ上的猜想一致。若成立，这将刻画多重zeta值代数的结构。需注意：这是AI产生的手稿，结果尚未经本站独立验证，也未表明已同行评议。",
+    "keyPoints": [
+      "作者声称π与所有奇数zeta值在代数数上代数独立。",
+      "声称由2和3构成的词索引的多重zeta值构成代数基。",
+      "重量w的维数等于1/(1−t²−t³)中t^w的系数，对应Zagier猜想。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究zeta值之间的代数关系，作者声称证明了π、ζ(3)、ζ(5)……在代数数域上代数独立，并称由2和3构成的词（含空词）所索引的多重zeta值构成多重zeta值代数在ℚ或代数数上的基，从而重量w的维数等于1/(1−t²−t³)中t^w的系数，与Zagier在ℚ上的猜想一致。",
+  "interest": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "33d98eeded251ba4",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "张量与霍奇滤过的阿代尔比较",
+  "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Adelic comparison for tensors and Hodge filtrations",
+  "abstractEnglish": "We extend the product formula to a comparison of tensor measurements that are additive under tensor product. We place the factors of a tensor over a totally imaginary number field at points of a plane. For a nonzero matrix placed at two points a unit distance apart, the global measurement is the logarithm of its rank. For each λ &gt; 0 we construct a distribution of local measurements at each place. For a nonzero tensor the local value is at most the global value plus λ times the logarithm of the local coefficient norm. The weighted sum of the expected gaps in these bounds is at most λ times the logarithmic height of the tensor. We compare Hodge filtrations of polarized integral variations of weight zero on punctured lines. Fix two sets of embeddings and a bounded list of admissible tests. Under the hypotheses of Section H1, including a height bound, we choose one embedding from each set at each scale. The same pair works for every test in the list. For each test, the normalized squared displacements of the encoded filtration at the two embeddings have the same limit along a fixed nonprincipal ultrafilter.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "张量与霍奇滤过的阿代尔比较",
+  "details": {
+    "overview": "稿件提出将乘积公式推广到在张量积下可加的张量度量比较。作者把全虚数域上张量的各因子置于平面上的点，对相距单位长度的两个点上的非零矩阵，整体度量取为其秩的对数；并对每个λ>0构造各素位局部度量的分布，声称非零张量的局部值不超过整体值加λ倍局部系数范数的对数，且这些界中期望间隙的加权和不超过λ倍张量对数高度。文中还比较穿孔直线上权零极化整变化的Hodge滤子，在H1节假设（含高度界）下于每个尺度从两组嵌入中各选一个，使同一对嵌入对列表中每个检验都适用，并称编码滤子在这两个嵌入处的归一化平方位移沿固定非主超滤子有相同极限。",
+    "keyPoints": [
+      "将乘积公式推广为张量积下可加的张量度量比较，整体度量取矩阵秩的对数。",
+      "对每个λ>0构造局部度量分布，声称局部值受整体值加λ倍局部系数范数对数控制。",
+      "在H1节假设下选取嵌入对，使Hodge滤子的归一化平方位移沿非主超滤子同极限。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "稿件提出将乘积公式推广到在张量积下可加的张量度量比较。",
+  "interest": []
+}

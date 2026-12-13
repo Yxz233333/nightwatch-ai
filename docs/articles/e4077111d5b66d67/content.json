@@ -1,0 +1,30 @@
+{
+  "id": "e4077111d5b66d67",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "abc猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The abc conjecture",
+  "abstractEnglish": "For coprime positive integers <i>a</i>, <i>b</i>, <i>c</i> with <i>a</i> + <i>b</i> = <i>c</i> we give an explicit upper bound for <i>c</i>/rad(<i>abc</i>)<sup>1+ε</sup> for each real ε &gt; 0, where the radical counts each prime factor once. For rational ε &gt; 0 we show how to compute the least such bound. These results use the effective truncated Vojta inequality and its numerical specialization to the line marked at 0, 1, ∞. An independent proof of the <i>abc</i> conjecture gives an explicit bound on the number of dyadic intervals of logarithmic height containing triples with rad(<i>abc</i>) ≤ <i>c</i><sup>1−η</sup> for fixed 0 &lt; η &lt; 1. We also prove a height inequality for marked curves over number fields of bounded degree, counting each prime of contact once. With the ambient dimension, curve degree, number and degrees of the equations, and number of marks bounded, the error is linear in the heights of the equations and marks and in the logarithmic root discriminant. In particular, we prove the <i>abc</i> conjecture over every fixed number field.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "abc猜想",
+  "details": {
+    "overview": "该稿件研究互素正整数a、b、c满足a+b=c时的abc猜想，其中rad(abc)为abc的不同素因子之积。作者声称对每个实数ε>0给出c/rad(abc)^(1+ε)的显式上界，并对有理ε说明如何计算最小上界；方法基于有效截断Vojta不等式及其在0、1、∞标记直线上的数值特化。稿件还给出标记曲线上高度不等式，并声称在每个固定数域上证明abc猜想。这些结果尚未经独立验证。",
+    "keyPoints": [
+      "对互素a+b=c，作者声称给出c/rad(abc)^(1+ε)的显式上界，ε为任意正实数。",
+      "方法依赖有效截断Vojta不等式及其在标记为0、1、∞的直线上的数值特化。",
+      "作者进一步声称证明有界次数数域上标记曲线的高度不等式，并由此在每个固定数域上证明abc猜想。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究互素正整数a、b、c满足a+b=c时的abc猜想，其中rad(abc)为abc的不同素因子之积。",
+  "interest": []
+}

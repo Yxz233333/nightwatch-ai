@@ -1,0 +1,30 @@
+{
+  "id": "9ba8e2e7fdbb99a6",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Vojta猜想与强Bombieri–Lang",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vojta’s conjecture and strong Bombieri–Lang",
+  "abstractEnglish": "We prove an effective form of Vojta’s truncated height conjecture over number fields. For points of bounded degree we compute both a proper exceptional set and an additive constant. Each nonexcluded prime of contact with the boundary counts once, and the logarithmic root discriminant has coefficient one. On the three-marked line we obtain effective <i>abc</i> and give an explicit bound for integer triples. We also prove Lang’s geometric conjecture. On a projective variety of general type over an algebraically closed field of characteristic zero, the union of positive-dimensional subvarieties that fail to be of general type is a proper closed subset. For projective pairs of log general type we bound an ample height in terms of the truncated count and discriminant outside a single geometric exceptional locus. We deduce strong Bombieri–Lang over finitely generated fields of characteristic zero and finiteness of integral points off the same locus over finitely generated rings.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Vojta猜想与强Bombieri–Lang",
+  "details": {
+    "overview": "该稿件研究数域上Vojta截断高度猜想，作者声称证明了其有效形式：对次数有界的点，给出一个真例外集与一个加性常数，边界接触的非例外素数各计一次，对数根判别式系数为一。在三标记直线上，稿件称得到有效abc并给出整数三元组的显式界。作者还声称证明Lang几何猜想：特征零代数闭域上一般型射影簇中，非一般型的正维子簇之并是真闭子集；并对对数一般型射影对，在单一几何例外轨迹外以截断计数和判别式界定丰沛高度，进而推出有限生成域上的强Bombieri–Lang及有限生成环上积分点的有限性。",
+    "keyPoints": [
+      "作者声称证明数域上Vojta截断高度猜想的有效形式，并计算真例外集与加性常数。",
+      "在三标记直线上，稿件称得到有效abc及整数三元组的显式界。",
+      "由对数一般型射影对的高度界，推出强Bombieri–Lang与积分点有限性。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "该稿件研究数域上Vojta截断高度猜想，作者声称证明了其有效形式：对次数有界的点，给出一个真例外集与一个加性常数，边界接触的非例外素数各计一次，对数根判别式系数为一。",
+  "interest": []
+}

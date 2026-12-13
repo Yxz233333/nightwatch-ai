@@ -1,0 +1,30 @@
+{
+  "id": "d03d2c1a1d53bee5",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "算术张量几何",
+  "url": "https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+  "date": "2026-12-11",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Arithmetic tensor geometry",
+  "abstractEnglish": "We study how accurately an algebraic tensor can reproduce shared indices at one embedding of a number field when it admits simple approximations at other places. Place the tensor factors at points of a plane. The cost of a shared index is half the perimeter of the convex hull of its points times the binary logarithm of the number of possible values. A wire shares an index between two points. In this case the half-perimeter is their distance. Costs add under tensor product. Let <i>Y</i> be a product of shared indices of total cost <i>w</i>. Approximate <i>Y</i><sup>⊗<i>n</i></sup> by a dyadic tensor that is a sum of subexponentially many images of wire products under linear maps acting separately at each point. Allow two errors, one tending to zero in relative Euclidean norm and one with entries divisible by 2<sup><i>q</i></sup> for an integer <i>q</i> ≥ 1. If the dyadic tensor has <i>o</i>(<i>q</i>) binary fractional places, some wire product costs at least <i>nw</i> − <i>o</i>(<i>n</i>). Thus sharing <i>n</i> bits among the vertices of a unit equilateral triangle requires at least 3<i>n</i>/2 − <i>o</i>(<i>n</i>) bits of wire capacity in some summand. We apply the bound to limit the accuracy of simultaneous approximations at archimedean places and at places above a fixed prime.",
+  "subjectDetail": "算术张量几何与数论猜想",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI产生的数学研究手稿；作者声称的结果尚未在本站独立验证，不表示已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "算术张量几何",
+  "details": {
+    "overview": "稿件研究代数张量在一个数域的某个嵌入处复现共享指标时的精度问题：当张量在其他位点存在简单逼近时，它能多准确地复现这些共享指标。作者把张量因子放在平面上，用其点集凸包半周长乘以取值个数的二进制对数来定义共享指标的成本，并证明在允许两类误差、且二进制张量小数位为 o(q) 的条件下，某个线乘积的成本至少为 nw−o(n)；以单位等边三角形三顶点共享 n 位为例，需至少 3n/2−o(n) 位线容量。作者据此限制阿基米德位点与固定素数上方位点同时逼近的精度。",
+    "keyPoints": [
+      "以平面点集凸包半周长乘取值个数的二进制对数定义共享指标成本，线连接两点时即为两点距离。",
+      "在两类误差与 o(q) 位二进制小数的条件下，证明某线乘积成本至少为 nw−o(n)。",
+      "单位等边三角形三顶点共享 n 位需至少 3n/2−o(n) 位线容量，并用于限制同时逼近精度。",
+      "这是AI研究手稿中的作者主张，仍需独立专家核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "summary": "稿件研究代数张量在一个数域的某个嵌入处复现共享指标时的精度问题：当张量在其他位点存在简单逼近时，它能多准确地复现这些共享指标。",
+  "interest": []
+}

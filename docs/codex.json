@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T00:09:13.760Z",
+  "syncedAt": "2026-12-12T23:59:39.079Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -34241,6 +34241,72 @@
       "publishedAt": "2026-12-11T00:32:06Z",
       "releaseChannel": "stable",
       "status": "已发布；详情与条件见原文。",
+      "interest": []
+    },
+    {
+      "id": "e63b5d6aa5974c66",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.4 测试版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T17:32:19Z",
+      "releaseChannel": "prerelease",
+      "interest": []
+    },
+    {
+      "id": "30099bb6ff0aee6d",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.5 测试版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T20:04:12Z",
+      "releaseChannel": "prerelease",
+      "interest": []
+    },
+    {
+      "id": "2afa9ae4399dfb4a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.177.4 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "date": "2026-12-13",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.177.4 正式版发布",
+      "summary": "该版本已发布。",
+      "details": {
+        "overview": "该版本已发布。官方正文仅提供版本对比链接。",
+        "keyPoints": [
+          "官方正文仅提供版本对比链接。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "releaseChannel": "stable",
       "interest": []
     }
   ]
