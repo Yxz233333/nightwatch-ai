@@ -1,0 +1,27 @@
+{
+  "id": "6be1466a8d6a6f27",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "保险是答案吗？",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "date": "2026-12-15",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-14T18:00:00+00:00",
+  "recommendedOn": "2026-12-15",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Is insurance the answer?",
+  "titleZh": "保险是答案吗？",
+  "summary": "OpenAI 的 Dean Ball 在文中讨论前沿 AI 治理中独立第三方技术评估的定位，提出以保险作为介于政府审批与纯咨询之间的机制。",
+  "details": {
+    "overview": "OpenAI 的 Dean Ball 在文中讨论前沿 AI 治理中独立第三方技术评估的定位，提出以保险作为介于政府审批与纯咨询之间的机制。作者认为，保险公司因自身承担赔付风险，有动力准确评估风险并选择真正独立的评估机构；若法律要求内部部署前沿智能体须投保，保险定价可间接影响研发节奏。作者同时承认该保险产品尚不存在，且保险无法覆盖恶意滥用、就业影响等风险。",
+    "keyPoints": [
+      "作者主张由保险公司而非 AI 企业选择独立评估机构，以降低行业俘获和政治干预风险。",
+      "作者提出对内部部署的前沿智能体投保，认为失控是二元状态，小额保单也能激励同等防护。",
+      "作者承认此类保险产品尚不存在，且保险无法解决恶意滥用、就业冲击等治理问题。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T23:59:39.079Z",
+  "syncedAt": "2026-12-14T23:57:37.432Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5873,6 +5873,48 @@
         ]
       },
       "status": "已发布说明；逐步推出、资格或例外见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "035658d6990778c8",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT 合并 Chat 与 Work 入口",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#unified-chat-work-20261214",
+      "date": "2026-12-14",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 合并 Chat 与 Work 入口",
+      "summary": "Chat 与 Work 合并到同一对话。Plus、Pro 与 Business 在移动端、网页和桌面逐步推出，Enterprise 将先进入 Beta。",
+      "details": {
+        "overview": "Chat 与 Work 合并到同一对话。Plus、Pro 与 Business 在移动端、网页和桌面逐步推出，Enterprise 将先进入 Beta。",
+        "keyPoints": [
+          "中等及以上推理可创建编辑云端文件并使用内置浏览器。",
+          "ChatGPT 与 Codex 共用额度，Instant 文字聊天仍不限量；桌面应用保留独立 Codex 入口。"
+        ]
+      },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "78f29b4af824cdae",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "Mac 版 ChatGPT 逐步推出 Skydive",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive-20261214",
+      "date": "2026-12-14",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "Mac 版 ChatGPT 逐步推出 Skydive",
+      "summary": "Skydive 经用户授权后可查看屏幕并指引或操作 Mac 应用。",
+      "details": {
+        "overview": "Skydive 经用户授权后可查看屏幕并指引或操作 Mac 应用。",
+        "keyPoints": [
+          "通过 Mac 应用侧栏启动，可用语音或文字指导，也可随时停止。",
+          "逐步向欧洲经济区、英国及瑞士之外的 Pro 用户，以及 ChatGPT 支持地区的 Business Premium 席位推出。"
+        ]
+      },
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

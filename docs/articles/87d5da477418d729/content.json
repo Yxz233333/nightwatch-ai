@@ -1,0 +1,27 @@
+{
+  "id": "87d5da477418d729",
+  "section": "news",
+  "category": "工具动态",
+  "title": "当AI模型持续变强时，企业应该投资什么？",
+  "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+  "date": "2026-12-15",
+  "source": "NVIDIA 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-14T17:00:57+00:00",
+  "recommendedOn": "2026-12-15",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "What Should Companies Invest in When AI Models Keep Getting Better?",
+  "titleZh": "当AI模型持续变强时，企业应该投资什么？",
+  "summary": "这篇NVIDIA Nemotron Labs博客文章讨论：模型每隔几个月就会升级，企业真正的长期优势在于用自有数据、任务和工作流持续对开放模型做后训练。",
+  "details": {
+    "overview": "这篇NVIDIA Nemotron Labs博客文章讨论：模型每隔几个月就会升级，企业真正的长期优势在于用自有数据、任务和工作流持续对开放模型做后训练。文章以Glean、CrowdStrike、Shopify等案例说明，企业应把内部评测、可观测性、复盘流程和部署后监控建成闭环，让专用模型随业务变化不断更新，从而在质量、成本和速度之间取得平衡。",
+    "keyPoints": [
+      "文章主张企业应投资内部评测、可观测性、复盘流程和部署后监控，形成持续后训练闭环。",
+      "Glean、CrowdStrike、Shopify等案例显示，专用开放模型可在特定任务上兼顾质量、延迟与成本。",
+      "作者建议从高频或高价值任务入手，先定义成功标准并测量现状，再决定是否后训练。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "78f29b4af824cdae",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "Mac 版 ChatGPT 逐步推出 Skydive",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive-20261214",
+  "date": "2026-12-14",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "Mac 版 ChatGPT 逐步推出 Skydive",
+  "summary": "Skydive 经用户授权后可查看屏幕并指引或操作 Mac 应用。",
+  "details": {
+    "overview": "Skydive 经用户授权后可查看屏幕并指引或操作 Mac 应用。",
+    "keyPoints": [
+      "通过 Mac 应用侧栏启动，可用语音或文字指导，也可随时停止。",
+      "逐步向欧洲经济区、英国及瑞士之外的 Pro 用户，以及 ChatGPT 支持地区的 Business Premium 席位推出。"
+    ]
+  },
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

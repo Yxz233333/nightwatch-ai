@@ -1,0 +1,25 @@
+{
+  "id": "d68542bd8e516b5b",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在 CodeRabbit，一位设计师用 Codex 将创意变成软件",
+  "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "date": "2026-12-14",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "titleZh": "在 CodeRabbit，一位设计师用 Codex 将创意变成软件",
+  "summary": "OpenAI 发布的案例介绍称，CodeRabbit 产品设计师 Isabella Wang 借助 Codex 将 Figma 设计转化为可交互预览、提交拉取请求并直接上线，不再依赖工程师交接。",
+  "details": {
+    "overview": "OpenAI 发布的案例介绍称，CodeRabbit 产品设计师 Isabella Wang 借助 Codex 将 Figma 设计转化为可交互预览、提交拉取请求并直接上线，不再依赖工程师交接。她入职首日即完成首个生产变更，并为评审评论设计了一只 ASCII 兔子加载动画，探索约 30 个方向后定稿。作者称该动画最终版本约用 20 分钟完成，并需适配 GitHub Markdown 的显示限制。",
+    "keyPoints": [
+      "设计师用 Codex 从 Figma 设计生成可交互预览，并自行提交 PR 上线。",
+      "作者称探索约 30 个动画方向后选定 ASCII 兔子，最终版本约耗时 20 分钟。",
+      "动画以 GIF 形式嵌入 GitHub Markdown，需适配颜色、文字样式与下拉菜单限制。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

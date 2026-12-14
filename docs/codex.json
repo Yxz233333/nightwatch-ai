@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T23:59:39.079Z",
+  "syncedAt": "2026-12-14T23:57:37.432Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -34307,6 +34307,94 @@
       },
       "publishedAt": "2026-12-12T21:59:07Z",
       "releaseChannel": "stable",
+      "interest": []
+    },
+    {
+      "id": "c752852c6c197712",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.5.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.5.1 测试版发布",
+      "summary": "该版本已发布。正文仅列版本号。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-14T22:14:57Z",
+      "releaseChannel": "prerelease",
+      "interest": []
+    },
+    {
+      "id": "be8c598ab029ff2f",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.6 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.6 测试版发布",
+      "summary": "该版本已发布。正文仅列版本号。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-14T17:36:06Z",
+      "releaseChannel": "prerelease",
+      "interest": []
+    },
+    {
+      "id": "f06083ea9c102107",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.7 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.7 测试版发布",
+      "summary": "该版本已发布。正文仅列版本号。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-14T20:04:22Z",
+      "releaseChannel": "prerelease",
+      "interest": []
+    },
+    {
+      "id": "4e6231919f08473c",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.2 测试版发布",
+      "summary": "该版本已发布。正文仅列版本号。",
+      "details": {
+        "overview": "该版本已发布。正文仅列版本号。",
+        "keyPoints": [
+          "正文仅列版本号。",
+          "以官方发布记录为准，暂无逐项说明。"
+        ]
+      },
+      "publishedAt": "2026-12-14T22:08:07Z",
+      "releaseChannel": "prerelease",
       "interest": []
     }
   ]

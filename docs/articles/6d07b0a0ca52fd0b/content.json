@@ -1,0 +1,27 @@
+{
+  "id": "6d07b0a0ca52fd0b",
+  "section": "news",
+  "category": "工具动态",
+  "title": "在超级智能时代保留人类理解力",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "date": "2026-12-14",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-14T12:00:00+00:00",
+  "recommendedOn": "2026-12-15",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Preserving human understanding in the age of superintelligence",
+  "titleZh": "在超级智能时代保留人类理解力",
+  "summary": "OpenAI安全与对齐负责人Kai Chen撰文提出，随着模型能力增强，个人与组织把重要决策委托给AI可能带来竞争优势，但委托可能演变为依赖，削弱人类独立判断。",
+  "details": {
+    "overview": "OpenAI安全与对齐负责人Kai Chen撰文提出，随着模型能力增强，个人与组织把重要决策委托给AI可能带来竞争优势，但委托可能演变为依赖，削弱人类独立判断。作者主张把“人类理解”设为明确目标，愿意接受更慢、更低效的进展，并称公司正投资可解释性、弱监督训练、透明测试时算力扩展等研究，同时通过人工问责与安全案例审查维持人类对递归自我改进的方向控制。",
+    "keyPoints": [
+      "作者认为委托AI可能演变为依赖，削弱人类独立判断与掌控能力。",
+      "OpenAI称将投资可解释性、弱监督训练和透明算力扩展等研究以保留人类理解。",
+      "公司表示不追求完全递归自我改进，并称将用人工审查与安全案例维持方向控制。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

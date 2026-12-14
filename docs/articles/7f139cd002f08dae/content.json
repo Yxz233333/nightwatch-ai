@@ -1,0 +1,27 @@
+{
+  "id": "7f139cd002f08dae",
+  "section": "news",
+  "category": "工具动态",
+  "title": "程序化推理：将请求编译为可自验证的程序",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "date": "2026-12-15",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-14T21:49:44+00:00",
+  "recommendedOn": "2026-12-15",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "titleZh": "程序化推理：将请求编译为可自验证的程序",
+  "summary": "IBM Research 提出程序化推理（ProgInf）：程序生成器把用户请求编译成带检查与修复策略的 Python 程序，执行器再调用 Granite 4.1 模型完成其中的模型调用。",
+  "details": {
+    "overview": "IBM Research 提出程序化推理（ProgInf）：程序生成器把用户请求编译成带检查与修复策略的 Python 程序，执行器再调用 Granite 4.1 模型完成其中的模型调用。作者称，在七个指令遵循基准上，3B 与 8B 模型平均分分别提升 4.7 和 5.3 分，3B 加 ProgInf 达到直接 8B 的水平；检查失败时可局部重试，并返回程序与执行轨迹供检查。",
+    "keyPoints": [
+      "程序生成器用 LoRA 训练，执行器使用未加适配器的 Granite 基础模型，仅生成器被训练。",
+      "作者报告七个指令遵循基准平均提升 4.7 分（3B）和 5.3 分（8B），3B 加 ProgInf 接近直接 8B。",
+      "检查失败时按反馈重试对应模型调用，并返回程序与执行轨迹；程序遗漏的需求无法被轨迹揭示。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
