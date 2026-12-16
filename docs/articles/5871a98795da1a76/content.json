@@ -1,0 +1,27 @@
+{
+  "id": "5871a98795da1a76",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Gemini Decision 2：前沿决策模型",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "date": "2026-12-15",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T09:55:26+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Gemini Decision 2: A frontier decision model",
+  "titleZh": "Gemini Decision 2：前沿决策模型",
+  "summary": "谷歌发布决策模型 Gemini Decision 2，作者称其在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分，端到端 API 延迟降至 120–170 毫秒。",
+  "details": {
+    "overview": "谷歌发布决策模型 Gemini Decision 2，作者称其在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分，端到端 API 延迟降至 120–170 毫秒。该模型不逐词生成文本，而是对文本、图像、音频、视频和 PDF 等共享输入一次性返回各选项概率分数，支持是/否、多选和评分题。价格维持每百万输入 token 0.10 美元、输出 token 免费，现已在 Google AI Studio 和 Gemini for business 公开预览中提供。",
+    "keyPoints": [
+      "作者称 Gemini Decision 2 在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分。",
+      "模型对共享输入一次性返回概率分数，支持是/否、多选和评分题，输出 token 免费。",
+      "端到端 API 延迟降至 120–170 毫秒，已在 Google AI Studio 和 Gemini for business 公开预览中提供。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "353338492423a553",
+  "section": "chatgpt",
+  "title": "ChatGPT Plus 逐步开放 dot 邮件功能",
+  "titleZh": "ChatGPT Plus 逐步开放 dot 邮件功能",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-email-20261215",
+  "date": "2026-12-15",
+  "category": "功能更新",
+  "summary": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+  "details": {
+    "overview": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+    "keyPoints": [
+      "Plus、Pro 和 Business 用户还可让 dot 从其独立地址代发邮件并查看回复。",
+      "Enterprise 邮件功能仍为预览，默认关闭，工作区管理员可开启。"
+    ]
+  },
+  "source": "ChatGPT 官方发布说明",
+  "status": "逐步推出；Enterprise 为管理员可开启的预览",
+  "recommended": false,
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

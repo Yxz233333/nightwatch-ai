@@ -1,0 +1,27 @@
+{
+  "id": "6f2a15d53067526a",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Lyria 4：将音乐生成演进为协同创作",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "date": "2026-12-16",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T18:01:30+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Lyria 4: Evolving music generation into co-production",
+  "titleZh": "Lyria 4：将音乐生成演进为协同创作",
+  "summary": "Google 发布音乐模型 Lyria 4，定位为录音室协作工具。",
+  "details": {
+    "overview": "Google 发布音乐模型 Lyria 4，定位为录音室协作工具。据原文，它生成前先规划带时间戳的歌曲结构，涵盖 BPM、配器、转场与歌词，支持以用户录音为起点，并可局部改写段落、替换乐器分轨或整体转换曲风。模型输出 48kHz 音频，最长五分钟，支持多语言歌词翻译并保留人声音色。该模型已在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用面向符合条件的 Google AI Ultra 订阅者推出，部分功能仍受限。",
+    "keyPoints": [
+      "生成前先输出带时间戳的歌曲规划，明确 BPM、配器、转场与歌词，便于按段落修改。",
+      "支持上传鼓点、吉他循环等音频作为起点，并可局部改写段落、替换分轨或转换曲风。",
+      "输出 48kHz 音频，最长五分钟，支持多语言歌词翻译并保留人声音色与节奏。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

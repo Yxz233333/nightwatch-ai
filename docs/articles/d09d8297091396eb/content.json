@@ -1,0 +1,25 @@
+{
+  "id": "d09d8297091396eb",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Phonon 更小了：开源三款 12 MB 至 22 MB 的文本转语音模型",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "date": "2026-12-15",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "titleZh": "Phonon 更小了：开源三款 12 MB 至 22 MB 的文本转语音模型",
+  "summary": "Gradium 宣布开源三款更小的英文文本转语音模型 Phonon 4.5M、6.8M 和 13M，下载体积从约 11.5 MB 到 22.1 MB（q8 量化，含编解码器），面向微控制器、可穿戴设备、浏览器和旧手机等端侧场景。",
+  "details": {
+    "overview": "Gradium 宣布开源三款更小的英文文本转语音模型 Phonon 4.5M、6.8M 和 13M，下载体积从约 11.5 MB 到 22.1 MB（q8 量化，含编解码器），面向微控制器、可穿戴设备、浏览器和旧手机等端侧场景。作者称 13M 模型在数字、日期、货币和姓名等难句上的词错误率低于此前的 31M 版本，并在盲听对比中更受偏好；同时编解码器从 10.3M 参数缩减到 2.7M。模型以开放权重形式发布，采用 CC BY-NC 4.0 许可，供研究和非商业使用。",
+    "keyPoints": [
+      "三款英文模型参数为 4.5M、6.8M、13M，q8 下载体积约 11.5–22.1 MB，含编解码器。",
+      "作者称 13M 在难句上词错误率 1.83%，低于 31M 版本的 2.08%，盲听 Elo 为 1563 对 1512。",
+      "编解码器由 10.3M 参数缩至 2.7M；4.5M 内置 9 种音色，6.8M 与 13M 支持自定义克隆音色。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

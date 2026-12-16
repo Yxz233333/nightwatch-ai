@@ -1,0 +1,22 @@
+{
+  "id": "95413f6e65af14ea",
+  "section": "chatgpt",
+  "title": "ChatGPT 朗读功能逐步更新语音",
+  "titleZh": "ChatGPT 朗读功能逐步更新语音",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#read-aloud-20261215",
+  "date": "2026-12-15",
+  "category": "功能更新",
+  "summary": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+  "details": {
+    "overview": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+    "keyPoints": [
+      "过渡期可在网页版选择旧版语音，选择会同步到其他设备。",
+      "官方计划于 2027 年 1 月 5 日停用旧版语音并移除模型切换。"
+    ]
+  },
+  "source": "ChatGPT 官方发布说明",
+  "status": "新版逐步推出；旧版退役为官方未来计划",
+  "recommended": false,
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

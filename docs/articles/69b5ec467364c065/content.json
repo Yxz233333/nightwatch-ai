@@ -1,0 +1,25 @@
+{
+  "id": "69b5ec467364c065",
+  "section": "news",
+  "category": "工具动态",
+  "title": "MIXI各团队如何用Codex构建软件",
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "date": "2026-12-14",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "How teams across MIXI build software with Codex",
+  "titleZh": "MIXI各团队如何用Codex构建软件",
+  "summary": "OpenAI发布案例，介绍日本科技公司MIXI在2026年春季起扩大使用Codex：游戏测试人员将其接入实体安卓和iOS设备，自动读屏并试玩游戏；一名无编程经验的业务员工借助Codex和RomiCore SDK，为Romi机器人搭建温湿度传感器与空调联动原型，约一周内完成软硬件准备。",
+  "details": {
+    "overview": "OpenAI发布案例，介绍日本科技公司MIXI在2026年春季起扩大使用Codex：游戏测试人员将其接入实体安卓和iOS设备，自动读屏并试玩游戏；一名无编程经验的业务员工借助Codex和RomiCore SDK，为Romi机器人搭建温湿度传感器与空调联动原型，约一周内完成软硬件准备。MIXI还称AI参与至少80%的编码工作，并设立安全审查、AI推广委员会和跨部门分享机制。",
+    "keyPoints": [
+      "MIXI质量团队通过MCP将Codex连接实体安卓和iOS设备，让AI读屏并试玩游戏，以发现卡点与缺陷。",
+      "一名无编程经验的业务员工用Codex和RomiCore SDK搭建机器人温湿度监测原型，约一周完成测试准备。",
+      "MIXI称截至2026年10月，AI参与至少80%的编码工作，并建立安全审查与AI推广委员会机制。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

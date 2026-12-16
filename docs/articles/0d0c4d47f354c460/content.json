@@ -1,0 +1,22 @@
+{
+  "id": "0d0c4d47f354c460",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Claude Science 迁入 Claude，独立应用分批关闭",
+  "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+  "date": "2026-12-15",
+  "source": "Anthropic 官方博客",
+  "recommended": false,
+  "titleZh": "Claude Science 迁入 Claude，独立应用分批关闭",
+  "summary": "Anthropic 把 Claude Science 迁入 Claude，符合资格的 Team 和 Enterprise 需要由组织所有者开启。",
+  "details": {
+    "overview": "Anthropic 把 Claude Science 迁入 Claude，符合资格的 Team 和 Enterprise 需要由组织所有者开启。",
+    "keyPoints": [
+      "Pro、Max、Ultra 和 Team 的独立应用使用截止日是 12 月 16 日，Enterprise 是 2027 年 1 月 8 日。",
+      "资料公布于 12 月 15 日，发布时间未详。"
+    ]
+  },
+  "status": "已公布迁移及停止服务日期",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "481915eb89f1a3ff",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "射影直线上的绝对谱高度不等式",
+  "url": "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf",
+  "date": "2026-12-14",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Absolute spectral height inequalities on the projective line",
+  "abstractEnglish": "We bound how closely algebraic points on the projective line can approach rational targets at several finite places. The points and orders of approximation may vary from one frequency interval to the next. Under a balance condition the bound uses absolute heights and an explicit quadratic form, with no error depending on the degrees of the points. For nonrational points we remove the condition by adjusting the target heights.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "射影直线上的绝对谱高度不等式",
+  "details": {
+    "overview": "稿件研究射影直线上代数点同时逼近多个有限位处有理目标的程度，且逼近点与逼近阶数可随频率区间变化。作者声称，在平衡条件下，所得界由绝对高度和显式二次型给出，误差不依赖代数点的次数；对非有理点，则通过调整目标高度来去掉该条件。该结果属于数论与算术几何中的高度不等式研究，摘要未给出具体常数或证明细节。",
+    "keyPoints": [
+      "研究对象是射影直线上代数点对多个有限位有理目标的联合逼近。",
+      "作者声称在平衡条件下，界使用绝对高度与显式二次型，且误差不依赖点的次数。",
+      "对非有理点，作者通过调整目标高度来移除平衡条件。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ee0c3f45af6d477e",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "AI使用正在加速，企业之间的差距也在扩大",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-15",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T06:00:00+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "AI use is accelerating. So is the gap between companies.",
+  "titleZh": "AI使用正在加速，企业之间的差距也在扩大",
+  "summary": "OpenAI发布的企业AI使用报告称，2026年企业AI用量快速增长，但前沿企业与典型企业的差距从5月的4.9倍扩大到11月的8.1倍。",
+  "details": {
+    "overview": "OpenAI发布的企业AI使用报告称，2026年企业AI用量快速增长，但前沿企业与典型企业的差距从5月的4.9倍扩大到11月的8.1倍。报告显示，代理型产品占企业输出token的比例从一年前的3%升至76%，并已覆盖金融、制造等行业。作者还以Asana、BNY、Amplitude等企业为例，说明多代理并行、合同审查和持续分析等用法，并预计2027年将出现围绕人与AI代理协作重新设计工作的“代理型企业”。",
+    "keyPoints": [
+      "报告称前沿企业与典型企业的人均输出token差距由5月的4.9倍扩大至11月的8.1倍。",
+      "代理型产品占企业输出token比例从一年前的3%升至2026年11月的76%。",
+      "Asana用最多四个Codex代理并行迁移测试系统，作者称耗时约两周而非预计五年。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

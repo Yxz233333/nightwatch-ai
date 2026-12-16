@@ -1,0 +1,25 @@
+{
+  "id": "091ae48c29b548ef",
+  "section": "news",
+  "category": "工具动态",
+  "title": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "date": "2026-12-15",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "titleZh": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+  "summary": "Hugging Face 发布 JavaScript 库 Diffusers.js，作者声称可在浏览器内借助 WebGPU 内核本地运行扩散模型，完成图像生成与编辑、放大、短视频和音乐生成，无需服务器或 API 密钥。",
+  "details": {
+    "overview": "Hugging Face 发布 JavaScript 库 Diffusers.js，作者声称可在浏览器内借助 WebGPU 内核本地运行扩散模型，完成图像生成与编辑、放大、短视频和音乐生成，无需服务器或 API 密钥。首批支持八个模型家族，API 与 Python Diffusers 相近，可直接加载 Hub 上的 safetensors、GGUF、MLX 等格式。该库目前为预览版，仅支持经核验的模型仓库，首次运行需下载数 GB 权重。",
+    "keyPoints": [
+      "作者声称支持八个模型家族，覆盖图像生成与编辑、放大、视频和音乐任务。",
+      "API 沿用 from_pretrained、LoRA、调度器和可复现种子，可直接加载 Hub 原始格式权重。",
+      "当前为预览版，仅接受经核验的模型仓库，首次运行需下载数 GB 权重并依赖 WebGPU。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

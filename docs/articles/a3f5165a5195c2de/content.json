@@ -1,0 +1,26 @@
+{
+  "id": "a3f5165a5195c2de",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Gemini 4 如何帮助科学家加速研究",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "date": "2026-12-16",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T17:53:30+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "How Gemini 4 is helping scientists accelerate their research",
+  "titleZh": "Gemini 4 如何帮助科学家加速研究",
+  "summary": "Google DeepMind 汇总科研团队利用 Gemini 与 Google Antigravity 的案例，涉及数学、量子物理和科学软件开发。",
+  "details": {
+    "overview": "Google DeepMind 汇总科研团队利用 Gemini 与 Google Antigravity 的案例，涉及数学、量子物理和科学软件开发。",
+    "keyPoints": [
+      "不同案例采用了形式化证明、代码合并和基准测试等验证方式。",
+      "这些是官方选取的案例，具体结论适用各自的实验或工具条件。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

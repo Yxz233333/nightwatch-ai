@@ -1,0 +1,27 @@
+{
+  "id": "b8f90d0c474921de",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中学习",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "date": "2026-12-15",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T15:47:52+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "titleZh": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中学习",
+  "summary": "作者团队称，他们微调 Ash-Droid 模型以控制低成本开源机械臂 SO-101，并在 Jetson Orin Nano Super（8 GB）上端到端运行。",
+  "details": {
+    "overview": "作者团队称，他们微调 Ash-Droid 模型以控制低成本开源机械臂 SO-101，并在 Jetson Orin Nano Super（8 GB）上端到端运行。模型仅接收前视与腕部摄像头图像及文字指令，完成把笔放入杯子、把零食棒递给人的任务；两项任务均来自 MuJoCo 仿真、脚本专家和视频模型，未在真实机械臂上录制演示。作者强调模型无需云端或 GPU 服务器，并称其参数量较 π0.5 减少 58%。",
+    "keyPoints": [
+      "作者称 Ash-Droid 有 1.51B 参数，可在 8 GB Jetson 上运行，而 π0.5 的 3.62B 参数无法装入该设备内存。",
+      "两项任务由 MuJoCo 仿真、脚本专家和 NVIDIA Cosmos 重渲染数据训练，未在真实机械臂上录制演示。",
+      "作者报告在 RTX 5080 上 Ash-Droid 每次决策中位耗时 78 ms，较微调后的 π0.5 快 1.7 倍，显存占用 3.3 GB。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

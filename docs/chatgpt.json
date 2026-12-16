@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T23:57:37.432Z",
+  "syncedAt": "2026-12-16T00:04:16.472Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5915,6 +5915,50 @@
           "逐步向欧洲经济区、英国及瑞士之外的 Pro 用户，以及 ChatGPT 支持地区的 Business Premium 席位推出。"
         ]
       },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "353338492423a553",
+      "section": "chatgpt",
+      "title": "ChatGPT Plus 逐步开放 dot 邮件功能",
+      "titleZh": "ChatGPT Plus 逐步开放 dot 邮件功能",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-email-20261215",
+      "date": "2026-12-15",
+      "category": "功能更新",
+      "summary": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+      "details": {
+        "overview": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+        "keyPoints": [
+          "Plus、Pro 和 Business 用户还可让 dot 从其独立地址代发邮件并查看回复。",
+          "Enterprise 邮件功能仍为预览，默认关闭，工作区管理员可开启。"
+        ]
+      },
+      "source": "ChatGPT 官方发布说明",
+      "status": "逐步推出；Enterprise 为管理员可开启的预览",
+      "recommended": false,
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "95413f6e65af14ea",
+      "section": "chatgpt",
+      "title": "ChatGPT 朗读功能逐步更新语音",
+      "titleZh": "ChatGPT 朗读功能逐步更新语音",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#read-aloud-20261215",
+      "date": "2026-12-15",
+      "category": "功能更新",
+      "summary": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+      "details": {
+        "overview": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+        "keyPoints": [
+          "过渡期可在网页版选择旧版语音，选择会同步到其他设备。",
+          "官方计划于 2027 年 1 月 5 日停用旧版语音并移除模型切换。"
+        ]
+      },
+      "source": "ChatGPT 官方发布说明",
+      "status": "新版逐步推出；旧版退役为官方未来计划",
+      "recommended": false,
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

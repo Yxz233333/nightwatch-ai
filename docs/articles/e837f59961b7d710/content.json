@@ -1,0 +1,27 @@
+{
+  "id": "e837f59961b7d710",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "贝尔猜想与三阶素数",
+  "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "date": "2026-12-14",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Beal’s conjecture and primes of order three",
+  "abstractEnglish": "We prove Beal’s conjecture. If $`x^i+y^j=z^k`$ in positive integers with $`i,j,k\\ge3`$, then $`x,y,z`$ have a common prime divisor. The case of equal exponents gives a new proof of Fermat’s Last Theorem. We also solve the Nagell–Ljunggren equation in positive integers and the signed Catalan equation over the rationals. Two signed powers of nonzero rationals with integer exponents at least two, not both two, can sum to one only as $`9-8=1`$, up to interchanging the terms.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "贝尔猜想与三阶素数",
+  "details": {
+    "overview": "该稿件声称证明了Beal猜想：若正整数满足x^i+y^j=z^k且i、j、k均不小于3，则x、y、z有公共素因子。作者还称，指数相等的情形给出费马大定理的新证明，并求解正整数上的Nagell–Ljunggren方程及有理数上的带符号Catalan方程。摘要表示，两个非零有理数的带符号幂（整数指数至少为2且不全为2）之和为1时，除交换两项外仅有9-8=1。该稿件标注为AI生成，尚未经独立审核或同行评议。",
+    "keyPoints": [
+      "稿件声称证明Beal猜想：指数均至少为3时，三项必有公共素因子。",
+      "作者称指数相等情形可给出费马大定理的新证明。",
+      "摘要还声称求解Nagell–Ljunggren方程及有理数上的带符号Catalan方程。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

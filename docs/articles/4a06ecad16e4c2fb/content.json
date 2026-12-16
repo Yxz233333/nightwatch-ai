@@ -1,0 +1,27 @@
+{
+  "id": "4a06ecad16e4c2fb",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "判断力气泡",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-16",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T18:00:00+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The judgement bubble",
+  "titleZh": "判断力气泡",
+  "summary": "这篇OpenAI“智能时代”系列随笔由Hemanth Asirvatham与Elliott Mokski撰写，提出“判断力气泡”概念：即使超级智能能给出更优建议，把建议传达给个人仍有沟通成本，因此每个人周围存在一块不宜外包判断的区域。",
+  "details": {
+    "overview": "这篇OpenAI“智能时代”系列随笔由Hemanth Asirvatham与Elliott Mokski撰写，提出“判断力气泡”概念：即使超级智能能给出更优建议，把建议传达给个人仍有沟通成本，因此每个人周围存在一块不宜外包判断的区域。作者认为，异步、可交付成果的任务中气泡可能缩小，而需要现场决策的任务更受保护；在缺乏专业知识的领域，超级顾问也可能扩大气泡。其意义在于说明人类专长与自我提升仍有实际价值。",
+    "keyPoints": [
+      "作者提出“判断力气泡”：建议的沟通成本超过其边际收益时，个人判断更经济。",
+      "异步、可交付成果的任务中AI可能缩小气泡；现场决策任务更受保护。",
+      "在医疗、法律等缺乏专业知识的领域，超级顾问可能帮助人们扩大自主决策空间。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c34546942330f953",
+  "section": "news",
+  "category": "模型动态",
+  "title": "NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "date": "2026-12-16",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T18:00:53+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "titleZh": "NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力",
+  "summary": "NVIDIA 发布 Kumo-Labs 表格语言预测模型（TLP），将表格作为 LLM 的新输入模态：由 Kumo Tabular 表格基础模型编码带标签行与查询行，再经投影器映射为少量 token 送入 Nemotron 3 Nano，并结合表格与列的文字描述进行预测。",
+  "details": {
+    "overview": "NVIDIA 发布 Kumo-Labs 表格语言预测模型（TLP），将表格作为 LLM 的新输入模态：由 Kumo Tabular 表格基础模型编码带标签行与查询行，再经投影器映射为少量 token 送入 Nemotron 3 Nano，并结合表格与列的文字描述进行预测。作者称，在 31 个分类数据集上，提供相关描述可减少准确预测所需的示例行数，低上下文时优于单独组件。模型仅用合成数据预训练，以 OpenMDW-1.1 许可开源，可商用。",
+    "keyPoints": [
+      "TLP 用表格基础模型编码表格，经投影器转为少量 token 输入 LLM，提示长度不随行数增长。",
+      "作者称在 31 个分类数据集上，低上下文时 TLP 的 AUROC 较表格基础模型最高提升 22%。",
+      "模型仅用合成数据预训练，支持最多 10 个目标类别的分类任务，需提供表格与列的文字描述。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

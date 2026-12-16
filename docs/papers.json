@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T23:57:37.432Z",
+  "syncedAt": "2026-12-16T00:04:16.472Z",
   "articles": [
     {
       "id": "fbfd5388d5181f79",
@@ -19630,6 +19630,114 @@
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },
       "summary": "该稿件声称给出了 Dedekind zeta 函数扩展黎曼假设的一个证明。",
+      "interest": []
+    },
+    {
+      "id": "e837f59961b7d710",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "贝尔猜想与三阶素数",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Beal’s conjecture and primes of order three",
+      "abstractEnglish": "We prove Beal’s conjecture. If $`x^i+y^j=z^k`$ in positive integers with $`i,j,k\\ge3`$, then $`x,y,z`$ have a common prime divisor. The case of equal exponents gives a new proof of Fermat’s Last Theorem. We also solve the Nagell–Ljunggren equation in positive integers and the signed Catalan equation over the rationals. Two signed powers of nonzero rationals with integer exponents at least two, not both two, can sum to one only as $`9-8=1`$, up to interchanging the terms.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "贝尔猜想与三阶素数",
+      "details": {
+        "overview": "该稿件声称证明了Beal猜想：若正整数满足x^i+y^j=z^k且i、j、k均不小于3，则x、y、z有公共素因子。作者还称，指数相等的情形给出费马大定理的新证明，并求解正整数上的Nagell–Ljunggren方程及有理数上的带符号Catalan方程。摘要表示，两个非零有理数的带符号幂（整数指数至少为2且不全为2）之和为1时，除交换两项外仅有9-8=1。该稿件标注为AI生成，尚未经独立审核或同行评议。",
+        "keyPoints": [
+          "稿件声称证明Beal猜想：指数均至少为3时，三项必有公共素因子。",
+          "作者称指数相等情形可给出费马大定理的新证明。",
+          "摘要还声称求解Nagell–Ljunggren方程及有理数上的带符号Catalan方程。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "46017235d2359c1b",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Erdős–Mollin–Walsh 猜想与幂数等差数列中的间隔",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions",
+      "abstractEnglish": "A positive integer is powerful if every prime divisor occurs at least twice. We prove the Erdős–Mollin–Walsh conjecture that no three consecutive positive integers are powerful. More generally, if $`n-d,n,n+d`$ are powerful integers with $`n>d>0`$, then $`d\\ge3`$ and $`d>n^{1-3/\\sqrt{10}}/52`$. A product formula for measurements on frequency intervals gives a height bound. We finish the cases $`d=1,2`$ by a computer-assisted search in pairs of ideal lattices.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Erdős–Mollin–Walsh 猜想与幂数等差数列中的间隔",
+      "details": {
+        "overview": "稿件研究“幂数”（每个素因子至少出现两次的正整数）在等差数列中的分布。作者声称证明了 Erdős–Mollin–Walsh 猜想：不存在三个连续正整数都是幂数；并进一步给出若 n-d、n、n+d 均为幂数且 n>d>0，则 d≥3 且 d>n^{1-3/√10}/52。证明借助频率区间测量的乘积公式得到高度界，并对 d=1,2 的情形用理想格对进行计算机辅助搜索。该结果若成立，将刻画幂数在短间隔中的稀疏性。",
+        "keyPoints": [
+          "作者声称证明不存在三个连续正整数同时为幂数，即 Erdős–Mollin–Walsh 猜想。",
+          "对 n-d、n、n+d 均为幂数的情形，摘要给出 d≥3 及 d>n^{1-3/√10}/52 的下界。",
+          "证明由频率区间测量的乘积公式导出高度界，并以理想格对的计算机辅助搜索处理 d=1,2。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "78cdf4f744b47485",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "同步阿代尔比较与算术张量几何",
+      "url": "https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Simultaneous adelic comparison and arithmetic tensor geometry",
+      "abstractEnglish": "We compare geometric and local values of nonzero tensors with algebraic integer entries and indices placed in the plane. One geometric functional and one probability law per prime work for every tensor at every positive scale. The sum of the expected losses is bounded by the scale times the average logarithmic Frobenius norm at infinity. In a limit of finite rings we construct measurements on frequency intervals. When independent inputs range over the full ring in a common sector and are initially recorded only at height zero, the cost of measuring a polynomial depends on it only through the least rescaled valuation of its nonconstant coefficients.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "同步阿代尔比较与算术张量几何",
+      "details": {
+        "overview": "该稿件研究指数置于平面、元素为代数整数的非零张量，比较其几何值与局部值。作者声称，对每个素数可选取一个几何泛函和一个概率分布，使其对所有张量及所有正尺度均适用；期望损失之和由尺度乘以无穷远处对数Frobenius范数的平均值所界定。稿件还在有限环极限中构造频率区间上的测量，并讨论多项式测量代价与非恒定系数最小重标赋值的关系。",
+        "keyPoints": [
+          "稿件对每个素数选取一个几何泛函和一个概率分布，声称适用于所有张量及正尺度。",
+          "作者声称期望损失之和受尺度与无穷远处平均对数Frobenius范数乘积控制。",
+          "在有限环极限中构造频率区间测量，并给出多项式测量代价的赋值刻画。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "481915eb89f1a3ff",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "射影直线上的绝对谱高度不等式",
+      "url": "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Absolute spectral height inequalities on the projective line",
+      "abstractEnglish": "We bound how closely algebraic points on the projective line can approach rational targets at several finite places. The points and orders of approximation may vary from one frequency interval to the next. Under a balance condition the bound uses absolute heights and an explicit quadratic form, with no error depending on the degrees of the points. For nonrational points we remove the condition by adjusting the target heights.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "射影直线上的绝对谱高度不等式",
+      "details": {
+        "overview": "稿件研究射影直线上代数点同时逼近多个有限位处有理目标的程度，且逼近点与逼近阶数可随频率区间变化。作者声称，在平衡条件下，所得界由绝对高度和显式二次型给出，误差不依赖代数点的次数；对非有理点，则通过调整目标高度来去掉该条件。该结果属于数论与算术几何中的高度不等式研究，摘要未给出具体常数或证明细节。",
+        "keyPoints": [
+          "研究对象是射影直线上代数点对多个有限位有理目标的联合逼近。",
+          "作者声称在平衡条件下，界使用绝对高度与显式二次型，且误差不依赖点的次数。",
+          "对非有理点，作者通过调整目标高度来移除平衡条件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
       "interest": []
     }
   ]

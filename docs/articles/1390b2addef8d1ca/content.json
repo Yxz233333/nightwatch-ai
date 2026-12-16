@@ -1,0 +1,25 @@
+{
+  "id": "1390b2addef8d1ca",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Ollive AI 借助 Decisions API 与 Codex 约束 AI 智能体",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "date": "2026-12-14",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "titleZh": "Ollive AI 借助 Decisions API 与 Codex 约束 AI 智能体",
+  "summary": "Ollive AI 为美国医疗与法律企业构建“AI 责任保险层”，用 Decisions API 按合同条款和监管要求检查智能体对话，并用 Codex 定位违规、测试修复。",
+  "details": {
+    "overview": "Ollive AI 为美国医疗与法律企业构建“AI 责任保险层”，用 Decisions API 按合同条款和监管要求检查智能体对话，并用 Codex 定位违规、测试修复。原文以医疗客服演示说明：智能体未先核实来电者身份就报出会员 ID，Codex 可追溯该隐私问题并模拟三次通话验证修复。作者还称，在一项客户试点中，其系统准确率比客户自有评估高 8%。",
+    "keyPoints": [
+      "Ollive 将合同与监管要求转为问题，用 Decisions API 逐轮检查智能体对话是否违规。",
+      "Codex 可检索违规发现、引用具体对话轮次，并发送模拟通话测试修复。",
+      "作者称一项客户试点中，其系统准确率比客户自有评估高 8%。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

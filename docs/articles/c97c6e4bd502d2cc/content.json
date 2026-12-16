@@ -1,0 +1,27 @@
+{
+  "id": "c97c6e4bd502d2cc",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Meesho如何让AI自动处理低风险拉取请求",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "date": "2026-12-15",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-15T08:00:00+00:00",
+  "recommendedOn": "2026-12-16",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "How Meesho lets AI clear low-risk pull requests",
+  "titleZh": "Meesho如何让AI自动处理低风险拉取请求",
+  "summary": "Meesho基于GPT-6.1 Sol与Codex SDK构建代码审查系统mReview，在开发者提交拉取请求时检查已证实的缺陷，并将高风险改动标记给人工复核。",
+  "details": {
+    "overview": "Meesho基于GPT-6.1 Sol与Codex SDK构建代码审查系统mReview，在开发者提交拉取请求时检查已证实的缺陷，并将高风险改动标记给人工复核。系统由多个智能体分别排查功能、安全和性能问题，再由独立智能体追溯调用链验证证据，合并重复发现后仅发布阻断项与警告。作者称，只有低风险且所有评论已解决的请求才会被自动批准，从而让审查者聚焦可能影响其他服务的改动。",
+    "keyPoints": [
+      "mReview由多个智能体分别检查功能、安全与性能问题，并读取改动周边代码而非仅看变更行。",
+      "独立验证智能体追溯调用链，若无法指出支持证据则不发布评论，并合并重复发现。",
+      "仅低风险且所有评论已解决的拉取请求会被自动批准，不确定时提高风险等级交人工复核。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
