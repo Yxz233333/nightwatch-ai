@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T07:57:30+08:00",
+  "updatedAt": "2026-12-16T08:04:14+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-15",
+    "requestedThrough": "2026-12-16",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,24 +45,24 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1331,
+      "Codex GitHub Releases": 1335,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 241,
+      "ChatGPT 官方发布说明": 243,
       "DeepSeek 官方更新": 11,
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 31,
+      "OpenAI 数学仓库": 35,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 19,
+      "Google DeepMind 官方博客": 22,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 5,
       "ChatGPT Learn 官方变更日志": 11,
@@ -78,14 +78,16 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 40,
-      "Hugging Face 原作者博客": 38,
+      "OpenAI 官方发布": 45,
+      "Hugging Face 原作者博客": 43,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
-      "ChatGPT Learn changelog": 1
+      "ChatGPT Learn changelog": 1,
+      "Anthropic 官方博客": 1,
+      "Apple 官方支持": 1
     },
     "excludedNonAINews": 33,
-    "total": 4534,
+    "total": 4559,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -168,27 +170,31 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 99,
-        "codex": 110,
-        "chatgpt": 18,
-        "papers": 18
+        "news": 114,
+        "codex": 114,
+        "chatgpt": 20,
+        "papers": 22
       }
     },
-    "lastCheckedAt": "2026-12-15T07:57:30+08:00",
+    "lastCheckedAt": "2026-12-16T08:04:14+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-15T07:57:30+08:00",
-      "addedArticles": 12,
-      "recommendationsAdded": 5,
+      "checkedAt": "2026-12-16T08:04:14+08:00",
+      "addedArticles": 25,
+      "recommendationsAdded": 9,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "收录已核实的产品说明、正式发布页及独立资讯。仅标签的Codex构建暂缓；OpenAI math目录哈希与上次一致。"
+          "result": "核对 ChatGPT 官方说明和 Learn 日志、Codex 正式版与测试版发布页及官方资讯。OpenAI math 新增 4 篇手稿，目录计 752 篇、380 个成果系列，新增 PDF 均已验证。仅标签的 Codex 构建暂缓。"
         }
       ],
       "partialSources": [
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP403"
+          "result": "RSS未完成核验，改查官方博客"
+        },
+        {
+          "url": "https://klingai.com/",
+          "result": "公开网页抓取受 robots.txt 限制"
         }
       ],
       "limitations": [
@@ -106173,6 +106179,612 @@
           "逐步向欧洲经济区、英国及瑞士之外的 Pro 用户，以及 ChatGPT 支持地区的 Business Premium 席位推出。"
         ]
       },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "4a06ecad16e4c2fb",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "判断力气泡",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-16",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The judgement bubble",
+      "titleZh": "判断力气泡",
+      "summary": "这篇OpenAI“智能时代”系列随笔由Hemanth Asirvatham与Elliott Mokski撰写，提出“判断力气泡”概念：即使超级智能能给出更优建议，把建议传达给个人仍有沟通成本，因此每个人周围存在一块不宜外包判断的区域。",
+      "details": {
+        "overview": "这篇OpenAI“智能时代”系列随笔由Hemanth Asirvatham与Elliott Mokski撰写，提出“判断力气泡”概念：即使超级智能能给出更优建议，把建议传达给个人仍有沟通成本，因此每个人周围存在一块不宜外包判断的区域。作者认为，异步、可交付成果的任务中气泡可能缩小，而需要现场决策的任务更受保护；在缺乏专业知识的领域，超级顾问也可能扩大气泡。其意义在于说明人类专长与自我提升仍有实际价值。",
+        "keyPoints": [
+          "作者提出“判断力气泡”：建议的沟通成本超过其边际收益时，个人判断更经济。",
+          "异步、可交付成果的任务中AI可能缩小气泡；现场决策任务更受保护。",
+          "在医疗、法律等缺乏专业知识的领域，超级顾问可能帮助人们扩大自主决策空间。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "ee0c3f45af6d477e",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "AI使用正在加速，企业之间的差距也在扩大",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T06:00:00+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "AI use is accelerating. So is the gap between companies.",
+      "titleZh": "AI使用正在加速，企业之间的差距也在扩大",
+      "summary": "OpenAI发布的企业AI使用报告称，2026年企业AI用量快速增长，但前沿企业与典型企业的差距从5月的4.9倍扩大到11月的8.1倍。",
+      "details": {
+        "overview": "OpenAI发布的企业AI使用报告称，2026年企业AI用量快速增长，但前沿企业与典型企业的差距从5月的4.9倍扩大到11月的8.1倍。报告显示，代理型产品占企业输出token的比例从一年前的3%升至76%，并已覆盖金融、制造等行业。作者还以Asana、BNY、Amplitude等企业为例，说明多代理并行、合同审查和持续分析等用法，并预计2027年将出现围绕人与AI代理协作重新设计工作的“代理型企业”。",
+        "keyPoints": [
+          "报告称前沿企业与典型企业的人均输出token差距由5月的4.9倍扩大至11月的8.1倍。",
+          "代理型产品占企业输出token比例从一年前的3%升至2026年11月的76%。",
+          "Asana用最多四个Codex代理并行迁移测试系统，作者称耗时约两周而非预计五年。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "c97c6e4bd502d2cc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Meesho如何让AI自动处理低风险拉取请求",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How Meesho lets AI clear low-risk pull requests",
+      "titleZh": "Meesho如何让AI自动处理低风险拉取请求",
+      "summary": "Meesho基于GPT-6.1 Sol与Codex SDK构建代码审查系统mReview，在开发者提交拉取请求时检查已证实的缺陷，并将高风险改动标记给人工复核。",
+      "details": {
+        "overview": "Meesho基于GPT-6.1 Sol与Codex SDK构建代码审查系统mReview，在开发者提交拉取请求时检查已证实的缺陷，并将高风险改动标记给人工复核。系统由多个智能体分别排查功能、安全和性能问题，再由独立智能体追溯调用链验证证据，合并重复发现后仅发布阻断项与警告。作者称，只有低风险且所有评论已解决的请求才会被自动批准，从而让审查者聚焦可能影响其他服务的改动。",
+        "keyPoints": [
+          "mReview由多个智能体分别检查功能、安全与性能问题，并读取改动周边代码而非仅看变更行。",
+          "独立验证智能体追溯调用链，若无法指出支持证据则不发布评论，并合并重复发现。",
+          "仅低风险且所有评论已解决的拉取请求会被自动批准，不确定时提高风险等级交人工复核。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "1390b2addef8d1ca",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Ollive AI 借助 Decisions API 与 Codex 约束 AI 智能体",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "titleZh": "Ollive AI 借助 Decisions API 与 Codex 约束 AI 智能体",
+      "summary": "Ollive AI 为美国医疗与法律企业构建“AI 责任保险层”，用 Decisions API 按合同条款和监管要求检查智能体对话，并用 Codex 定位违规、测试修复。",
+      "details": {
+        "overview": "Ollive AI 为美国医疗与法律企业构建“AI 责任保险层”，用 Decisions API 按合同条款和监管要求检查智能体对话，并用 Codex 定位违规、测试修复。原文以医疗客服演示说明：智能体未先核实来电者身份就报出会员 ID，Codex 可追溯该隐私问题并模拟三次通话验证修复。作者还称，在一项客户试点中，其系统准确率比客户自有评估高 8%。",
+        "keyPoints": [
+          "Ollive 将合同与监管要求转为问题，用 Decisions API 逐轮检查智能体对话是否违规。",
+          "Codex 可检索违规发现、引用具体对话轮次，并发送模拟通话测试修复。",
+          "作者称一项客户试点中，其系统准确率比客户自有评估高 8%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "69b5ec467364c065",
+      "section": "news",
+      "category": "工具动态",
+      "title": "MIXI各团队如何用Codex构建软件",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How teams across MIXI build software with Codex",
+      "titleZh": "MIXI各团队如何用Codex构建软件",
+      "summary": "OpenAI发布案例，介绍日本科技公司MIXI在2026年春季起扩大使用Codex：游戏测试人员将其接入实体安卓和iOS设备，自动读屏并试玩游戏；一名无编程经验的业务员工借助Codex和RomiCore SDK，为Romi机器人搭建温湿度传感器与空调联动原型，约一周内完成软硬件准备。",
+      "details": {
+        "overview": "OpenAI发布案例，介绍日本科技公司MIXI在2026年春季起扩大使用Codex：游戏测试人员将其接入实体安卓和iOS设备，自动读屏并试玩游戏；一名无编程经验的业务员工借助Codex和RomiCore SDK，为Romi机器人搭建温湿度传感器与空调联动原型，约一周内完成软硬件准备。MIXI还称AI参与至少80%的编码工作，并设立安全审查、AI推广委员会和跨部门分享机制。",
+        "keyPoints": [
+          "MIXI质量团队通过MCP将Codex连接实体安卓和iOS设备，让AI读屏并试玩游戏，以发现卡点与缺陷。",
+          "一名无编程经验的业务员工用Codex和RomiCore SDK搭建机器人温湿度监测原型，约一周完成测试准备。",
+          "MIXI称截至2026年10月，AI参与至少80%的编码工作，并建立安全审查与AI推广委员会机制。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "6f2a15d53067526a",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Lyria 4：将音乐生成演进为协同创作",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T18:01:30+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Lyria 4: Evolving music generation into co-production",
+      "titleZh": "Lyria 4：将音乐生成演进为协同创作",
+      "summary": "Google 发布音乐模型 Lyria 4，定位为录音室协作工具。",
+      "details": {
+        "overview": "Google 发布音乐模型 Lyria 4，定位为录音室协作工具。据原文，它生成前先规划带时间戳的歌曲结构，涵盖 BPM、配器、转场与歌词，支持以用户录音为起点，并可局部改写段落、替换乐器分轨或整体转换曲风。模型输出 48kHz 音频，最长五分钟，支持多语言歌词翻译并保留人声音色。该模型已在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用面向符合条件的 Google AI Ultra 订阅者推出，部分功能仍受限。",
+        "keyPoints": [
+          "生成前先输出带时间戳的歌曲规划，明确 BPM、配器、转场与歌词，便于按段落修改。",
+          "支持上传鼓点、吉他循环等音频作为起点，并可局部改写段落、替换分轨或转换曲风。",
+          "输出 48kHz 音频，最长五分钟，支持多语言歌词翻译并保留人声音色与节奏。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "a3f5165a5195c2de",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Gemini 4 如何帮助科学家加速研究",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How Gemini 4 is helping scientists accelerate their research",
+      "titleZh": "Gemini 4 如何帮助科学家加速研究",
+      "summary": "Google DeepMind 汇总科研团队利用 Gemini 与 Google Antigravity 的案例，涉及数学、量子物理和科学软件开发。",
+      "details": {
+        "overview": "Google DeepMind 汇总科研团队利用 Gemini 与 Google Antigravity 的案例，涉及数学、量子物理和科学软件开发。",
+        "keyPoints": [
+          "不同案例采用了形式化证明、代码合并和基准测试等验证方式。",
+          "这些是官方选取的案例，具体结论适用各自的实验或工具条件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "5871a98795da1a76",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Gemini Decision 2：前沿决策模型",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T09:55:26+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Gemini Decision 2: A frontier decision model",
+      "titleZh": "Gemini Decision 2：前沿决策模型",
+      "summary": "谷歌发布决策模型 Gemini Decision 2，作者称其在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分，端到端 API 延迟降至 120–170 毫秒。",
+      "details": {
+        "overview": "谷歌发布决策模型 Gemini Decision 2，作者称其在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分，端到端 API 延迟降至 120–170 毫秒。该模型不逐词生成文本，而是对文本、图像、音频、视频和 PDF 等共享输入一次性返回各选项概率分数，支持是/否、多选和评分题。价格维持每百万输入 token 0.10 美元、输出 token 免费，现已在 Google AI Studio 和 Gemini for business 公开预览中提供。",
+        "keyPoints": [
+          "作者称 Gemini Decision 2 在 Artificial Analysis Decision Index 上得分 79、并列第一，较前代提升 13 分。",
+          "模型对共享输入一次性返回概率分数，支持是/否、多选和评分题，输出 token 免费。",
+          "端到端 API 延迟降至 120–170 毫秒，已在 Google AI Studio 和 Gemini for business 公开预览中提供。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "c34546942330f953",
+      "section": "news",
+      "category": "模型动态",
+      "title": "NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-16",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T18:00:53+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "titleZh": "NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力",
+      "summary": "NVIDIA 发布 Kumo-Labs 表格语言预测模型（TLP），将表格作为 LLM 的新输入模态：由 Kumo Tabular 表格基础模型编码带标签行与查询行，再经投影器映射为少量 token 送入 Nemotron 3 Nano，并结合表格与列的文字描述进行预测。",
+      "details": {
+        "overview": "NVIDIA 发布 Kumo-Labs 表格语言预测模型（TLP），将表格作为 LLM 的新输入模态：由 Kumo Tabular 表格基础模型编码带标签行与查询行，再经投影器映射为少量 token 送入 Nemotron 3 Nano，并结合表格与列的文字描述进行预测。作者称，在 31 个分类数据集上，提供相关描述可减少准确预测所需的示例行数，低上下文时优于单独组件。模型仅用合成数据预训练，以 OpenMDW-1.1 许可开源，可商用。",
+        "keyPoints": [
+          "TLP 用表格基础模型编码表格，经投影器转为少量 token 输入 LLM，提示长度不随行数增长。",
+          "作者称在 31 个分类数据集上，低上下文时 TLP 的 AUROC 较表格基础模型最高提升 22%。",
+          "模型仅用合成数据预训练，支持最多 10 个目标类别的分类任务，需提供表格与列的文字描述。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "b8f90d0c474921de",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中学习",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T15:47:52+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "titleZh": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中学习",
+      "summary": "作者团队称，他们微调 Ash-Droid 模型以控制低成本开源机械臂 SO-101，并在 Jetson Orin Nano Super（8 GB）上端到端运行。",
+      "details": {
+        "overview": "作者团队称，他们微调 Ash-Droid 模型以控制低成本开源机械臂 SO-101，并在 Jetson Orin Nano Super（8 GB）上端到端运行。模型仅接收前视与腕部摄像头图像及文字指令，完成把笔放入杯子、把零食棒递给人的任务；两项任务均来自 MuJoCo 仿真、脚本专家和视频模型，未在真实机械臂上录制演示。作者强调模型无需云端或 GPU 服务器，并称其参数量较 π0.5 减少 58%。",
+        "keyPoints": [
+          "作者称 Ash-Droid 有 1.51B 参数，可在 8 GB Jetson 上运行，而 π0.5 的 3.62B 参数无法装入该设备内存。",
+          "两项任务由 MuJoCo 仿真、脚本专家和 NVIDIA Cosmos 重渲染数据训练，未在真实机械臂上录制演示。",
+          "作者报告在 RTX 5080 上 Ash-Droid 每次决策中位耗时 78 ms，较微调后的 π0.5 快 1.7 倍，显存占用 3.3 GB。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "bea1d1cd196c7f4a",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "构建稳健且领域自适应的表格基础模型",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-15T15:13:08+00:00",
+      "recommendedOn": "2026-12-16",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "titleZh": "构建稳健且领域自适应的表格基础模型",
+      "summary": "该文介绍作者提出的RAD-TFM框架，用于表格基础模型的稳健化与领域适配。",
+      "details": {
+        "overview": "该文介绍作者提出的RAD-TFM框架，用于表格基础模型的稳健化与领域适配。作者声称，通过对抗式搜索找出模型相对最优预测器差距最大的合成任务，并结合真实数据分布约束进行继续训练，可在使用不足原始预训练数据0.1%的合成数据下，将归一化AUC最高提升10.8个百分点。文章还报告将该方法用于NVIDIA Kumo，定位并改善其对“缺失值依赖取值”这一信息结构的处理弱点，并在医疗与金融场景中验证。",
+        "keyPoints": [
+          "RAD-TFM将合成训练分布视为优化问题，用最优性差距定位模型可改进任务。",
+          "作者报告在TabPFN V2上以不足0.1%预训练数据量取得最高10.8个百分点归一化AUC提升。",
+          "对Kumo的适配使值依赖缺失场景胜率由12%升至92%，且未报告整体基准退化。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "091ae48c29b548ef",
+      "section": "news",
+      "category": "工具动态",
+      "title": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "titleZh": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+      "summary": "Hugging Face 发布 JavaScript 库 Diffusers.js，作者声称可在浏览器内借助 WebGPU 内核本地运行扩散模型，完成图像生成与编辑、放大、短视频和音乐生成，无需服务器或 API 密钥。",
+      "details": {
+        "overview": "Hugging Face 发布 JavaScript 库 Diffusers.js，作者声称可在浏览器内借助 WebGPU 内核本地运行扩散模型，完成图像生成与编辑、放大、短视频和音乐生成，无需服务器或 API 密钥。首批支持八个模型家族，API 与 Python Diffusers 相近，可直接加载 Hub 上的 safetensors、GGUF、MLX 等格式。该库目前为预览版，仅支持经核验的模型仓库，首次运行需下载数 GB 权重。",
+        "keyPoints": [
+          "作者声称支持八个模型家族，覆盖图像生成与编辑、放大、视频和音乐任务。",
+          "API 沿用 from_pretrained、LoRA、调度器和可复现种子，可直接加载 Hub 原始格式权重。",
+          "当前为预览版，仅接受经核验的模型仓库，首次运行需下载数 GB 权重并依赖 WebGPU。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "d09d8297091396eb",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Phonon 更小了：开源三款 12 MB 至 22 MB 的文本转语音模型",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-15",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "titleZh": "Phonon 更小了：开源三款 12 MB 至 22 MB 的文本转语音模型",
+      "summary": "Gradium 宣布开源三款更小的英文文本转语音模型 Phonon 4.5M、6.8M 和 13M，下载体积从约 11.5 MB 到 22.1 MB（q8 量化，含编解码器），面向微控制器、可穿戴设备、浏览器和旧手机等端侧场景。",
+      "details": {
+        "overview": "Gradium 宣布开源三款更小的英文文本转语音模型 Phonon 4.5M、6.8M 和 13M，下载体积从约 11.5 MB 到 22.1 MB（q8 量化，含编解码器），面向微控制器、可穿戴设备、浏览器和旧手机等端侧场景。作者称 13M 模型在数字、日期、货币和姓名等难句上的词错误率低于此前的 31M 版本，并在盲听对比中更受偏好；同时编解码器从 10.3M 参数缩减到 2.7M。模型以开放权重形式发布，采用 CC BY-NC 4.0 许可，供研究和非商业使用。",
+        "keyPoints": [
+          "三款英文模型参数为 4.5M、6.8M、13M，q8 下载体积约 11.5–22.1 MB，含编解码器。",
+          "作者称 13M 在难句上词错误率 1.83%，低于 31M 版本的 2.08%，盲听 Elo 为 1563 对 1512。",
+          "编解码器由 10.3M 参数缩至 2.7M；4.5M 内置 9 种音色，6.8M 与 13M 支持自定义克隆音色。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "5229d2e2cf8ebf43",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "date": "2026-12-16",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0 正式版发布",
+      "summary": "Codex CLI 0.178.0 正式版调整新会话默认模型，扩展 Windows 上的实验性云端会话入口，并改进会话恢复。",
+      "details": {
+        "overview": "Codex CLI 0.178.0 正式版调整新会话默认模型，扩展 Windows 上的实验性云端会话入口，并改进会话恢复。",
+        "keyPoints": [
+          "符合资格且未配置默认模型的账号，新会话默认选用 GPT-6.3 Astra。",
+          "Windows 可通过实验性 /agents 集成打开云端会话，云端会话可选取技能。",
+          "恢复或分叉时保留原会话的权限与工作区目录。若重连后无法确认权限变化，排队消息将暂缓发送。"
+        ]
+      },
+      "publishedAt": "2026-12-15T22:13:51Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版"
+    },
+    {
+      "id": "f15024bc8cac4d44",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.3 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.3 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-15T04:06:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "8d414f447b005802",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "date": "2026-12-16",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.4 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.4 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-15T16:40:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "3eacf0bb0de1a2e2",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.178.0-alpha.5.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "date": "2026-12-15",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.178.0-alpha.5.2 测试版发布",
+      "summary": "Codex CLI 0.178.0-alpha.5.2 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.178.0-alpha.5.2 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-15T03:44:50Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "e837f59961b7d710",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "贝尔猜想与三阶素数",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Beal’s conjecture and primes of order three",
+      "abstractEnglish": "We prove Beal’s conjecture. If $`x^i+y^j=z^k`$ in positive integers with $`i,j,k\\ge3`$, then $`x,y,z`$ have a common prime divisor. The case of equal exponents gives a new proof of Fermat’s Last Theorem. We also solve the Nagell–Ljunggren equation in positive integers and the signed Catalan equation over the rationals. Two signed powers of nonzero rationals with integer exponents at least two, not both two, can sum to one only as $`9-8=1`$, up to interchanging the terms.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "贝尔猜想与三阶素数",
+      "details": {
+        "overview": "该稿件声称证明了Beal猜想：若正整数满足x^i+y^j=z^k且i、j、k均不小于3，则x、y、z有公共素因子。作者还称，指数相等的情形给出费马大定理的新证明，并求解正整数上的Nagell–Ljunggren方程及有理数上的带符号Catalan方程。摘要表示，两个非零有理数的带符号幂（整数指数至少为2且不全为2）之和为1时，除交换两项外仅有9-8=1。该稿件标注为AI生成，尚未经独立审核或同行评议。",
+        "keyPoints": [
+          "稿件声称证明Beal猜想：指数均至少为3时，三项必有公共素因子。",
+          "作者称指数相等情形可给出费马大定理的新证明。",
+          "摘要还声称求解Nagell–Ljunggren方程及有理数上的带符号Catalan方程。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "46017235d2359c1b",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Erdős–Mollin–Walsh 猜想与幂数等差数列中的间隔",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions",
+      "abstractEnglish": "A positive integer is powerful if every prime divisor occurs at least twice. We prove the Erdős–Mollin–Walsh conjecture that no three consecutive positive integers are powerful. More generally, if $`n-d,n,n+d`$ are powerful integers with $`n>d>0`$, then $`d\\ge3`$ and $`d>n^{1-3/\\sqrt{10}}/52`$. A product formula for measurements on frequency intervals gives a height bound. We finish the cases $`d=1,2`$ by a computer-assisted search in pairs of ideal lattices.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Erdős–Mollin–Walsh 猜想与幂数等差数列中的间隔",
+      "details": {
+        "overview": "稿件研究“幂数”（每个素因子至少出现两次的正整数）在等差数列中的分布。作者声称证明了 Erdős–Mollin–Walsh 猜想：不存在三个连续正整数都是幂数；并进一步给出若 n-d、n、n+d 均为幂数且 n>d>0，则 d≥3 且 d>n^{1-3/√10}/52。证明借助频率区间测量的乘积公式得到高度界，并对 d=1,2 的情形用理想格对进行计算机辅助搜索。该结果若成立，将刻画幂数在短间隔中的稀疏性。",
+        "keyPoints": [
+          "作者声称证明不存在三个连续正整数同时为幂数，即 Erdős–Mollin–Walsh 猜想。",
+          "对 n-d、n、n+d 均为幂数的情形，摘要给出 d≥3 及 d>n^{1-3/√10}/52 的下界。",
+          "证明由频率区间测量的乘积公式导出高度界，并以理想格对的计算机辅助搜索处理 d=1,2。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "78cdf4f744b47485",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "同步阿代尔比较与算术张量几何",
+      "url": "https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Simultaneous adelic comparison and arithmetic tensor geometry",
+      "abstractEnglish": "We compare geometric and local values of nonzero tensors with algebraic integer entries and indices placed in the plane. One geometric functional and one probability law per prime work for every tensor at every positive scale. The sum of the expected losses is bounded by the scale times the average logarithmic Frobenius norm at infinity. In a limit of finite rings we construct measurements on frequency intervals. When independent inputs range over the full ring in a common sector and are initially recorded only at height zero, the cost of measuring a polynomial depends on it only through the least rescaled valuation of its nonconstant coefficients.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "同步阿代尔比较与算术张量几何",
+      "details": {
+        "overview": "该稿件研究指数置于平面、元素为代数整数的非零张量，比较其几何值与局部值。作者声称，对每个素数可选取一个几何泛函和一个概率分布，使其对所有张量及所有正尺度均适用；期望损失之和由尺度乘以无穷远处对数Frobenius范数的平均值所界定。稿件还在有限环极限中构造频率区间上的测量，并讨论多项式测量代价与非恒定系数最小重标赋值的关系。",
+        "keyPoints": [
+          "稿件对每个素数选取一个几何泛函和一个概率分布，声称适用于所有张量及正尺度。",
+          "作者声称期望损失之和受尺度与无穷远处平均对数Frobenius范数乘积控制。",
+          "在有限环极限中构造频率区间测量，并给出多项式测量代价的赋值刻画。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "481915eb89f1a3ff",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "射影直线上的绝对谱高度不等式",
+      "url": "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf",
+      "date": "2026-12-14",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Absolute spectral height inequalities on the projective line",
+      "abstractEnglish": "We bound how closely algebraic points on the projective line can approach rational targets at several finite places. The points and orders of approximation may vary from one frequency interval to the next. Under a balance condition the bound uses absolute heights and an explicit quadratic form, with no error depending on the degrees of the points. For nonrational points we remove the condition by adjusting the target heights.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿。仓库收录不代表已经独立审核或同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "射影直线上的绝对谱高度不等式",
+      "details": {
+        "overview": "稿件研究射影直线上代数点同时逼近多个有限位处有理目标的程度，且逼近点与逼近阶数可随频率区间变化。作者声称，在平衡条件下，所得界由绝对高度和显式二次型给出，误差不依赖代数点的次数；对非有理点，则通过调整目标高度来去掉该条件。该结果属于数论与算术几何中的高度不等式研究，摘要未给出具体常数或证明细节。",
+        "keyPoints": [
+          "研究对象是射影直线上代数点对多个有限位有理目标的联合逼近。",
+          "作者声称在平衡条件下，界使用绝对高度与显式二次型，且误差不依赖点的次数。",
+          "对非有理点，作者通过调整目标高度来移除平衡条件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "0d0c4d47f354c460",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Claude Science 迁入 Claude，独立应用分批关闭",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "date": "2026-12-15",
+      "source": "Anthropic 官方博客",
+      "recommended": false,
+      "titleZh": "Claude Science 迁入 Claude，独立应用分批关闭",
+      "summary": "Anthropic 把 Claude Science 迁入 Claude，符合资格的 Team 和 Enterprise 需要由组织所有者开启。",
+      "details": {
+        "overview": "Anthropic 把 Claude Science 迁入 Claude，符合资格的 Team 和 Enterprise 需要由组织所有者开启。",
+        "keyPoints": [
+          "Pro、Max、Ultra 和 Team 的独立应用使用截止日是 12 月 16 日，Enterprise 是 2027 年 1 月 8 日。",
+          "资料公布于 12 月 15 日，发布时间未详。"
+        ]
+      },
+      "status": "已公布迁移及停止服务日期",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "353338492423a553",
+      "section": "chatgpt",
+      "title": "ChatGPT Plus 逐步开放 dot 邮件功能",
+      "titleZh": "ChatGPT Plus 逐步开放 dot 邮件功能",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-email-20261215",
+      "date": "2026-12-15",
+      "category": "功能更新",
+      "summary": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+      "details": {
+        "overview": "获得权限后可以给 dot 领取独立邮件地址，转发会话或附件给它处理。",
+        "keyPoints": [
+          "Plus、Pro 和 Business 用户还可让 dot 从其独立地址代发邮件并查看回复。",
+          "Enterprise 邮件功能仍为预览，默认关闭，工作区管理员可开启。"
+        ]
+      },
+      "source": "ChatGPT 官方发布说明",
+      "status": "逐步推出；Enterprise 为管理员可开启的预览",
+      "recommended": false,
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "95413f6e65af14ea",
+      "section": "chatgpt",
+      "title": "ChatGPT 朗读功能逐步更新语音",
+      "titleZh": "ChatGPT 朗读功能逐步更新语音",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#read-aloud-20261215",
+      "date": "2026-12-15",
+      "category": "功能更新",
+      "summary": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+      "details": {
+        "overview": "ChatGPT 正逐步为 Read Aloud 推送新版朗读语音。",
+        "keyPoints": [
+          "过渡期可在网页版选择旧版语音，选择会同步到其他设备。",
+          "官方计划于 2027 年 1 月 5 日停用旧版语音并移除模型切换。"
+        ]
+      },
+      "source": "ChatGPT 官方发布说明",
+      "status": "新版逐步推出；旧版退役为官方未来计划",
+      "recommended": false,
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "e3fcecc45178bcb5",
+      "section": "news",
+      "title": "Apple 智能在中国大陆支持部分功能",
+      "titleZh": "Apple 智能在中国大陆支持部分功能",
+      "url": "https://support.apple.com/zh-cn/127035",
+      "date": "2026-12-14",
+      "category": "工具动态",
+      "summary": "苹果支持文档确认，在中国大陆，符合条件的设备搭载 27.3 系统后可启用多项 Apple 智能功能。",
+      "details": {
+        "overview": "苹果支持文档确认，在中国大陆，符合条件的设备搭载 27.3 系统后可启用多项 Apple 智能功能。",
+        "keyPoints": [
+          "适用范围以苹果设备列表、语言与系统版本要求为准。",
+          "苹果中国此前说明，这次更新不包含下一代 Siri AI。"
+        ]
+      },
+      "source": "Apple 官方支持",
+      "status": "已确认部分功能可用",
+      "recommended": false,
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
