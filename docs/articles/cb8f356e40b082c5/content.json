@@ -1,0 +1,25 @@
+{
+  "id": "cb8f356e40b082c5",
+  "section": "news",
+  "category": "工具动态",
+  "title": "tokenizers v1.0.0：更快、更准确、随处可用",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "date": "2026-12-16",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "titleZh": "tokenizers v1.0.0：更快、更准确、随处可用",
+  "summary": "Hugging Face 发布 tokenizers 库 1.0.0 版本，作者声称其编码速度最高比 0.23 版快 50 倍，并在 99.99% 的编码中产生相同 token id。",
+  "details": {
+    "overview": "Hugging Face 发布 tokenizers 库 1.0.0 版本，作者声称其编码速度最高比 0.23 版快 50 倍，并在 99.99% 的编码中产生相同 token id。该版本用 SIMD 预分词、完美哈希词表查找、缓存和零分配热路径等优化提升性能，同时提供 WebAssembly 绑定并缩小库体积与内存占用，面向浏览器、边缘设备和多语言环境。作者表示训练 API 等部分功能尚未移植，transformers 仍使用旧版。",
+    "keyPoints": [
+      "作者声称 v1.0.0 编码速度最高比 0.23 快 50 倍，99.99% 编码的 token id 与旧版一致。",
+      "采用 SIMD 预分词、完美哈希词表、词缓存和零分配热路径等优化，并支持多线程批处理。",
+      "新增 WebAssembly 绑定，库体积和内存占用下降，但训练 API 等部分旧功能尚未移植。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

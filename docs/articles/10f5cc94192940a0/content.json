@@ -1,0 +1,22 @@
+{
+  "id": "10f5cc94192940a0",
+  "section": "news",
+  "category": "模型动态",
+  "title": "DeepSeek 发布 V4.1-Flash-1214",
+  "url": "https://api-docs.deepseek.com/news/news261214/",
+  "date": "2026-12-14",
+  "source": "DeepSeek 官方 API 文档",
+  "recommended": false,
+  "titleZh": "DeepSeek 发布 V4.1-Flash-1214",
+  "summary": "DeepSeek 将 V4.1 Flash 更新到 1214 版，已在网页、应用与 API 部署。",
+  "details": {
+    "overview": "DeepSeek 将 V4.1 Flash 更新到 1214 版，已在网页、应用与 API 部署。",
+    "keyPoints": [
+      "既有 API 调用方式维持不变，官方开放模型权重。",
+      "官方称并行工具使用可缩短部分长任务的完成时间，评测结果适用原文所列测试条件。"
+    ]
+  },
+  "status": "已发布",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

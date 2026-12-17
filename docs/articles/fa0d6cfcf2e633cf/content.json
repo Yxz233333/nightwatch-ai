@@ -1,0 +1,24 @@
+{
+  "id": "fa0d6cfcf2e633cf",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Brex 如何测试 Daybreak 以加快安全审查",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "date": "2026-12-16",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "客户试点",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "How Brex is testing Daybreak to speed up security reviews",
+  "titleZh": "Brex 如何测试 Daybreak 以加快安全审查",
+  "summary": "OpenAI 发布 Brex 试用 Daybreak 的客户案例，首轮测试聚焦应用安全审查。",
+  "details": {
+    "overview": "OpenAI 发布 Brex 试用 Daybreak 的客户案例，首轮测试聚焦应用安全审查。",
+    "keyPoints": [
+      "Brex 团队报告试点中误报减少，资深审查人员可把更多时间用于判断报告中的问题。",
+      "这些是客户试点观察，成效取决于团队和审查流程。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

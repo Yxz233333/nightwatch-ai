@@ -1,0 +1,27 @@
+{
+  "id": "3e99e2ea865ecc40",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "date": "2026-12-17",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-16T20:03:38+00:00",
+  "recommendedOn": "2026-12-17",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "titleZh": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1",
+  "summary": "谷歌发布两款实时音视频对话模型：Gemini Live 1 面向全球规模的生产级语音代理，支持70多种语言和2000多种声音；Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要针对英语优化。",
+  "details": {
+    "overview": "谷歌发布两款实时音视频对话模型：Gemini Live 1 面向全球规模的生产级语音代理，支持70多种语言和2000多种声音；Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要针对英语优化。作者声称两者在 Artificial Analysis 语音对话指数和 Hume Real World VoiceEQ 榜单上领先，并推出 LiveAV-Bench 评测实时音视频对话。",
+    "keyPoints": [
+      "Gemini Live Duplex 1 可同时看、听、说，支持自然打断与主动插话，主要优化英语。",
+      "Gemini Live 1 面向生产级语音代理，支持70多种语言、2000多种声音，并提升多语言任务完成率。",
+      "作者称两款模型在语音对话与 VoiceEQ 榜单领先，并推出 LiveAV-Bench 评测实时音视频能力。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

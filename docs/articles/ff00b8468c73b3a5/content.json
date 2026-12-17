@@ -1,0 +1,22 @@
+{
+  "id": "ff00b8468c73b3a5",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Anthropic 与 Arm 扩展模型硬件标准",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "date": "2026-12-16",
+  "source": "Anthropic 官方新闻",
+  "recommended": false,
+  "titleZh": "Anthropic 与 Arm 扩展模型硬件标准",
+  "summary": "Anthropic、Arm 与 HHMI Janelia 正扩大模型硬件标准支持的设备范围。",
+  "details": {
+    "overview": "Anthropic、Arm 与 HHMI Janelia 正扩大模型硬件标准支持的设备范围。",
+    "keyPoints": [
+      "该标准处于研究预览，合作方正在测试传感器、机器人及云端集成。",
+      "官方计划将标准开源，公告未提供开源日期。"
+    ]
+  },
+  "status": "研究预览；开源为官方计划",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

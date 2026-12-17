@@ -1,0 +1,27 @@
+{
+  "id": "8a71c43dcec9f121",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Hugging Face 备忘录系列",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "date": "2026-12-16",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-16T12:20:44+00:00",
+  "recommendedOn": "2026-12-17",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Hugging Face Memo Series",
+  "titleZh": "Hugging Face 备忘录系列",
+  "summary": "Hugging Face 团队宣布推出备忘录系列，面向政策制定者、研究人员和社区成员，就热门政策议题提供简明解释、开源视角与政策建议。",
+  "details": {
+    "overview": "Hugging Face 团队宣布推出备忘录系列，面向政策制定者、研究人员和社区成员，就热门政策议题提供简明解释、开源视角与政策建议。首篇备忘录聚焦开放与封闭模型在安全方面的收益与风险，讨论前沿防御能力获取、API 安全、安全理念差异，并提出支持防御性网络资产、资助透明安全研究、建设漏洞与事件披露生态等建议。",
+    "keyPoints": [
+      "团队称开源社区观点分散，难以在高层决策者中形成可见度，因此推出备忘录系列。",
+      "首篇备忘录认为开放与封闭模型风险收益相当，开放权重长期推动创新与研究。",
+      "建议支持防御性网络工具开发、资助透明安全研究，并完善漏洞与事件披露生态。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

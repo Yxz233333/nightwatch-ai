@@ -1,0 +1,24 @@
+{
+  "id": "a8a8846e4749e3cc",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Google DeepMind 介绍 Gemini Titanium 网络防御模型",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "date": "2026-12-17",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "titleZh": "Google DeepMind 介绍 Gemini Titanium 网络防御模型",
+  "summary": "Google DeepMind 介绍面向网络防御任务的 Gemini Titanium。",
+  "details": {
+    "overview": "Google DeepMind 介绍面向网络防御任务的 Gemini Titanium。",
+    "keyPoints": [
+      "获批合作伙伴可通过 Fairwind Beacon 计划取得访问权限。",
+      "Google 正逐步扩大面向特定机构及关键基础设施提供方的覆盖范围。"
+    ]
+  },
+  "publishedAt": "2026-12-16T16:00:35+00:00",
+  "status": "限获批合作伙伴",
+  "recommendedOn": "2026-12-17",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "interest": []
+}

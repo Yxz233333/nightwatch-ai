@@ -1,0 +1,21 @@
+{
+  "id": "cd10e1f855a23b33",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Google 发布 AI 与经济 ATLAS 第二版",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "date": "2026-12-15",
+  "source": "Google 官方博客",
+  "recommended": false,
+  "titleZh": "Google 发布 AI 与经济 ATLAS 第二版",
+  "summary": "Google 在 ATLAS 第二版中分析 6000 万次去标识化互动，观察 AI 的工作和家庭使用。",
+  "details": {
+    "overview": "Google 在 ATLAS 第二版中分析 6000 万次去标识化互动，观察 AI 的工作和家庭使用。",
+    "keyPoints": [
+      "样本来自 Gemini 应用、搜索 AI 模式与 Gemini API。",
+      "报告按地区和任务讨论采用情况，结论取决于报告所用数据和测量方法。"
+    ]
+  },
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

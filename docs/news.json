@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T00:04:16.472Z",
+  "syncedAt": "2026-12-17T00:02:40.167Z",
   "articles": [
     {
       "id": "e985bef486a031bf",
@@ -50961,6 +50961,245 @@
       "source": "Apple 官方支持",
       "status": "已确认部分功能可用",
       "recommended": false,
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "d3b6ef5d8d517fd5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "德国电信如何将对话转化为连接",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How Deutsche Telekom turns conversation into connection",
+      "titleZh": "德国电信如何将对话转化为连接",
+      "summary": "德国电信利用OpenAI模型与Codex开发Magenta AI Assistant，将实时翻译直接集成到移动电话网络中，用户无需安装额外应用或使用特殊手机。",
+      "details": {
+        "overview": "德国电信利用OpenAI模型与Codex开发Magenta AI Assistant，将实时翻译直接集成到移动电话网络中，用户无需安装额外应用或使用特殊手机。文章介绍其从OpenAI语音演示到网络集成体验约12个月的历程，并说明团队如何借助Codex快速构建原型、测试边界情况，以平衡翻译速度与准确性。",
+        "keyPoints": [
+          "实时翻译直接集成于电信网络，用户无需安装额外应用或使用特殊手机。",
+          "团队用Codex构建通话原型，部分原型从一天以上缩短至数小时完成。",
+          "测试发现模型可能自行执行订餐任务而非翻译，团队据此与OpenAI协作完善防护。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "fa0d6cfcf2e633cf",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Brex 如何测试 Daybreak 以加快安全审查",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "客户试点",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How Brex is testing Daybreak to speed up security reviews",
+      "titleZh": "Brex 如何测试 Daybreak 以加快安全审查",
+      "summary": "OpenAI 发布 Brex 试用 Daybreak 的客户案例，首轮测试聚焦应用安全审查。",
+      "details": {
+        "overview": "OpenAI 发布 Brex 试用 Daybreak 的客户案例，首轮测试聚焦应用安全审查。",
+        "keyPoints": [
+          "Brex 团队报告试点中误报减少，资深审查人员可把更多时间用于判断报告中的问题。",
+          "这些是客户试点观察，成效取决于团队和审查流程。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "3e99e2ea865ecc40",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-17",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "recommendedOn": "2026-12-17",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1",
+      "summary": "谷歌发布两款实时音视频对话模型：Gemini Live 1 面向全球规模的生产级语音代理，支持70多种语言和2000多种声音；Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要针对英语优化。",
+      "details": {
+        "overview": "谷歌发布两款实时音视频对话模型：Gemini Live 1 面向全球规模的生产级语音代理，支持70多种语言和2000多种声音；Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要针对英语优化。作者声称两者在 Artificial Analysis 语音对话指数和 Hume Real World VoiceEQ 榜单上领先，并推出 LiveAV-Bench 评测实时音视频对话。",
+        "keyPoints": [
+          "Gemini Live Duplex 1 可同时看、听、说，支持自然打断与主动插话，主要优化英语。",
+          "Gemini Live 1 面向生产级语音代理，支持70多种语言、2000多种声音，并提升多语言任务完成率。",
+          "作者称两款模型在语音对话与 VoiceEQ 榜单领先，并推出 LiveAV-Bench 评测实时音视频能力。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8a71c43dcec9f121",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Hugging Face 备忘录系列",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-16T12:20:44+00:00",
+      "recommendedOn": "2026-12-17",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Hugging Face Memo Series",
+      "titleZh": "Hugging Face 备忘录系列",
+      "summary": "Hugging Face 团队宣布推出备忘录系列，面向政策制定者、研究人员和社区成员，就热门政策议题提供简明解释、开源视角与政策建议。",
+      "details": {
+        "overview": "Hugging Face 团队宣布推出备忘录系列，面向政策制定者、研究人员和社区成员，就热门政策议题提供简明解释、开源视角与政策建议。首篇备忘录聚焦开放与封闭模型在安全方面的收益与风险，讨论前沿防御能力获取、API 安全、安全理念差异，并提出支持防御性网络资产、资助透明安全研究、建设漏洞与事件披露生态等建议。",
+        "keyPoints": [
+          "团队称开源社区观点分散，难以在高层决策者中形成可见度，因此推出备忘录系列。",
+          "首篇备忘录认为开放与封闭模型风险收益相当，开放权重长期推动创新与研究。",
+          "建议支持防御性网络工具开发、资助透明安全研究，并完善漏洞与事件披露生态。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "cb8f356e40b082c5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "tokenizers v1.0.0：更快、更准确、随处可用",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "titleZh": "tokenizers v1.0.0：更快、更准确、随处可用",
+      "summary": "Hugging Face 发布 tokenizers 库 1.0.0 版本，作者声称其编码速度最高比 0.23 版快 50 倍，并在 99.99% 的编码中产生相同 token id。",
+      "details": {
+        "overview": "Hugging Face 发布 tokenizers 库 1.0.0 版本，作者声称其编码速度最高比 0.23 版快 50 倍，并在 99.99% 的编码中产生相同 token id。该版本用 SIMD 预分词、完美哈希词表查找、缓存和零分配热路径等优化提升性能，同时提供 WebAssembly 绑定并缩小库体积与内存占用，面向浏览器、边缘设备和多语言环境。作者表示训练 API 等部分功能尚未移植，transformers 仍使用旧版。",
+        "keyPoints": [
+          "作者声称 v1.0.0 编码速度最高比 0.23 快 50 倍，99.99% 编码的 token id 与旧版一致。",
+          "采用 SIMD 预分词、完美哈希词表、词缓存和零分配热路径等优化，并支持多线程批处理。",
+          "新增 WebAssembly 绑定，库体积和内存占用下降，但训练 API 等部分旧功能尚未移植。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a8a8846e4749e3cc",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Google DeepMind 介绍 Gemini Titanium 网络防御模型",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-17",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "titleZh": "Google DeepMind 介绍 Gemini Titanium 网络防御模型",
+      "summary": "Google DeepMind 介绍面向网络防御任务的 Gemini Titanium。",
+      "details": {
+        "overview": "Google DeepMind 介绍面向网络防御任务的 Gemini Titanium。",
+        "keyPoints": [
+          "获批合作伙伴可通过 Fairwind Beacon 计划取得访问权限。",
+          "Google 正逐步扩大面向特定机构及关键基础设施提供方的覆盖范围。"
+        ]
+      },
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "status": "限获批合作伙伴",
+      "recommendedOn": "2026-12-17",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "interest": []
+    },
+    {
+      "id": "10f5cc94192940a0",
+      "section": "news",
+      "category": "模型动态",
+      "title": "DeepSeek 发布 V4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "date": "2026-12-14",
+      "source": "DeepSeek 官方 API 文档",
+      "recommended": false,
+      "titleZh": "DeepSeek 发布 V4.1-Flash-1214",
+      "summary": "DeepSeek 将 V4.1 Flash 更新到 1214 版，已在网页、应用与 API 部署。",
+      "details": {
+        "overview": "DeepSeek 将 V4.1 Flash 更新到 1214 版，已在网页、应用与 API 部署。",
+        "keyPoints": [
+          "既有 API 调用方式维持不变，官方开放模型权重。",
+          "官方称并行工具使用可缩短部分长任务的完成时间，评测结果适用原文所列测试条件。"
+        ]
+      },
+      "status": "已发布",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "ff00b8468c73b3a5",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Anthropic 与 Arm 扩展模型硬件标准",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "date": "2026-12-16",
+      "source": "Anthropic 官方新闻",
+      "recommended": false,
+      "titleZh": "Anthropic 与 Arm 扩展模型硬件标准",
+      "summary": "Anthropic、Arm 与 HHMI Janelia 正扩大模型硬件标准支持的设备范围。",
+      "details": {
+        "overview": "Anthropic、Arm 与 HHMI Janelia 正扩大模型硬件标准支持的设备范围。",
+        "keyPoints": [
+          "该标准处于研究预览，合作方正在测试传感器、机器人及云端集成。",
+          "官方计划将标准开源，公告未提供开源日期。"
+        ]
+      },
+      "status": "研究预览；开源为官方计划",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "6cd6f8df621091e3",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Anthropic 提出前沿 AI 独立评估原则",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "date": "2026-12-15",
+      "source": "Anthropic 官方政策博客",
+      "recommended": false,
+      "titleZh": "Anthropic 提出前沿 AI 独立评估原则",
+      "summary": "Anthropic 提出七项关于前沿 AI 企业内部独立评估员的立法原则。",
+      "details": {
+        "overview": "Anthropic 提出七项关于前沿 AI 企业内部独立评估员的立法原则。",
+        "keyPoints": [
+          "提案涵盖访问权限、独立性和公开报告。",
+          "提案也讨论政府采取行动的安排，属于企业政策建议。"
+        ]
+      },
+      "status": "政策建议",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "cd10e1f855a23b33",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Google 发布 AI 与经济 ATLAS 第二版",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-12-15",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "titleZh": "Google 发布 AI 与经济 ATLAS 第二版",
+      "summary": "Google 在 ATLAS 第二版中分析 6000 万次去标识化互动，观察 AI 的工作和家庭使用。",
+      "details": {
+        "overview": "Google 在 ATLAS 第二版中分析 6000 万次去标识化互动，观察 AI 的工作和家庭使用。",
+        "keyPoints": [
+          "样本来自 Gemini 应用、搜索 AI 模式与 Gemini API。",
+          "报告按地区和任务讨论采用情况，结论取决于报告所用数据和测量方法。"
+        ]
+      },
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
