@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T08:02:32+08:00",
+  "updatedAt": "2026-12-18T08:02:53+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-17",
+    "requestedThrough": "2026-12-18",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1337,
+      "Codex GitHub Releases": 1341,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
@@ -78,8 +78,8 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 47,
-      "Hugging Face 原作者博客": 45,
+      "OpenAI 官方发布": 49,
+      "Hugging Face 原作者博客": 50,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1,
@@ -87,10 +87,12 @@
       "Apple 官方支持": 1,
       "DeepSeek 官方 API 文档": 1,
       "Anthropic 官方新闻": 1,
-      "Anthropic 官方政策博客": 1
+      "Anthropic 官方政策博客": 1,
+      "Meta 官方新闻": 1,
+      "Anthropic 官方产品博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4571,
+    "total": 4584,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -173,27 +175,27 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 124,
-        "codex": 116,
+        "news": 133,
+        "codex": 120,
         "chatgpt": 20,
         "papers": 22
       }
     },
-    "lastCheckedAt": "2026-12-17T08:02:32+08:00",
+    "lastCheckedAt": "2026-12-18T08:02:53+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-17T08:02:32+08:00",
-      "addedArticles": 12,
-      "recommendationsAdded": 3,
+      "checkedAt": "2026-12-18T08:02:53+08:00",
+      "addedArticles": 13,
+      "recommendationsAdded": 4,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "已核对官方 ChatGPT 更新说明、Learn 日志与 Codex 发布页。新收录两项已发布的 Codex 测试版。OpenAI math 目录哈希与上次一致，仍为 752 篇手稿。"
+          "result": "核对官方产品日志、Codex 正式版及测试版发布记录、厂商资讯。OpenAI math 目录哈希无变化。时间未详的资讯按原日期存档。"
         }
       ],
       "partialSources": [
         {
           "url": "https://blogs.microsoft.com/ai/feed/",
-          "result": "HTTP 403，改查官方页面"
+          "result": "HTTP403"
         }
       ],
       "limitations": [
@@ -107055,6 +107057,311 @@
         "keyPoints": [
           "样本来自 Gemini 应用、搜索 AI 模式与 Gemini API。",
           "报告按地区和任务讨论采用情况，结论取决于报告所用数据和测量方法。"
+        ]
+      },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "f6ec267f14129099",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "全球选举后报告",
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "recommendedOn": "2026-12-18",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Global post-election report",
+      "titleZh": "全球选举后报告",
+      "summary": "OpenAI发布2026年全球选举后报告，介绍其在支持选民、打击滥用和赋能防御者三方面的做法。",
+      "details": {
+        "overview": "OpenAI发布2026年全球选举后报告，介绍其在支持选民、打击滥用和赋能防御者三方面的做法。报告称，ChatGPT搜索与第三方合作提升了投票信息准确性，模型默认保持政治中立并标注来源；同时通过图像风格化、账户封禁和威胁情报共享应对选举干预。作者表示，这些措施旨在降低深度伪造和协调影响行动的风险，但选举安全仍需行业、政府与公民社会共同承担。",
+        "keyPoints": [
+          "报告称ChatGPT搜索与Democracy Works、美联社合作，提供经核实的投票信息和实时计票结果。",
+          "作者表示对敏感选举图像进行“卡通化”处理，并称全球近1万个账户因选举干预尝试被封禁。",
+          "报告称OpenAI与公民社会、政府举行50余场简报会，并向行业伙伴共享威胁情报。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "1b385617668c9af6",
+      "section": "news",
+      "category": "工具动态",
+      "title": "PerfectTed 让 AI 成为每个人的优势",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "PerfectTed is making AI everyone’s advantage",
+      "titleZh": "PerfectTed 让 AI 成为每个人的优势",
+      "summary": "OpenAI 发布案例称，抹茶品牌 PerfectTed 用 ChatGPT、Codex 和 API 支持活动筹备、营销创意、产品设计与内部自动化。",
+      "details": {
+        "overview": "OpenAI 发布案例称，抹茶品牌 PerfectTed 用 ChatGPT、Codex 和 API 支持活动筹备、营销创意、产品设计与内部自动化。作者声称，其活动团队通过自动化节省约 600 小时，2026 年 ChatGPT 交互超过 8.4 万次，并计划在 2027 年 1 月进入美国超市和咖啡馆渠道。材料主要展示企业应用场景，未提供独立评测或效果验证细节。",
+        "keyPoints": [
+          "作者称活动团队借助自动化节省约 600 小时，并减少跨平台复制信息。",
+          "2026 年 ChatGPT 交互超过 8.4 万次，1 月至 11 月使用量增长一倍以上。",
+          "营销团队用 ChatGPT 生成拍摄视觉参考，并用于美国市场调研与包装建议。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "bb7300470a5b1198",
+      "section": "news",
+      "category": "模型动态",
+      "title": "微调 NVIDIA Nemotron 3.5 Decision 以实现智能体中的模型交接",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "date": "2026-12-18",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-17T22:51:03+00:00",
+      "recommendedOn": "2026-12-18",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "titleZh": "微调 NVIDIA Nemotron 3.5 Decision 以实现智能体中的模型交接",
+      "summary": "该文介绍作者对 Nemotron 3.5 Decision 进行微调，用于判断编码智能体何时可从能力更强的模型交接给更高效的模型。",
+      "details": {
+        "overview": "该文介绍作者对 Nemotron 3.5 Decision 进行微调，用于判断编码智能体何时可从能力更强的模型交接给更高效的模型。作者称，在 Terminal-Bench 2.1 上，由该模型指导的 Switchyard 交接将 actor API 支出降低 44.2%，解题率相近；在 DeepSWE 1.1 上支出降低 39.0%，解题率低 2.95 个百分点。训练标签由更大模型审阅完整轨迹后标注，作者强调阈值需按工作负载调整。",
+        "keyPoints": [
+          "作者称微调后的决策模型在验证集上与教师标签一致率由 76.00% 升至 86.95%。",
+          "Terminal-Bench 2.1 上交接策略将 actor API 支出降低 44.2%，解题率与单用强模型基本持平。",
+          "DeepSWE 1.1 上支出降低 39.0%，但解题率低 2.95 个百分点，且阈值选择影响交接时机。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "4126d5fd947ea3d3",
+      "section": "news",
+      "category": "工具动态",
+      "title": "为 Molmo 3 在 vLLM 中增加分割与无文本指向功能",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-18",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "recommendedOn": "2026-12-18",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "titleZh": "为 Molmo 3 在 vLLM 中增加分割与无文本指向功能",
+      "summary": "作者介绍将 Molmo 3 的指向与分割能力移植到 vLLM 推理框架的工程实践。",
+      "details": {
+        "overview": "作者介绍将 Molmo 3 的指向与分割能力移植到 vLLM 推理框架的工程实践。Molmo 3 通过注意力指向头和分割头，以粗到细的定位标记生成点与掩码，而非输出坐标文本。由于 vLLM 的流水线未预留这些跨步骤依赖，作者借助扩展张量、伪标记和 vLLM-Omni 的请求状态等旁路方案完成集成，并讨论了由此带来的编译模式、前缀缓存等限制，以及基础设施对模型设计的约束。",
+        "keyPoints": [
+          "Molmo 3 用注意力指向头与分割头，按粗到细的定位标记生成点和掩码，而非输出坐标文本。",
+          "移植借助扩展张量、伪标记和 vLLM-Omni 请求状态等旁路方案，把定位信息送入各推理阶段。",
+          "该实现不支持默认编译模式、前缀缓存、流水线并行、投机解码和束搜索。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "9c1b82bf28009514",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-18",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-17T17:52:43+00:00",
+      "recommendedOn": "2026-12-18",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "titleZh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+      "summary": "Granite Switch 4.1.2 是 IBM Granite 项目的模块化模型更新，重点改进 Decision 适配器，并让小型 Switch 模型与闭源前沿模型协作。",
+      "details": {
+        "overview": "Granite Switch 4.1.2 是 IBM Granite 项目的模块化模型更新，重点改进 Decision 适配器，并让小型 Switch 模型与闭源前沿模型协作。作者称，重训后的 30B LoRA 在 Jev Decision Index 上从 53.8 升至 67.6，8B LoRA 从 48.2 升至 64.4；AskIBM 实验室测试中，三个适配器组合的完整回合中位耗时 3.65 秒，低于 Claude 路由调用的 8.5 秒。更新还提供以 MCP 服务器形式暴露的查询澄清、可答性检查、幻觉检测和引用生成等代理适配器，供具备工具调用能力的模型使用。",
+        "keyPoints": [
+          "重训 Decision 适配器后，作者称 30B LoRA 在 Jev Decision Index 上从 53.8 升至 67.6，8B 从 48.2 升至 64.4。",
+          "AskIBM 实验室测试中，三个适配器组合的完整回合中位耗时 3.65 秒，作者称快于 Claude 路由调用的 8.5 秒。",
+          "新增 MCP 服务器形式的代理适配器，可执行查询澄清、可答性检查、幻觉检测和引用生成。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "c25049162ae1694d",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "绘制AI评测生态图谱：专业能力、访问权限与开放性",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "titleZh": "绘制AI评测生态图谱：专业能力、访问权限与开放性",
+      "summary": "作者基于EvalEval联盟工作与评测者会议讨论，梳理72家第三方AI评测机构的专业领域、地域分布、与开发者的关系及公开资源，并推出可交互的“第三方AI评测者名录”。",
+      "details": {
+        "overview": "作者基于EvalEval联盟工作与评测者会议讨论，梳理72家第三方AI评测机构的专业领域、地域分布、与开发者的关系及公开资源，并推出可交互的“第三方AI评测者名录”。文章指出，发布前或嵌入式访问集中在美英机构及红队、监控类专长，而社会危害、公平性、语言与区域语境等专长机构获得访问较少；同时，获得更多访问的机构未必公开更多基准与工具。作者据此提出开放披露与独立评测建议。",
+        "keyPoints": [
+          "名录收录72家评测机构，其中31家有公开记录的发布前或嵌入式访问，25家总部位于美英。",
+          "红队与监控类19家机构中15家有访问，而儿童与消费者安全、社会危害等16家机构中仅1家有访问。",
+          "72家中20家同时公开基准与评测工具，34家公开部分资源；商业机构访问多但公开资源少。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "488cc824cf317f86",
+      "section": "news",
+      "category": "模型动态",
+      "title": "SmolSwarm：通过自蒸馏学习协作",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "SmolSwarm: learning to collaborate through self-distillation",
+      "titleZh": "SmolSwarm：通过自蒸馏学习协作",
+      "summary": "该文介绍SmolSwarm：作者用Qwen3.5-9B在自身成功协作轨迹上做自蒸馏微调，让多个智能体通过共享留言板协作解题。",
+      "details": {
+        "overview": "该文介绍SmolSwarm：作者用Qwen3.5-9B在自身成功协作轨迹上做自蒸馏微调，让多个智能体通过共享留言板协作解题。作者声称，4个微调后智能体在AoPS Bench上达到76.0%准确率，优于消耗约4.8倍输出token的16个基座模型智能体；在SmallMath上Team@4由80.5%升至85.2%。作者还称，仅用单人解答微调会提升单智能体准确率却降低团队表现，并开源模型、数据、训练评测代码与终端工具。",
+        "keyPoints": [
+          "作者称4个微调智能体准确率76.0%，优于16个基座模型智能体的74.6%，输出token约减少4.8倍。",
+          "训练仅用4智能体团队轨迹，但扩展到16个智能体时，难题上相对基座模型的差距增至11.2个百分点。",
+          "仅用单人解答微调使单智能体准确率升至54.2%，但Team@4从69.8%降至60.6%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "6785124d1de9dea2",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.3 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.3 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T21:39:44Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "5e16949a758b325a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0 正式版发布",
+      "summary": "Codex CLI 0.179.0 正式版新增终端专注模式、云端任务固定和多项会话改进。",
+      "details": {
+        "overview": "Codex CLI 0.179.0 正式版新增终端专注模式、云端任务固定和多项会话改进。",
+        "keyPoints": [
+          "可隐藏两侧边栏并保留草稿。选择模式支持 Vim 风格移动及打开链接。",
+          "支持在云端任务总览固定任务，并在 macOS 和 Linux 的终端侧栏打开文件。",
+          "修复 WSL 中 PNG 剪贴板粘贴和云端重连后回复重复或不完整的问题。"
+        ]
+      },
+      "publishedAt": "2026-12-17T22:51:58Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版"
+    },
+    {
+      "id": "5e3b8feeb66bcc77",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.5.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.5.2 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.5.2 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.5.2 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T19:41:19Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "a62fa0bbc3658898",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.5.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "date": "2026-12-17",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.5.1 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.5.1 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.5.1 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T02:05:13Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "8f97a75165c553f5",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Meta 推出 Muse Video 2 与 Muse Image 2",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "date": "2026-12-16",
+      "source": "Meta 官方新闻",
+      "recommended": false,
+      "titleZh": "Meta 推出 Muse Video 2 与 Muse Image 2",
+      "summary": "Meta 公布新的视频和图像生成模型，支持在 Muse 中生成和修改媒体。",
+      "details": {
+        "overview": "Meta 公布新的视频和图像生成模型，支持在 Muse 中生成和修改媒体。",
+        "keyPoints": [
+          "Muse Video 2 可生成包含对白和同步声音的视频。",
+          "开发者可通过 Meta Model API 使用这些模型，各产品的功能及开放范围以官方公告为准。"
+        ]
+      },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "2fe6b1252862dce4",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Claude 更新 Outlook、Word 和 PowerPoint 集成",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "date": "2026-12-16",
+      "source": "Anthropic 官方产品博客",
+      "recommended": false,
+      "titleZh": "Claude 更新 Outlook、Word 和 PowerPoint 集成",
+      "summary": "Anthropic 介绍 Microsoft 365 集成更新，涵盖 Outlook 邮件和会议、Word 修订及 PowerPoint 演示文稿。",
+      "details": {
+        "overview": "Anthropic 介绍 Microsoft 365 集成更新，涵盖 Outlook 邮件和会议、Word 修订及 PowerPoint 演示文稿。",
+        "keyPoints": [
+          "Outlook 新增重复会议支持，并可保留邮件草稿风格反馈。",
+          "Word 集中列出修订项目。Outlook 正式开放的日期此前已记载为 11 月 17 日。"
         ]
       },
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
