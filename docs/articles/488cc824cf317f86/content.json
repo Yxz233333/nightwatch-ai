@@ -1,0 +1,25 @@
+{
+  "id": "488cc824cf317f86",
+  "section": "news",
+  "category": "模型动态",
+  "title": "SmolSwarm：通过自蒸馏学习协作",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "date": "2026-12-17",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "SmolSwarm: learning to collaborate through self-distillation",
+  "titleZh": "SmolSwarm：通过自蒸馏学习协作",
+  "summary": "该文介绍SmolSwarm：作者用Qwen3.5-9B在自身成功协作轨迹上做自蒸馏微调，让多个智能体通过共享留言板协作解题。",
+  "details": {
+    "overview": "该文介绍SmolSwarm：作者用Qwen3.5-9B在自身成功协作轨迹上做自蒸馏微调，让多个智能体通过共享留言板协作解题。作者声称，4个微调后智能体在AoPS Bench上达到76.0%准确率，优于消耗约4.8倍输出token的16个基座模型智能体；在SmallMath上Team@4由80.5%升至85.2%。作者还称，仅用单人解答微调会提升单智能体准确率却降低团队表现，并开源模型、数据、训练评测代码与终端工具。",
+    "keyPoints": [
+      "作者称4个微调智能体准确率76.0%，优于16个基座模型智能体的74.6%，输出token约减少4.8倍。",
+      "训练仅用4智能体团队轨迹，但扩展到16个智能体时，难题上相对基座模型的差距增至11.2个百分点。",
+      "仅用单人解答微调使单智能体准确率升至54.2%，但Team@4从69.8%降至60.6%。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

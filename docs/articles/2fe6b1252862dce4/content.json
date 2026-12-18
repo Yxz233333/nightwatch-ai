@@ -1,0 +1,21 @@
+{
+  "id": "2fe6b1252862dce4",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Claude 更新 Outlook、Word 和 PowerPoint 集成",
+  "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "date": "2026-12-16",
+  "source": "Anthropic 官方产品博客",
+  "recommended": false,
+  "titleZh": "Claude 更新 Outlook、Word 和 PowerPoint 集成",
+  "summary": "Anthropic 介绍 Microsoft 365 集成更新，涵盖 Outlook 邮件和会议、Word 修订及 PowerPoint 演示文稿。",
+  "details": {
+    "overview": "Anthropic 介绍 Microsoft 365 集成更新，涵盖 Outlook 邮件和会议、Word 修订及 PowerPoint 演示文稿。",
+    "keyPoints": [
+      "Outlook 新增重复会议支持，并可保留邮件草稿风格反馈。",
+      "Word 集中列出修订项目。Outlook 正式开放的日期此前已记载为 11 月 17 日。"
+    ]
+  },
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

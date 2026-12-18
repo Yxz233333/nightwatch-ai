@@ -1,0 +1,21 @@
+{
+  "id": "8f97a75165c553f5",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Meta 推出 Muse Video 2 与 Muse Image 2",
+  "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+  "date": "2026-12-16",
+  "source": "Meta 官方新闻",
+  "recommended": false,
+  "titleZh": "Meta 推出 Muse Video 2 与 Muse Image 2",
+  "summary": "Meta 公布新的视频和图像生成模型，支持在 Muse 中生成和修改媒体。",
+  "details": {
+    "overview": "Meta 公布新的视频和图像生成模型，支持在 Muse 中生成和修改媒体。",
+    "keyPoints": [
+      "Muse Video 2 可生成包含对白和同步声音的视频。",
+      "开发者可通过 Meta Model API 使用这些模型，各产品的功能及开放范围以官方公告为准。"
+    ]
+  },
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

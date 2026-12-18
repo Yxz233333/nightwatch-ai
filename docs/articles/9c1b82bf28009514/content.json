@@ -1,0 +1,27 @@
+{
+  "id": "9c1b82bf28009514",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "date": "2026-12-18",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-17T17:52:43+00:00",
+  "recommendedOn": "2026-12-18",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "titleZh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+  "summary": "Granite Switch 4.1.2 是 IBM Granite 项目的模块化模型更新，重点改进 Decision 适配器，并让小型 Switch 模型与闭源前沿模型协作。",
+  "details": {
+    "overview": "Granite Switch 4.1.2 是 IBM Granite 项目的模块化模型更新，重点改进 Decision 适配器，并让小型 Switch 模型与闭源前沿模型协作。作者称，重训后的 30B LoRA 在 Jev Decision Index 上从 53.8 升至 67.6，8B LoRA 从 48.2 升至 64.4；AskIBM 实验室测试中，三个适配器组合的完整回合中位耗时 3.65 秒，低于 Claude 路由调用的 8.5 秒。更新还提供以 MCP 服务器形式暴露的查询澄清、可答性检查、幻觉检测和引用生成等代理适配器，供具备工具调用能力的模型使用。",
+    "keyPoints": [
+      "重训 Decision 适配器后，作者称 30B LoRA 在 Jev Decision Index 上从 53.8 升至 67.6，8B 从 48.2 升至 64.4。",
+      "AskIBM 实验室测试中，三个适配器组合的完整回合中位耗时 3.65 秒，作者称快于 Claude 路由调用的 8.5 秒。",
+      "新增 MCP 服务器形式的代理适配器，可执行查询澄清、可答性检查、幻觉检测和引用生成。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

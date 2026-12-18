@@ -1,0 +1,25 @@
+{
+  "id": "1b385617668c9af6",
+  "section": "news",
+  "category": "工具动态",
+  "title": "PerfectTed 让 AI 成为每个人的优势",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "date": "2026-12-17",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "PerfectTed is making AI everyone’s advantage",
+  "titleZh": "PerfectTed 让 AI 成为每个人的优势",
+  "summary": "OpenAI 发布案例称，抹茶品牌 PerfectTed 用 ChatGPT、Codex 和 API 支持活动筹备、营销创意、产品设计与内部自动化。",
+  "details": {
+    "overview": "OpenAI 发布案例称，抹茶品牌 PerfectTed 用 ChatGPT、Codex 和 API 支持活动筹备、营销创意、产品设计与内部自动化。作者声称，其活动团队通过自动化节省约 600 小时，2026 年 ChatGPT 交互超过 8.4 万次，并计划在 2027 年 1 月进入美国超市和咖啡馆渠道。材料主要展示企业应用场景，未提供独立评测或效果验证细节。",
+    "keyPoints": [
+      "作者称活动团队借助自动化节省约 600 小时，并减少跨平台复制信息。",
+      "2026 年 ChatGPT 交互超过 8.4 万次，1 月至 11 月使用量增长一倍以上。",
+      "营销团队用 ChatGPT 生成拍摄视觉参考，并用于美国市场调研与包装建议。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

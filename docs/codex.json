@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T00:02:40.167Z",
+  "syncedAt": "2026-12-18T00:02:55.614Z",
   "articles": [
     {
       "id": "feed0920e670fa7c",
@@ -34532,6 +34532,99 @@
         ]
       },
       "publishedAt": "2026-12-16T02:26:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "6785124d1de9dea2",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.3 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.3 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.3 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.3 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T21:39:44Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "5e16949a758b325a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0 正式版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0 正式版发布",
+      "summary": "Codex CLI 0.179.0 正式版新增终端专注模式、云端任务固定和多项会话改进。",
+      "details": {
+        "overview": "Codex CLI 0.179.0 正式版新增终端专注模式、云端任务固定和多项会话改进。",
+        "keyPoints": [
+          "可隐藏两侧边栏并保留草稿。选择模式支持 Vim 风格移动及打开链接。",
+          "支持在云端任务总览固定任务，并在 macOS 和 Linux 的终端侧栏打开文件。",
+          "修复 WSL 中 PNG 剪贴板粘贴和云端重连后回复重复或不完整的问题。"
+        ]
+      },
+      "publishedAt": "2026-12-17T22:51:58Z",
+      "releaseChannel": "stable",
+      "status": "已发布正式版",
+      "interest": []
+    },
+    {
+      "id": "5e3b8feeb66bcc77",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.5.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.5.2 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.5.2 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.5.2 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T19:41:19Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "a62fa0bbc3658898",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.179.0-alpha.5.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "date": "2026-12-17",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.179.0-alpha.5.1 测试版发布",
+      "summary": "Codex CLI 0.179.0-alpha.5.1 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.179.0-alpha.5.1 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-17T02:05:13Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版",
       "interest": []

@@ -1,0 +1,27 @@
+{
+  "id": "bb7300470a5b1198",
+  "section": "news",
+  "category": "模型动态",
+  "title": "微调 NVIDIA Nemotron 3.5 Decision 以实现智能体中的模型交接",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "date": "2026-12-18",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-17T22:51:03+00:00",
+  "recommendedOn": "2026-12-18",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "titleZh": "微调 NVIDIA Nemotron 3.5 Decision 以实现智能体中的模型交接",
+  "summary": "该文介绍作者对 Nemotron 3.5 Decision 进行微调，用于判断编码智能体何时可从能力更强的模型交接给更高效的模型。",
+  "details": {
+    "overview": "该文介绍作者对 Nemotron 3.5 Decision 进行微调，用于判断编码智能体何时可从能力更强的模型交接给更高效的模型。作者称，在 Terminal-Bench 2.1 上，由该模型指导的 Switchyard 交接将 actor API 支出降低 44.2%，解题率相近；在 DeepSWE 1.1 上支出降低 39.0%，解题率低 2.95 个百分点。训练标签由更大模型审阅完整轨迹后标注，作者强调阈值需按工作负载调整。",
+    "keyPoints": [
+      "作者称微调后的决策模型在验证集上与教师标签一致率由 76.00% 升至 86.95%。",
+      "Terminal-Bench 2.1 上交接策略将 actor API 支出降低 44.2%，解题率与单用强模型基本持平。",
+      "DeepSWE 1.1 上支出降低 39.0%，但解题率低 2.95 个百分点，且阈值选择影响交接时机。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

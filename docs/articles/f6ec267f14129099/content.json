@@ -1,0 +1,27 @@
+{
+  "id": "f6ec267f14129099",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "全球选举后报告",
+  "url": "https://openai.com/index/global-post-election-report",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-17T17:00:00+00:00",
+  "recommendedOn": "2026-12-18",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Global post-election report",
+  "titleZh": "全球选举后报告",
+  "summary": "OpenAI发布2026年全球选举后报告，介绍其在支持选民、打击滥用和赋能防御者三方面的做法。",
+  "details": {
+    "overview": "OpenAI发布2026年全球选举后报告，介绍其在支持选民、打击滥用和赋能防御者三方面的做法。报告称，ChatGPT搜索与第三方合作提升了投票信息准确性，模型默认保持政治中立并标注来源；同时通过图像风格化、账户封禁和威胁情报共享应对选举干预。作者表示，这些措施旨在降低深度伪造和协调影响行动的风险，但选举安全仍需行业、政府与公民社会共同承担。",
+    "keyPoints": [
+      "报告称ChatGPT搜索与Democracy Works、美联社合作，提供经核实的投票信息和实时计票结果。",
+      "作者表示对敏感选举图像进行“卡通化”处理，并称全球近1万个账户因选举干预尝试被封禁。",
+      "报告称OpenAI与公民社会、政府举行50余场简报会，并向行业伙伴共享威胁情报。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
