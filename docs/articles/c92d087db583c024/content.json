@@ -1,0 +1,27 @@
+{
+  "id": "c92d087db583c024",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "保持人在回路：衡量人类对智能体介导AI研究的监督",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-18T11:30:00+00:00",
+  "recommendedOn": "2026-12-19",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "titleZh": "保持人在回路：衡量人类对智能体介导AI研究的监督",
+  "summary": "OpenAI发布研究，考察其内部研究人员如何监督Codex等AI智能体在科研中的决策。",
+  "details": {
+    "overview": "OpenAI发布研究，考察其内部研究人员如何监督Codex等AI智能体在科研中的决策。作者分析15万个内部上下文窗口，发现智能体不仅执行实验，还越来越多地做出影响研究设计与结果解释的决策；对94名研究人员的540道理解题显示，研究人员常不确定智能体做了什么，对自评最重要的决策正确率仅51%。文章还调查了研究人员对内部系统的理解，并访谈10名关键决策者，认为智能体可辅助信息收集与核查，但监督效果仍需进一步测量。",
+    "keyPoints": [
+      "作者统计15万个内部上下文窗口，称Codex在4月至11月做出的研究设计决策增长16倍，而流量增长8倍。",
+      "94名研究人员回答540道理解题，43%表示不确定智能体做了什么；对自评最重要的决策，尝试作答者正确率为51%。",
+      "访谈10名关键决策者显示，智能体可加速信息收集与核查，但依赖其忠实呈现信息，遗漏或误述可能未被察觉。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

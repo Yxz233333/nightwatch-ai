@@ -1,0 +1,22 @@
+{
+  "id": "dfd38db8be2ae94a",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-12-video-20261218",
+  "date": "2026-12-18",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+  "summary": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+  "details": {
+    "overview": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+    "keyPoints": [
+      "摄像头和屏幕分享通过最新版 iOS 和 Android 应用使用。",
+      "官方还为符合条件的套餐增加 15 种语音，包括 Free 和 Go。"
+    ]
+  },
+  "status": "逐步推出",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T00:02:55.614Z",
+  "syncedAt": "2026-12-19T00:00:52.139Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -5959,6 +5959,94 @@
       "source": "ChatGPT 官方发布说明",
       "status": "新版逐步推出；旧版退役为官方未来计划",
       "recommended": false,
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "dfd38db8be2ae94a",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-12-video-20261218",
+      "date": "2026-12-18",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+      "summary": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+      "details": {
+        "overview": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+        "keyPoints": [
+          "摄像头和屏幕分享通过最新版 iOS 和 Android 应用使用。",
+          "官方还为符合条件的套餐增加 15 种语音，包括 Free 和 Go。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "35cdd1fee0ee3e95",
+      "section": "chatgpt",
+      "category": "功能预告",
+      "title": "ChatGPT 将停止支持 Intel Mac",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-intel-mac-20261218",
+      "date": "2026-12-18",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 将停止支持 Intel Mac",
+      "summary": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+      "details": {
+        "overview": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+        "keyPoints": [
+          "涉及 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展。",
+          "届时已安装的版本仍可启动。Apple 芯片设备可安装原生版。"
+        ]
+      },
+      "status": "官方未来计划",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "c36e9793ad644beb",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT dot 逐步登陆 Apple Watch",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-apple-watch-20261217",
+      "date": "2026-12-17",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT dot 逐步登陆 Apple Watch",
+      "summary": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+      "details": {
+        "overview": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+        "keyPoints": [
+          "需要活跃的 dot、watchOS 26 或更新版本，以及配对 iPhone 上的最新版 ChatGPT。",
+          "手表端支持 dot，普通 ChatGPT 对话暂未开放。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "40f3ced7e063c1c8",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT iPhone 版接入提醒事项等系统功能",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#iphone-apps-20261217",
+      "date": "2026-12-17",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT iPhone 版接入提醒事项等系统功能",
+      "summary": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+      "details": {
+        "overview": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+        "keyPoints": [
+          "可从 ChatGPT 插件目录连接并查看请求权限。",
+          "通过 ChatGPT 设置的闹钟在插件设置中管理。"
+        ]
+      },
+      "status": "已公布可用",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

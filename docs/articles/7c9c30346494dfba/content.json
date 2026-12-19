@@ -1,0 +1,25 @@
+{
+  "id": "7c9c30346494dfba",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "从更好的模型到更快的推理：OpenAI与Etched的合作",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "From better models to faster inference with Etched",
+  "titleZh": "从更好的模型到更快的推理：OpenAI与Etched的合作",
+  "summary": "OpenAI与Etched合作，展示其模型可依据Etched编程模型与架构文档，为训练数据中未包含的硬件自动开发并优化推理软件。",
+  "details": {
+    "overview": "OpenAI与Etched合作，展示其模型可依据Etched编程模型与架构文档，为训练数据中未包含的硬件自动开发并优化推理软件。摘要称，模型在28小时内生成数值准确的Kimi-K3 Gated MLA内核并优化至97% roofline；还提升了Kimi-K3-2.8T的prefill吞吐和DeepSeek-V3.1的decode性能。作者认为这显示模型跨异构计算平台泛化的潜力。",
+    "keyPoints": [
+      "模型依据Etched文档，在28小时内生成Kimi-K3 Gated MLA内核并优化至97% roofline。",
+      "对工程师优化的Kimi-K3-2.8T，模型在30小时内将每芯片prefill吞吐提升14.2%。",
+      "DeepSeek-V3.1在并发1、16、256下decode性能分别提升27%、49%、116%。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

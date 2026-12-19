@@ -1,0 +1,22 @@
+{
+  "id": "40f3ced7e063c1c8",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT iPhone 版接入提醒事项等系统功能",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#iphone-apps-20261217",
+  "date": "2026-12-17",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT iPhone 版接入提醒事项等系统功能",
+  "summary": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+  "details": {
+    "overview": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+    "keyPoints": [
+      "可从 ChatGPT 插件目录连接并查看请求权限。",
+      "通过 ChatGPT 设置的闹钟在插件设置中管理。"
+    ]
+  },
+  "status": "已公布可用",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

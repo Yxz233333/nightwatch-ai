@@ -1,0 +1,25 @@
+{
+  "id": "d870a9e138dba9cf",
+  "section": "news",
+  "category": "模型动态",
+  "title": "最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理强度下高效完成智能体编程",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "date": "2026-12-18",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "titleZh": "最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理强度下高效完成智能体编程",
+  "summary": "该文介绍作者为 Qwen4-35B-A3B 在 Pi 编程智能体中训练的统一 LoRA harness 适配器，覆盖 low、high、xhigh 三档推理强度。",
+  "details": {
+    "overview": "该文介绍作者为 Qwen4-35B-A3B 在 Pi 编程智能体中训练的统一 LoRA harness 适配器，覆盖 low、high、xhigh 三档推理强度。作者称，在 SWE-bench Pro Hard 上，high 档适配器每解决一次尝试的输出 token 比 low 档基座模型少 21%，两者 high 档解决率均为 69.3%（avg@3）。文章还公开训练配方，并比较了不同奖励与长度惩罚设计对准确率和 token 节省的影响。",
+    "keyPoints": [
+      "作者称在 SWE-bench Pro Hard 上，high 档适配器每解决一次尝试的输出 token 比 low 档基座模型少 21%。",
+      "作者称 high 档下适配器与基座模型解决率均为 69.3%（avg@3），并公开训练配方。",
+      "作者比较多种奖励与长度惩罚方案，认为简单基线在准确率与 token 节省间平衡最好。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "6c4fa8a037f6190f",
+  "section": "news",
+  "category": "工具动态",
+  "title": "超越自身资源限制的市场营销",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Market beyond your means",
+  "titleZh": "超越自身资源限制的市场营销",
+  "summary": "OpenAI发布ChatGPT for Marketing，通过Marketing插件将ChatGPT与团队现有工具连接，并调用客户研究、品牌规范和过往活动资料，辅助规划、创作和衡量营销活动。",
+  "details": {
+    "overview": "OpenAI发布ChatGPT for Marketing，通过Marketing插件将ChatGPT与团队现有工具连接，并调用客户研究、品牌规范和过往活动资料，辅助规划、创作和衡量营销活动。作者声称该插件可帮助团队以现有资源承担更具雄心的项目，并列举了研究简报、邮件、广告和视频等应用场景。",
+    "keyPoints": [
+      "Marketing插件连接现有营销工具，并调用品牌规范、模板和过往活动等上下文。",
+      "覆盖研究简报、广告、邮件、视频等场景，并支持活动规划与效果衡量。",
+      "可用性因套餐、地区和空间设置而异，管理员控制需查看帮助中心。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "26f947cc40659b51",
+  "section": "news",
+  "category": "工具动态",
+  "title": "NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "date": "2026-12-18",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-18T05:00:13+00:00",
+  "recommendedOn": "2026-12-19",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "titleZh": "NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要",
+  "summary": "文章测试指令跟随语音模型 Nemotron 3.5 Transcribe 在阿拉伯语转写中，提示词用英语还是阿拉伯语的影响。",
+  "details": {
+    "overview": "文章测试指令跟随语音模型 Nemotron 3.5 Transcribe 在阿拉伯语转写中，提示词用英语还是阿拉伯语的影响。在 SADA 测试集 6,189 条音频上，阿拉伯语指令使词错误率从 56.55% 降至 45.27%，并减少非阿拉伯文字输出。作者称，指令语言与措辞均有影响，且效果在语言模型阶段显现；但六测试集对比使用了不同硬件，结论需按具体提示词与音频衡量。",
+    "keyPoints": [
+      "SADA 配对测试中，阿拉伯语指令使 WER 降低 11.28 个百分点，非阿拉伯文字输出由 2,317 条降至 422 条。",
+      "交叉翻译实验显示，指令语言与措辞存在交互作用，阿拉伯语指令的收益并非单一因素造成。",
+      "六个阿拉伯语测试集上两种指令均显示错误率下降，但英语与阿拉伯语运行使用不同硬件。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

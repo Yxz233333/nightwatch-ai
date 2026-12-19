@@ -1,0 +1,27 @@
+{
+  "id": "baccb52593c4db79",
+  "section": "news",
+  "category": "工具动态",
+  "title": "我们如何为 ChatGPT 构建 Intelligent UI",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-18T08:00:00+00:00",
+  "recommendedOn": "2026-12-19",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "How we built Intelligent UI in ChatGPT",
+  "titleZh": "我们如何为 ChatGPT 构建 Intelligent UI",
+  "summary": "OpenAI 工程团队介绍 ChatGPT 的新响应系统 Intelligent UI：模型可用 Markdown、JavaScript 和 JSX 组件为每个回答生成定制界面，而非仅输出文本。",
+  "details": {
+    "overview": "OpenAI 工程团队介绍 ChatGPT 的新响应系统 Intelligent UI：模型可用 Markdown、JavaScript 和 JSX 组件为每个回答生成定制界面，而非仅输出文本。作者称，系统由服务端编译器、客户端运行时和平台原生渲染器组成，支持流式渲染与交互，并让模型代码在沙箱中运行。文章还说明其相比 HTML 和预置卡片的取舍，以及安全测试与性能优化。",
+    "keyPoints": [
+      "模型以 Markdown、JavaScript 和 JSX 组件组合生成界面，兼顾表达力与流式响应。",
+      "服务端编译器、客户端运行时和原生渲染器共同把模型输出转为可交互界面。",
+      "模型代码在隔离沙箱中执行，作者称通过自动化红队测试加固安全边界。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

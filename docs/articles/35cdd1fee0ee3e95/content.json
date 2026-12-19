@@ -1,0 +1,22 @@
+{
+  "id": "35cdd1fee0ee3e95",
+  "section": "chatgpt",
+  "category": "功能预告",
+  "title": "ChatGPT 将停止支持 Intel Mac",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-intel-mac-20261218",
+  "date": "2026-12-18",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT 将停止支持 Intel Mac",
+  "summary": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+  "details": {
+    "overview": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+    "keyPoints": [
+      "涉及 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展。",
+      "届时已安装的版本仍可启动。Apple 芯片设备可安装原生版。"
+    ]
+  },
+  "status": "官方未来计划",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "0734100a5cfaeda6",
+  "section": "news",
+  "category": "模型动态",
+  "title": "推出 Gemini Helium",
+  "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+  "date": "2026-12-08",
+  "source": "Google DeepMind 官方博客",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-08T14:20:38+00:00",
+  "titleEn": "Introducing Gemini Helium",
+  "titleZh": "推出 Gemini Helium",
+  "summary": "Google DeepMind 发布 Gemini Helium 模型，面向高并发工作流、并行子代理与复杂日常任务。",
+  "details": {
+    "overview": "Google DeepMind 发布 Gemini Helium 模型，面向高并发工作流、并行子代理与复杂日常任务。作者声称其在默认思考设置下达到 Gemini Hydrogen 的顶级智能分数，同时输出 token 减少逾40%，内部实时编码测试中成本降低20%至30%。Helium 已在 Gemini API、Google AI Studio、Gemini 应用及搜索 AI 模式等渠道推出，定价为每百万输入 token 1.50 美元、输出 token 7.50 美元，上下文窗口100万 token。",
+    "keyPoints": [
+      "作者声称默认思考设置下智能分数与 Hydrogen 持平，输出 token 减少逾40%。",
+      "内部实时编码测试中，中等思考档成本降低20%至30%，xhigh 档编码轮次最快提速至2倍。",
+      "定价为每百万输入 token 1.50 美元、输出 token 7.50 美元，上下文窗口100万 token。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

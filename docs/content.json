@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-18T00:02:55.614Z",
-  "contentUpdatedAt": "2026-12-18T08:02:53+08:00",
+  "syncedAt": "2026-12-19T00:00:52.139Z",
+  "contentUpdatedAt": "2026-12-19T08:00:49+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-18",
+    "requestedThrough": "2026-12-19",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,14 +48,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1341,
+      "Codex GitHub Releases": 1345,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 243,
+      "ChatGPT 官方发布说明": 248,
       "DeepSeek 官方更新": 11,
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -65,7 +65,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 24,
+      "Google DeepMind 官方博客": 25,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 5,
       "ChatGPT Learn 官方变更日志": 11,
@@ -81,8 +81,8 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 49,
-      "Hugging Face 原作者博客": 50,
+      "OpenAI 官方发布": 54,
+      "Hugging Face 原作者博客": 52,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1,
@@ -95,7 +95,7 @@
       "Anthropic 官方产品博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4584,
+    "total": 4601,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -178,21 +178,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 133,
-        "codex": 120,
-        "chatgpt": 20,
+        "news": 141,
+        "codex": 125,
+        "chatgpt": 24,
         "papers": 22
       }
     },
-    "lastCheckedAt": "2026-12-18T08:02:53+08:00",
+    "lastCheckedAt": "2026-12-19T08:00:49+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-18T08:02:53+08:00",
-      "addedArticles": 13,
-      "recommendationsAdded": 4,
+      "checkedAt": "2026-12-19T08:00:49+08:00",
+      "addedArticles": 17,
+      "recommendationsAdded": 3,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核对官方产品日志、Codex 正式版及测试版发布记录、厂商资讯。OpenAI math 目录哈希无变化。时间未详的资讯按原日期存档。"
+          "result": "核对官方产品日志、Codex 测试版发布记录（仅有标签的构建暂缓）、厂商资讯。OpenAI math 目录哈希无变化。时间未详的资讯按原日期存档。"
         }
       ],
       "partialSources": [
@@ -111960,6 +111960,414 @@
           "Word 集中列出修订项目。Outlook 正式开放的日期此前已记载为 11 月 17 日。"
         ]
       },
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "c92d087db583c024",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "保持人在回路：衡量人类对智能体介导AI研究的监督",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-18T11:30:00+00:00",
+      "recommendedOn": "2026-12-19",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "titleZh": "保持人在回路：衡量人类对智能体介导AI研究的监督",
+      "summary": "OpenAI发布研究，考察其内部研究人员如何监督Codex等AI智能体在科研中的决策。",
+      "details": {
+        "overview": "OpenAI发布研究，考察其内部研究人员如何监督Codex等AI智能体在科研中的决策。作者分析15万个内部上下文窗口，发现智能体不仅执行实验，还越来越多地做出影响研究设计与结果解释的决策；对94名研究人员的540道理解题显示，研究人员常不确定智能体做了什么，对自评最重要的决策正确率仅51%。文章还调查了研究人员对内部系统的理解，并访谈10名关键决策者，认为智能体可辅助信息收集与核查，但监督效果仍需进一步测量。",
+        "keyPoints": [
+          "作者统计15万个内部上下文窗口，称Codex在4月至11月做出的研究设计决策增长16倍，而流量增长8倍。",
+          "94名研究人员回答540道理解题，43%表示不确定智能体做了什么；对自评最重要的决策，尝试作答者正确率为51%。",
+          "访谈10名关键决策者显示，智能体可加速信息收集与核查，但依赖其忠实呈现信息，遗漏或误述可能未被察觉。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "baccb52593c4db79",
+      "section": "news",
+      "category": "工具动态",
+      "title": "我们如何为 ChatGPT 构建 Intelligent UI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "recommendedOn": "2026-12-19",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "How we built Intelligent UI in ChatGPT",
+      "titleZh": "我们如何为 ChatGPT 构建 Intelligent UI",
+      "summary": "OpenAI 工程团队介绍 ChatGPT 的新响应系统 Intelligent UI：模型可用 Markdown、JavaScript 和 JSX 组件为每个回答生成定制界面，而非仅输出文本。",
+      "details": {
+        "overview": "OpenAI 工程团队介绍 ChatGPT 的新响应系统 Intelligent UI：模型可用 Markdown、JavaScript 和 JSX 组件为每个回答生成定制界面，而非仅输出文本。作者称，系统由服务端编译器、客户端运行时和平台原生渲染器组成，支持流式渲染与交互，并让模型代码在沙箱中运行。文章还说明其相比 HTML 和预置卡片的取舍，以及安全测试与性能优化。",
+        "keyPoints": [
+          "模型以 Markdown、JavaScript 和 JSX 组件组合生成界面，兼顾表达力与流式响应。",
+          "服务端编译器、客户端运行时和原生渲染器共同把模型输出转为可交互界面。",
+          "模型代码在隔离沙箱中执行，作者称通过自动化红队测试加固安全边界。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "7c9c30346494dfba",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "从更好的模型到更快的推理：OpenAI与Etched的合作",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "From better models to faster inference with Etched",
+      "titleZh": "从更好的模型到更快的推理：OpenAI与Etched的合作",
+      "summary": "OpenAI与Etched合作，展示其模型可依据Etched编程模型与架构文档，为训练数据中未包含的硬件自动开发并优化推理软件。",
+      "details": {
+        "overview": "OpenAI与Etched合作，展示其模型可依据Etched编程模型与架构文档，为训练数据中未包含的硬件自动开发并优化推理软件。摘要称，模型在28小时内生成数值准确的Kimi-K3 Gated MLA内核并优化至97% roofline；还提升了Kimi-K3-2.8T的prefill吞吐和DeepSeek-V3.1的decode性能。作者认为这显示模型跨异构计算平台泛化的潜力。",
+        "keyPoints": [
+          "模型依据Etched文档，在28小时内生成Kimi-K3 Gated MLA内核并优化至97% roofline。",
+          "对工程师优化的Kimi-K3-2.8T，模型在30小时内将每芯片prefill吞吐提升14.2%。",
+          "DeepSeek-V3.1在并发1、16、256下decode性能分别提升27%、49%、116%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "6c4fa8a037f6190f",
+      "section": "news",
+      "category": "工具动态",
+      "title": "超越自身资源限制的市场营销",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Market beyond your means",
+      "titleZh": "超越自身资源限制的市场营销",
+      "summary": "OpenAI发布ChatGPT for Marketing，通过Marketing插件将ChatGPT与团队现有工具连接，并调用客户研究、品牌规范和过往活动资料，辅助规划、创作和衡量营销活动。",
+      "details": {
+        "overview": "OpenAI发布ChatGPT for Marketing，通过Marketing插件将ChatGPT与团队现有工具连接，并调用客户研究、品牌规范和过往活动资料，辅助规划、创作和衡量营销活动。作者声称该插件可帮助团队以现有资源承担更具雄心的项目，并列举了研究简报、邮件、广告和视频等应用场景。",
+        "keyPoints": [
+          "Marketing插件连接现有营销工具，并调用品牌规范、模板和过往活动等上下文。",
+          "覆盖研究简报、广告、邮件、视频等场景，并支持活动规划与效果衡量。",
+          "可用性因套餐、地区和空间设置而异，管理员控制需查看帮助中心。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "479dfe9a52f337d5",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "titleZh": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+      "summary": "OpenAI 发布案例称，初创公司 Qodo 在代码审查基准测试中，使用 GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍、每次审查 token 用量减少约 50%；从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。",
+      "details": {
+        "overview": "OpenAI 发布案例称，初创公司 Qodo 在代码审查基准测试中，使用 GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍、每次审查 token 用量减少约 50%；从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。Qodo 将模型与多智能体架构、上下文引擎结合，用于企业代码审查与治理。",
+        "keyPoints": [
+          "Qodo 基准测试显示，GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍，token 用量减少约 50%。",
+          "从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。",
+          "Qodo 将模型与多智能体架构、上下文引擎结合，用于企业代码审查与治理。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0734100a5cfaeda6",
+      "section": "news",
+      "category": "模型动态",
+      "title": "推出 Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "date": "2026-12-08",
+      "source": "Google DeepMind 官方博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-08T14:20:38+00:00",
+      "titleEn": "Introducing Gemini Helium",
+      "titleZh": "推出 Gemini Helium",
+      "summary": "Google DeepMind 发布 Gemini Helium 模型，面向高并发工作流、并行子代理与复杂日常任务。",
+      "details": {
+        "overview": "Google DeepMind 发布 Gemini Helium 模型，面向高并发工作流、并行子代理与复杂日常任务。作者声称其在默认思考设置下达到 Gemini Hydrogen 的顶级智能分数，同时输出 token 减少逾40%，内部实时编码测试中成本降低20%至30%。Helium 已在 Gemini API、Google AI Studio、Gemini 应用及搜索 AI 模式等渠道推出，定价为每百万输入 token 1.50 美元、输出 token 7.50 美元，上下文窗口100万 token。",
+        "keyPoints": [
+          "作者声称默认思考设置下智能分数与 Hydrogen 持平，输出 token 减少逾40%。",
+          "内部实时编码测试中，中等思考档成本降低20%至30%，xhigh 档编码轮次最快提速至2倍。",
+          "定价为每百万输入 token 1.50 美元、输出 token 7.50 美元，上下文窗口100万 token。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "26f947cc40659b51",
+      "section": "news",
+      "category": "工具动态",
+      "title": "NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "recommendedOn": "2026-12-19",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "titleZh": "NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要",
+      "summary": "文章测试指令跟随语音模型 Nemotron 3.5 Transcribe 在阿拉伯语转写中，提示词用英语还是阿拉伯语的影响。",
+      "details": {
+        "overview": "文章测试指令跟随语音模型 Nemotron 3.5 Transcribe 在阿拉伯语转写中，提示词用英语还是阿拉伯语的影响。在 SADA 测试集 6,189 条音频上，阿拉伯语指令使词错误率从 56.55% 降至 45.27%，并减少非阿拉伯文字输出。作者称，指令语言与措辞均有影响，且效果在语言模型阶段显现；但六测试集对比使用了不同硬件，结论需按具体提示词与音频衡量。",
+        "keyPoints": [
+          "SADA 配对测试中，阿拉伯语指令使 WER 降低 11.28 个百分点，非阿拉伯文字输出由 2,317 条降至 422 条。",
+          "交叉翻译实验显示，指令语言与措辞存在交互作用，阿拉伯语指令的收益并非单一因素造成。",
+          "六个阿拉伯语测试集上两种指令均显示错误率下降，但英语与阿拉伯语运行使用不同硬件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d870a9e138dba9cf",
+      "section": "news",
+      "category": "模型动态",
+      "title": "最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理强度下高效完成智能体编程",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18",
+      "source": "Hugging Face 原作者博客",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "titleZh": "最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理强度下高效完成智能体编程",
+      "summary": "该文介绍作者为 Qwen4-35B-A3B 在 Pi 编程智能体中训练的统一 LoRA harness 适配器，覆盖 low、high、xhigh 三档推理强度。",
+      "details": {
+        "overview": "该文介绍作者为 Qwen4-35B-A3B 在 Pi 编程智能体中训练的统一 LoRA harness 适配器，覆盖 low、high、xhigh 三档推理强度。作者称，在 SWE-bench Pro Hard 上，high 档适配器每解决一次尝试的输出 token 比 low 档基座模型少 21%，两者 high 档解决率均为 69.3%（avg@3）。文章还公开训练配方，并比较了不同奖励与长度惩罚设计对准确率和 token 节省的影响。",
+        "keyPoints": [
+          "作者称在 SWE-bench Pro Hard 上，high 档适配器每解决一次尝试的输出 token 比 low 档基座模型少 21%。",
+          "作者称 high 档下适配器与基座模型解决率均为 69.3%（avg@3），并公开训练配方。",
+          "作者比较多种奖励与长度惩罚方案，认为简单基线在准确率与 token 节省间平衡最好。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "9de08aac495d168e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.4 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.4 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.4 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.4 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-18T04:07:15Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "99fdebcf48025d19",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.5 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "date": "2026-12-18",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.5 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.5 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.5 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-18T04:19:12Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "63f793a36749a8af",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.7 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "date": "2026-12-19",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.7 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.7 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.7 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-18T17:34:19Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "5b2d969cf55660ee",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.8 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "date": "2026-12-19",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.8 测试版发布",
+      "summary": "Codex CLI 0.180.0-alpha.8 测试版已发布。",
+      "details": {
+        "overview": "Codex CLI 0.180.0-alpha.8 测试版已发布。",
+        "keyPoints": [
+          "官方发布正文只列出版本号，具体变更未披露。",
+          "此版本属于预发布渠道。"
+        ]
+      },
+      "publishedAt": "2026-12-18T22:17:00Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "dfd38db8be2ae94a",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#live-12-video-20261218",
+      "date": "2026-12-18",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Voice 逐步推出 GPT-Live-1.2",
+      "summary": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+      "details": {
+        "overview": "新版语音逐步推出，Free 和 Go 支持纯语音对话，Plus 和 Pro 可在移动应用分享摄像头或屏幕。",
+        "keyPoints": [
+          "摄像头和屏幕分享通过最新版 iOS 和 Android 应用使用。",
+          "官方还为符合条件的套餐增加 15 种语音，包括 Free 和 Go。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "35cdd1fee0ee3e95",
+      "section": "chatgpt",
+      "category": "功能预告",
+      "title": "ChatGPT 将停止支持 Intel Mac",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-intel-mac-20261218",
+      "date": "2026-12-18",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT 将停止支持 Intel Mac",
+      "summary": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+      "details": {
+        "overview": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+        "keyPoints": [
+          "涉及 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展。",
+          "届时已安装的版本仍可启动。Apple 芯片设备可安装原生版。"
+        ]
+      },
+      "status": "官方未来计划",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "9e86a08bc56c0f69",
+      "section": "codex",
+      "category": "功能预告",
+      "title": "Codex 将停止支持 Intel Mac",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#codex-intel-mac-20261218",
+      "date": "2026-12-18",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "Codex 将停止支持 Intel Mac",
+      "summary": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+      "details": {
+        "overview": "OpenAI 计划于 2027 年 1 月 15 日结束相关 Intel Mac 客户端的官方支持。",
+        "keyPoints": [
+          "涉及 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展。",
+          "届时已安装的版本仍可启动。Apple 芯片设备可安装原生版。"
+        ]
+      },
+      "status": "官方未来计划",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "c36e9793ad644beb",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT dot 逐步登陆 Apple Watch",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-apple-watch-20261217",
+      "date": "2026-12-17",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT dot 逐步登陆 Apple Watch",
+      "summary": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+      "details": {
+        "overview": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+        "keyPoints": [
+          "需要活跃的 dot、watchOS 26 或更新版本，以及配对 iPhone 上的最新版 ChatGPT。",
+          "手表端支持 dot，普通 ChatGPT 对话暂未开放。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "40f3ced7e063c1c8",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT iPhone 版接入提醒事项等系统功能",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#iphone-apps-20261217",
+      "date": "2026-12-17",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT iPhone 版接入提醒事项等系统功能",
+      "summary": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+      "details": {
+        "overview": "Plus 和 Pro 用户可在 iPhone 上让 ChatGPT 使用提醒事项、通讯录、家庭及闹钟。",
+        "keyPoints": [
+          "可从 ChatGPT 插件目录连接并查看请求权限。",
+          "通过 ChatGPT 设置的闹钟在插件设置中管理。"
+        ]
+      },
+      "status": "已公布可用",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

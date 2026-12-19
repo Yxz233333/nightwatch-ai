@@ -1,0 +1,25 @@
+{
+  "id": "479dfe9a52f337d5",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "date": "2026-12-18",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "titleZh": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+  "summary": "OpenAI 发布案例称，初创公司 Qodo 在代码审查基准测试中，使用 GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍、每次审查 token 用量减少约 50%；从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。",
+  "details": {
+    "overview": "OpenAI 发布案例称，初创公司 Qodo 在代码审查基准测试中，使用 GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍、每次审查 token 用量减少约 50%；从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。Qodo 将模型与多智能体架构、上下文引擎结合，用于企业代码审查与治理。",
+    "keyPoints": [
+      "Qodo 基准测试显示，GPT-5.6 相比 GPT-5.5 审查速度提升 1.5 倍，token 用量减少约 50%。",
+      "从 GPT-5.6 切换到 GPT-6 后，用户实际处理的缺陷发现占比相对提升 20%。",
+      "Qodo 将模型与多智能体架构、上下文引擎结合，用于企业代码审查与治理。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

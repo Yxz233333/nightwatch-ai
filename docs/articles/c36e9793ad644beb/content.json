@@ -1,0 +1,22 @@
+{
+  "id": "c36e9793ad644beb",
+  "section": "chatgpt",
+  "category": "功能更新",
+  "title": "ChatGPT dot 逐步登陆 Apple Watch",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-apple-watch-20261217",
+  "date": "2026-12-17",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT dot 逐步登陆 Apple Watch",
+  "summary": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+  "details": {
+    "overview": "符合条件的 Plus、Pro 和 Business 用户可在 Apple Watch 上查看 dot 消息、回复或语音通话。",
+    "keyPoints": [
+      "需要活跃的 dot、watchOS 26 或更新版本，以及配对 iPhone 上的最新版 ChatGPT。",
+      "手表端支持 dot，普通 ChatGPT 对话暂未开放。"
+    ]
+  },
+  "status": "逐步推出",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}
