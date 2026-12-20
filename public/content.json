@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T08:00:49+08:00",
+  "updatedAt": "2026-12-20T08:02:36+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-19",
+    "requestedThrough": "2026-12-20",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -78,7 +78,7 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 54,
+      "OpenAI 官方发布": 55,
       "Hugging Face 原作者博客": 52,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
@@ -88,11 +88,11 @@
       "DeepSeek 官方 API 文档": 1,
       "Anthropic 官方新闻": 1,
       "Anthropic 官方政策博客": 1,
-      "Meta 官方新闻": 1,
+      "Meta 官方新闻": 2,
       "Anthropic 官方产品博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4601,
+    "total": 4603,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -175,21 +175,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 141,
+        "news": 143,
         "codex": 125,
         "chatgpt": 24,
         "papers": 22
       }
     },
-    "lastCheckedAt": "2026-12-19T08:00:49+08:00",
+    "lastCheckedAt": "2026-12-20T08:02:36+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-19T08:00:49+08:00",
-      "addedArticles": 17,
-      "recommendationsAdded": 3,
+      "checkedAt": "2026-12-20T08:02:36+08:00",
+      "addedArticles": 2,
+      "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核对官方产品日志、Codex 测试版发布记录（仅有标签的构建暂缓）、厂商资讯。OpenAI math 目录哈希无变化。时间未详的资讯按原日期存档。"
+          "result": "已核对官方产品日志、厂商资讯及 OpenAI math 索引。数学目录哈希无变化。Codex alpha.6、alpha.9、alpha.10 的正式发布端点返回 404，待复核。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -107756,6 +107756,50 @@
       },
       "status": "已公布可用",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "fd4b78f312f11198",
+      "section": "news",
+      "category": "工具动态",
+      "title": "一家小型财富管理公司如何将ChatGPT、Codex和dots投入工作",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "titleZh": "一家小型财富管理公司如何将ChatGPT、Codex和dots投入工作",
+      "summary": "OpenAI发布的案例介绍，Abundance Wealth Counselors首席运营官Ryan Ohlson如何用ChatGPT自动化K-1税表拆分、邮件信息转录和客户沟通记录归档，用Codex搭建内部工具，并借助名为Cayde的dot在后台标记紧急邮件、整理会议时间与任务。",
+      "details": {
+        "overview": "OpenAI发布的案例介绍，Abundance Wealth Counselors首席运营官Ryan Ohlson如何用ChatGPT自动化K-1税表拆分、邮件信息转录和客户沟通记录归档，用Codex搭建内部工具，并借助名为Cayde的dot在后台标记紧急邮件、整理会议时间与任务。文中强调AI输出须经人工复核，客户材料需第二人检查，并披露AI使用情况。",
+        "keyPoints": [
+          "用ChatGPT拆分K-1税表PDF、转录退休计划邮件信息并归档客户沟通记录。",
+          "用Codex为顾问汇总Tamarac交易数据，并搭建实习生入职平台等内部工具。",
+          "dot Cayde在后台标记紧急邮件、整理会议时间与任务，并提醒待办事项。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "70a02ee8d13799e8",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Meta 回顾 2026 年 Muse、AI 眼镜及基础设施进展",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "date": "2026-12-19",
+      "source": "Meta 官方新闻",
+      "recommended": false,
+      "titleZh": "Meta 回顾 2026 年 Muse、AI 眼镜及基础设施进展",
+      "summary": "Meta 发布年度回顾，概述 Muse 智能体、AI 眼镜、基础设施和青少年保护方面的工作。",
+      "details": {
+        "overview": "Meta 发布年度回顾，概述 Muse 智能体、AI 眼镜、基础设施和青少年保护方面的工作。",
+        "keyPoints": [
+          "Muse 部分汇总了该系列模型与应用的进展。",
+          "文中描述的是全年已有进展及公司所述计划，功能可用性以对应产品公告为准。"
+        ]
+      },
+      "publishedAt": "2026-12-18T20:00:47+00:00"
     }
   ]
 }
