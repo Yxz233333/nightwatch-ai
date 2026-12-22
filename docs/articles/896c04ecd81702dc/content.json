@@ -1,0 +1,27 @@
+{
+  "id": "896c04ecd81702dc",
+  "section": "news",
+  "category": "工具动态",
+  "title": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "date": "2026-12-22",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-21T17:08:49+00:00",
+  "recommendedOn": "2026-12-22",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "titleZh": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+  "summary": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。",
+  "details": {
+    "overview": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。作者在 Jetson Orin Nano 上运行 Hermes 智能体与 Pollen 控制器，在 GPU 工作站上用 Isaac Sim 和 Newton 物理引擎模拟机器人及环境，构成硬件在环测试。文中演示了坐下、站起、环视识别物体、走向蓝球和翻滚等文本指令任务，并说明后续将把同一应用连接到实体 Microduck。",
+    "keyPoints": [
+      "Isaac Sim 支持 Microduck 原生 API，仿真与实体机器人共用同一应用接口。",
+      "Jetson Orin Nano 本地运行 Nemotron 3.5 Bolt 与 Cosmos 3 Edge 模型，负责语言理解与视觉分析。",
+      "硬件在环设置可重置场景、重复测试，并演示坐下、环视、走向蓝球等指令任务。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

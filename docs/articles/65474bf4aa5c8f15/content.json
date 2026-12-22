@@ -1,0 +1,22 @@
+{
+  "id": "65474bf4aa5c8f15",
+  "section": "news",
+  "category": "模型动态",
+  "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "date": "2026-12-21",
+  "source": "Anthropic 官方发布",
+  "recommended": false,
+  "titleZh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+  "summary": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+  "details": {
+    "overview": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+    "keyPoints": [
+      "两款模型的每 token 定价分别维持上一代水平。",
+      "Sonnet 5.6 成为 Claude 网页免费套餐的默认模型。"
+    ]
+  },
+  "status": "已发布",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

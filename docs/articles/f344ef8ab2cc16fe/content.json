@@ -1,0 +1,27 @@
+{
+  "id": "f344ef8ab2cc16fe",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "下一代游戏开发",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "date": "2026-12-21",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-21T05:44:00+00:00",
+  "recommendedOn": "2026-12-22",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The next generation of game development",
+  "titleZh": "下一代游戏开发",
+  "summary": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。",
+  "details": {
+    "overview": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。首个可用模型GPT-Ada可生成可编辑的3D世界。OpenAI用其与 filmmakers 合作将动画电影CRITTERZ改编为可玩游戏，并在Unreal Engine中从零构建原创游戏Bite Size Town，声称小团队约两周完成原型。",
+    "keyPoints": [
+      "GPT-Ada可生成可编辑3D世界，并处理角色建模、动画与场景系统等技术工作。",
+      "OpenAI与Native Foreign、Amersia合作，将动画电影CRITTERZ改编为可玩游戏研究预览。",
+      "小团队借助GPT-Ada在Unreal Engine中约两周构建原创游戏原型，测试数十个原型。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

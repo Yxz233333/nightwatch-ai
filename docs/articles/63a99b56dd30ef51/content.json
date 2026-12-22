@@ -1,0 +1,27 @@
+{
+  "id": "63a99b56dd30ef51",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "正特征下除子的 Tate 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+  "date": "2026-12-19",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The Tate conjecture for divisors in positive characteristic",
+  "abstractEnglish": "We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "正特征下除子的 Tate 猜想",
+  "details": {
+    "overview": "该稿件研究正特征有限生成域上光滑真簇的除子 Tate 猜想。摘要声称证明了该猜想，并称在有限域上对每个可逆素数得到整系数版本；作者还表示由此推出全局函数域上所有阿贝尔簇的完整 Birch 和 Swinnerton-Dyer 公式及 Tate–Shafarevich 群有限性。该结果尚待独立核验，仓库收录不代表已同行评议。",
+    "keyPoints": [
+      "稿件声称证明正特征有限生成域上光滑真簇的除子 Tate 猜想。",
+      "摘要表示在有限域上对每个可逆素数得到整系数结果。",
+      "作者声称由此推出全局函数域上阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

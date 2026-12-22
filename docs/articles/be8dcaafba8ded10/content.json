@@ -1,0 +1,27 @@
+{
+  "id": "be8dcaafba8ded10",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+  "date": "2026-12-19",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+  "abstractEnglish": "We prove that for every elliptic curve $`E/\\mathbb Q`$ the rank of $`E(\\mathbb Q)`$ equals the order of vanishing of $`L(E,s)`$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+  "details": {
+    "overview": "该稿件研究有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想，作者声称证明了每条椭圆曲线E/ℚ的有理点群E(ℚ)的秩等于其L函数L(E,s)在s=1处的零点阶数。摘要表示，这确立了该猜想在有理数域上椭圆曲线情形中的秩相等部分。该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+    "keyPoints": [
+      "研究对象为有理数域上的椭圆曲线E/ℚ及其有理点群E(ℚ)的秩。",
+      "作者声称证明了E(ℚ)的秩等于L(E,s)在s=1处的零点阶数。",
+      "摘要表示该结果确立了Birch与Swinnerton-Dyer猜想中的秩相等部分。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

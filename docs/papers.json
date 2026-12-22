@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T00:02:40.920Z",
+  "syncedAt": "2026-12-22T00:00:40.933Z",
   "articles": [
     {
       "id": "fbfd5388d5181f79",
@@ -19735,6 +19735,114 @@
           "研究对象是射影直线上代数点对多个有限位有理目标的联合逼近。",
           "作者声称在平衡条件下，界使用绝对高度与显式二次型，且误差不依赖点的次数。",
           "对非有理点，作者通过调整目标高度来移除平衡条件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "be8dcaafba8ded10",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+      "abstractEnglish": "We prove that for every elliptic curve $`E/\\mathbb Q`$ the rank of $`E(\\mathbb Q)`$ equals the order of vanishing of $`L(E,s)`$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+      "details": {
+        "overview": "该稿件研究有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想，作者声称证明了每条椭圆曲线E/ℚ的有理点群E(ℚ)的秩等于其L函数L(E,s)在s=1处的零点阶数。摘要表示，这确立了该猜想在有理数域上椭圆曲线情形中的秩相等部分。该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+        "keyPoints": [
+          "研究对象为有理数域上的椭圆曲线E/ℚ及其有理点群E(ℚ)的秩。",
+          "作者声称证明了E(ℚ)的秩等于L(E,s)在s=1处的零点阶数。",
+          "摘要表示该结果确立了Birch与Swinnerton-Dyer猜想中的秩相等部分。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4f951a4b059e1de2",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+      "url": "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+      "abstractEnglish": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+      "details": {
+        "overview": "该稿件研究数域上阿贝尔簇的Tate–Shafarevich群，作者声称证明了该群对任意数域上的任意阿贝尔簇都是有限的。摘要仅给出这一结论，未提供证明思路、方法或具体条件；该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+        "keyPoints": [
+          "研究对象为数域上的阿贝尔簇及其Tate–Shafarevich群。",
+          "作者声称证明了该群对任意此类阿贝尔簇均有限。",
+          "摘要未给出证明方法或细节，所称结果尚待独立核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "3e3cae3a7e3f5f72",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers",
+      "abstractEnglish": "For every elliptic curve E over ℚ and every integer $`m\\ge1`$, we prove that all zeros of the completed L -function of $`\\mathop{\\mathrm{Sym}}\\nolimits ^m E`$ have real part $`(m+1)/2`$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+      "details": {
+        "overview": "该稿件声称，对ℚ上任意椭圆曲线E及任意整数m≥1，Sym^m E的完备L函数所有零点的实部均为(m+1)/2。作者发展了有限域上Frobenius图相交理论的算术类比：用全局高度不等式给出算术次数的下界，用各素数处的局部相交估计给出同一算术次数的上界，比较两者得到Frobenius迹加权和的充分抵消，从而排除临界线外的零点。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称对ℚ上任意椭圆曲线E及任意m≥1，Sym^m E的完备L函数零点实部均为(m+1)/2。",
+          "作者发展了有限域上Frobenius图相交理论的算术类比，作为证明工具。",
+          "通过全局高度下界与局部相交上界比较，得到Frobenius迹加权和的抵消。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "63a99b56dd30ef51",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "正特征下除子的 Tate 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Tate conjecture for divisors in positive characteristic",
+      "abstractEnglish": "We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "正特征下除子的 Tate 猜想",
+      "details": {
+        "overview": "该稿件研究正特征有限生成域上光滑真簇的除子 Tate 猜想。摘要声称证明了该猜想，并称在有限域上对每个可逆素数得到整系数版本；作者还表示由此推出全局函数域上所有阿贝尔簇的完整 Birch 和 Swinnerton-Dyer 公式及 Tate–Shafarevich 群有限性。该结果尚待独立核验，仓库收录不代表已同行评议。",
+        "keyPoints": [
+          "稿件声称证明正特征有限生成域上光滑真簇的除子 Tate 猜想。",
+          "摘要表示在有限域上对每个可逆素数得到整系数结果。",
+          "作者声称由此推出全局函数域上阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },

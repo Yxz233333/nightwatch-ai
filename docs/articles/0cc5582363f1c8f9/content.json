@@ -1,0 +1,27 @@
+{
+  "id": "0cc5582363f1c8f9",
+  "section": "news",
+  "category": "模型动态",
+  "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "date": "2026-12-22",
+  "source": "Hugging Face 原作者博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-21T18:12:39+00:00",
+  "recommendedOn": "2026-12-22",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "titleZh": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+  "summary": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。",
+  "details": {
+    "overview": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。作者称，在 Apple M5 Max 上文本生成达每秒 1353 个 token，较无草稿模型快 3.4 倍；在三星 Galaxy S26 Ultra 上达每秒 178 个 token，快 4.5 倍，并称输出与单独使用目标模型一致。",
+    "keyPoints": [
+      "发布两款 DFlash2 草稿模型，分别配合 LFM3-1.7B 和 LFM3-VL-2B 的 4 位版本使用。",
+      "作者称在 M5 Max 上提速 3.4 倍、在 Galaxy S26 Ultra 上提速 4.5 倍，并保持目标模型输出分布。",
+      "采用自适应草稿树，由目标模型一次前向验证整棵树，草稿模型仅改变 token 到达速度。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

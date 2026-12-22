@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-20T00:02:40.920Z",
-  "contentUpdatedAt": "2026-12-20T08:02:36+08:00",
+  "syncedAt": "2026-12-22T00:00:40.933Z",
+  "contentUpdatedAt": "2026-12-22T08:00:38+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-20",
+    "requestedThrough": "2026-12-22",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,7 +48,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1345,
+      "Codex GitHub Releases": 1352,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
@@ -60,7 +60,7 @@
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 35,
+      "OpenAI 数学仓库": 39,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
@@ -81,8 +81,8 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 55,
-      "Hugging Face 原作者博客": 52,
+      "OpenAI 官方发布": 58,
+      "Hugging Face 原作者博客": 54,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
       "ChatGPT Learn changelog": 1,
@@ -92,10 +92,11 @@
       "Anthropic 官方新闻": 1,
       "Anthropic 官方政策博客": 1,
       "Meta 官方新闻": 2,
-      "Anthropic 官方产品博客": 1
+      "Anthropic 官方产品博客": 1,
+      "Anthropic 官方发布": 1
     },
     "excludedNonAINews": 33,
-    "total": 4603,
+    "total": 4620,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -178,21 +179,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 143,
-        "codex": 125,
+        "news": 149,
+        "codex": 132,
         "chatgpt": 24,
-        "papers": 22
+        "papers": 26
       }
     },
-    "lastCheckedAt": "2026-12-20T08:02:36+08:00",
+    "lastCheckedAt": "2026-12-22T08:00:38+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-20T08:02:36+08:00",
-      "addedArticles": 2,
-      "recommendationsAdded": 0,
+      "checkedAt": "2026-12-22T08:00:38+08:00",
+      "addedArticles": 17,
+      "recommendationsAdded": 5,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "已核对官方产品日志、厂商资讯及 OpenAI math 索引。数学目录哈希无变化。Codex alpha.6、alpha.9、alpha.10 的正式发布端点返回 404，待复核。今日推荐无已核实的新增条目。"
+          "result": "OpenAI math 目录新增四篇手稿，PDF 均已验证。补录已核实的 Codex 测试版及厂商资讯。只有标签、缺少可核实发布页的构建暂缓。"
         }
       ],
       "partialSources": [
@@ -112415,6 +112416,432 @@
         ]
       },
       "publishedAt": "2026-12-18T20:00:47+00:00",
+      "interest": []
+    },
+    {
+      "id": "1591657e67dc0bdb",
+      "section": "news",
+      "category": "模型动态",
+      "title": "OpenAI 推出 OpenAI Voyager 计划",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "限受邀机构的预览",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing OpenAI Voyager",
+      "titleZh": "OpenAI 推出 OpenAI Voyager 计划",
+      "summary": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。",
+      "details": {
+        "overview": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。首个通过该计划提供的模型是 GPT-Ada。原文称其在芯片设计、GPU 内核优化、3D 动画与游戏开发、机器人、物理工程、预测和软件工程等任务上取得进展，并强调将依据迭代部署原则评估风险、完善保障。",
+        "keyPoints": [
+          "Voyager 面向部分企业与研究机构，提供前沿能力并共同开发新能力。",
+          "首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 及合作平台使用。",
+          "原文称 GPT-Ada 在芯片设计、内核优化、机器人和软件工程等任务上表现突出。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8c66eae530c132ab",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "GPT-Ada 助力物理学家在数十年难题上取得进展",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "研究预印本，具体结果见原文",
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "GPT-Ada helps physicists make progress on decades-old problems",
+      "titleZh": "GPT-Ada 助力物理学家在数十年难题上取得进展",
+      "summary": "OpenAI 称，两篇新预印本描述了物理学家使用 GPT-Ada 在长期难题上取得进展。",
+      "details": {
+        "overview": "OpenAI 称，两篇新预印本描述了物理学家使用 GPT-Ada 在长期难题上取得进展。一篇在 M 理论中构建了更简单的加速宇宙模型，并较精确地计算量子涨落产生的卡西米尔力；另一篇提出在空间格点上保留连续时间、抑制不需要的粒子伙伴，以推进标准模型实时模拟。作者声称这些工作为量子引力下的加速膨胀研究和标准模型动力学模拟提供了更精确的途径。",
+        "keyPoints": [
+          "作者声称在 M 理论中构建了更简单的稳定加速膨胀模型，并较精确计算卡西米尔力。",
+          "另一篇预印本提出空间格点加连续时间的方法，抑制不需要的粒子伙伴。",
+          "GPT-Ada 参与推导与计算，但材料未给出独立验证或实时模拟结果。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f344ef8ab2cc16fe",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "下一代游戏开发",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T05:44:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The next generation of game development",
+      "titleZh": "下一代游戏开发",
+      "summary": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。",
+      "details": {
+        "overview": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。首个可用模型GPT-Ada可生成可编辑的3D世界。OpenAI用其与 filmmakers 合作将动画电影CRITTERZ改编为可玩游戏，并在Unreal Engine中从零构建原创游戏Bite Size Town，声称小团队约两周完成原型。",
+        "keyPoints": [
+          "GPT-Ada可生成可编辑3D世界，并处理角色建模、动画与场景系统等技术工作。",
+          "OpenAI与Native Foreign、Amersia合作，将动画电影CRITTERZ改编为可玩游戏研究预览。",
+          "小团队借助GPT-Ada在Unreal Engine中约两周构建原创游戏原型，测试数十个原型。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0cc5582363f1c8f9",
+      "section": "news",
+      "category": "模型动态",
+      "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-22",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "titleZh": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "summary": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。",
+      "details": {
+        "overview": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。作者称，在 Apple M5 Max 上文本生成达每秒 1353 个 token，较无草稿模型快 3.4 倍；在三星 Galaxy S26 Ultra 上达每秒 178 个 token，快 4.5 倍，并称输出与单独使用目标模型一致。",
+        "keyPoints": [
+          "发布两款 DFlash2 草稿模型，分别配合 LFM3-1.7B 和 LFM3-VL-2B 的 4 位版本使用。",
+          "作者称在 M5 Max 上提速 3.4 倍、在 Galaxy S26 Ultra 上提速 4.5 倍，并保持目标模型输出分布。",
+          "采用自适应草稿树，由目标模型一次前向验证整棵树，草稿模型仅改变 token 到达速度。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "896c04ecd81702dc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-22",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "titleZh": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+      "summary": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。",
+      "details": {
+        "overview": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。作者在 Jetson Orin Nano 上运行 Hermes 智能体与 Pollen 控制器，在 GPU 工作站上用 Isaac Sim 和 Newton 物理引擎模拟机器人及环境，构成硬件在环测试。文中演示了坐下、站起、环视识别物体、走向蓝球和翻滚等文本指令任务，并说明后续将把同一应用连接到实体 Microduck。",
+        "keyPoints": [
+          "Isaac Sim 支持 Microduck 原生 API，仿真与实体机器人共用同一应用接口。",
+          "Jetson Orin Nano 本地运行 Nemotron 3.5 Bolt 与 Cosmos 3 Edge 模型，负责语言理解与视觉分析。",
+          "硬件在环设置可重置场景、重复测试，并演示坐下、环视、走向蓝球等指令任务。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "7aa78320e21bbbc0",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.12 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "date": "2026-12-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.12 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-20T22:30:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "ff8ef2cef86c0739",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.13 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "date": "2026-12-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.13 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T00:37:03Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "7e0cb0d15f9a5838",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.14 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+      "date": "2026-12-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.14 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T05:00:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "9c4fc60e47ae10ae",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.15 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "date": "2026-12-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.15 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T06:34:25Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "5fa7af6b9fb3c934",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.16 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+      "date": "2026-12-21",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.16 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T10:23:41Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "749fd5520aef238a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.18 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.18 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T18:02:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "5662d370607ef70e",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.19 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.19 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-21T20:57:22Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "be8dcaafba8ded10",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+      "abstractEnglish": "We prove that for every elliptic curve $`E/\\mathbb Q`$ the rank of $`E(\\mathbb Q)`$ equals the order of vanishing of $`L(E,s)`$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "关于有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想",
+      "details": {
+        "overview": "该稿件研究有理数域上椭圆曲线的Birch与Swinnerton-Dyer猜想，作者声称证明了每条椭圆曲线E/ℚ的有理点群E(ℚ)的秩等于其L函数L(E,s)在s=1处的零点阶数。摘要表示，这确立了该猜想在有理数域上椭圆曲线情形中的秩相等部分。该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+        "keyPoints": [
+          "研究对象为有理数域上的椭圆曲线E/ℚ及其有理点群E(ℚ)的秩。",
+          "作者声称证明了E(ℚ)的秩等于L(E,s)在s=1处的零点阶数。",
+          "摘要表示该结果确立了Birch与Swinnerton-Dyer猜想中的秩相等部分。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4f951a4b059e1de2",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+      "url": "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+      "abstractEnglish": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+      "details": {
+        "overview": "该稿件研究数域上阿贝尔簇的Tate–Shafarevich群，作者声称证明了该群对任意数域上的任意阿贝尔簇都是有限的。摘要仅给出这一结论，未提供证明思路、方法或具体条件；该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+        "keyPoints": [
+          "研究对象为数域上的阿贝尔簇及其Tate–Shafarevich群。",
+          "作者声称证明了该群对任意此类阿贝尔簇均有限。",
+          "摘要未给出证明方法或细节，所称结果尚待独立核验。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "3e3cae3a7e3f5f72",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers",
+      "abstractEnglish": "For every elliptic curve E over ℚ and every integer $`m\\ge1`$, we prove that all zeros of the completed L -function of $`\\mathop{\\mathrm{Sym}}\\nolimits ^m E`$ have real part $`(m+1)/2`$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+      "details": {
+        "overview": "该稿件声称，对ℚ上任意椭圆曲线E及任意整数m≥1，Sym^m E的完备L函数所有零点的实部均为(m+1)/2。作者发展了有限域上Frobenius图相交理论的算术类比：用全局高度不等式给出算术次数的下界，用各素数处的局部相交估计给出同一算术次数的上界，比较两者得到Frobenius迹加权和的充分抵消，从而排除临界线外的零点。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称对ℚ上任意椭圆曲线E及任意m≥1，Sym^m E的完备L函数零点实部均为(m+1)/2。",
+          "作者发展了有限域上Frobenius图相交理论的算术类比，作为证明工具。",
+          "通过全局高度下界与局部相交上界比较，得到Frobenius迹加权和的抵消。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "63a99b56dd30ef51",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "正特征下除子的 Tate 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+      "date": "2026-12-19",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Tate conjecture for divisors in positive characteristic",
+      "abstractEnglish": "We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "正特征下除子的 Tate 猜想",
+      "details": {
+        "overview": "该稿件研究正特征有限生成域上光滑真簇的除子 Tate 猜想。摘要声称证明了该猜想，并称在有限域上对每个可逆素数得到整系数版本；作者还表示由此推出全局函数域上所有阿贝尔簇的完整 Birch 和 Swinnerton-Dyer 公式及 Tate–Shafarevich 群有限性。该结果尚待独立核验，仓库收录不代表已同行评议。",
+        "keyPoints": [
+          "稿件声称证明正特征有限生成域上光滑真簇的除子 Tate 猜想。",
+          "摘要表示在有限域上对每个可逆素数得到整系数结果。",
+          "作者声称由此推出全局函数域上阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "65474bf4aa5c8f15",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "source": "Anthropic 官方发布",
+      "recommended": false,
+      "titleZh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "summary": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+      "details": {
+        "overview": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+        "keyPoints": [
+          "两款模型的每 token 定价分别维持上一代水平。",
+          "Sonnet 5.6 成为 Claude 网页免费套餐的默认模型。"
+        ]
+      },
+      "status": "已发布",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
   ]

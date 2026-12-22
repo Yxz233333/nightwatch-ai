@@ -1,0 +1,27 @@
+{
+  "id": "3e3cae3a7e3f5f72",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+  "date": "2026-12-19",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers",
+  "abstractEnglish": "For every elliptic curve E over ℚ and every integer $`m\\ge1`$, we prove that all zeros of the completed L -function of $`\\mathop{\\mathrm{Sym}}\\nolimits ^m E`$ have real part $`(m+1)/2`$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "ℚ上椭圆曲线及其对称幂的黎曼假设",
+  "details": {
+    "overview": "该稿件声称，对ℚ上任意椭圆曲线E及任意整数m≥1，Sym^m E的完备L函数所有零点的实部均为(m+1)/2。作者发展了有限域上Frobenius图相交理论的算术类比：用全局高度不等式给出算术次数的下界，用各素数处的局部相交估计给出同一算术次数的上界，比较两者得到Frobenius迹加权和的充分抵消，从而排除临界线外的零点。该结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称对ℚ上任意椭圆曲线E及任意m≥1，Sym^m E的完备L函数零点实部均为(m+1)/2。",
+      "作者发展了有限域上Frobenius图相交理论的算术类比，作为证明工具。",
+      "通过全局高度下界与局部相交上界比较，得到Frobenius迹加权和的抵消。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

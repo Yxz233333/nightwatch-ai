@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T00:02:40.920Z",
+  "syncedAt": "2026-12-22T00:00:40.933Z",
   "articles": [
     {
       "id": "e985bef486a031bf",
@@ -51678,6 +51678,163 @@
         ]
       },
       "publishedAt": "2026-12-18T20:00:47+00:00",
+      "interest": []
+    },
+    {
+      "id": "1591657e67dc0bdb",
+      "section": "news",
+      "category": "模型动态",
+      "title": "OpenAI 推出 OpenAI Voyager 计划",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "限受邀机构的预览",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Introducing OpenAI Voyager",
+      "titleZh": "OpenAI 推出 OpenAI Voyager 计划",
+      "summary": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。",
+      "details": {
+        "overview": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。首个通过该计划提供的模型是 GPT-Ada。原文称其在芯片设计、GPU 内核优化、3D 动画与游戏开发、机器人、物理工程、预测和软件工程等任务上取得进展，并强调将依据迭代部署原则评估风险、完善保障。",
+        "keyPoints": [
+          "Voyager 面向部分企业与研究机构，提供前沿能力并共同开发新能力。",
+          "首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 及合作平台使用。",
+          "原文称 GPT-Ada 在芯片设计、内核优化、机器人和软件工程等任务上表现突出。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8c66eae530c132ab",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "GPT-Ada 助力物理学家在数十年难题上取得进展",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "研究预印本，具体结果见原文",
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "GPT-Ada helps physicists make progress on decades-old problems",
+      "titleZh": "GPT-Ada 助力物理学家在数十年难题上取得进展",
+      "summary": "OpenAI 称，两篇新预印本描述了物理学家使用 GPT-Ada 在长期难题上取得进展。",
+      "details": {
+        "overview": "OpenAI 称，两篇新预印本描述了物理学家使用 GPT-Ada 在长期难题上取得进展。一篇在 M 理论中构建了更简单的加速宇宙模型，并较精确地计算量子涨落产生的卡西米尔力；另一篇提出在空间格点上保留连续时间、抑制不需要的粒子伙伴，以推进标准模型实时模拟。作者声称这些工作为量子引力下的加速膨胀研究和标准模型动力学模拟提供了更精确的途径。",
+        "keyPoints": [
+          "作者声称在 M 理论中构建了更简单的稳定加速膨胀模型，并较精确计算卡西米尔力。",
+          "另一篇预印本提出空间格点加连续时间的方法，抑制不需要的粒子伙伴。",
+          "GPT-Ada 参与推导与计算，但材料未给出独立验证或实时模拟结果。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f344ef8ab2cc16fe",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "下一代游戏开发",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T05:44:00+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The next generation of game development",
+      "titleZh": "下一代游戏开发",
+      "summary": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。",
+      "details": {
+        "overview": "OpenAI发布文章介绍其最新AI模型在游戏开发中的应用，并推出Voyager计划，向部分公司和研究机构开放早期访问。首个可用模型GPT-Ada可生成可编辑的3D世界。OpenAI用其与 filmmakers 合作将动画电影CRITTERZ改编为可玩游戏，并在Unreal Engine中从零构建原创游戏Bite Size Town，声称小团队约两周完成原型。",
+        "keyPoints": [
+          "GPT-Ada可生成可编辑3D世界，并处理角色建模、动画与场景系统等技术工作。",
+          "OpenAI与Native Foreign、Amersia合作，将动画电影CRITTERZ改编为可玩游戏研究预览。",
+          "小团队借助GPT-Ada在Unreal Engine中约两周构建原创游戏原型，测试数十个原型。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0cc5582363f1c8f9",
+      "section": "news",
+      "category": "模型动态",
+      "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-22",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "titleZh": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "summary": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。",
+      "details": {
+        "overview": "Liquid AI 发布 LFM3-DFlash2 草稿模型家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，用于对 LFM3-1.7B 与 LFM3-VL-2B 的 4 位版本进行推测解码。作者称，在 Apple M5 Max 上文本生成达每秒 1353 个 token，较无草稿模型快 3.4 倍；在三星 Galaxy S26 Ultra 上达每秒 178 个 token，快 4.5 倍，并称输出与单独使用目标模型一致。",
+        "keyPoints": [
+          "发布两款 DFlash2 草稿模型，分别配合 LFM3-1.7B 和 LFM3-VL-2B 的 4 位版本使用。",
+          "作者称在 M5 Max 上提速 3.4 倍、在 Galaxy S26 Ultra 上提速 4.5 倍，并保持目标模型输出分布。",
+          "采用自适应草稿树，由目标模型一次前向验证整棵树，草稿模型仅改变 token 到达速度。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "896c04ecd81702dc",
+      "section": "news",
+      "category": "工具动态",
+      "title": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-22",
+      "source": "Hugging Face 原作者博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "recommendedOn": "2026-12-22",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "titleZh": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制",
+      "summary": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。",
+      "details": {
+        "overview": "该教程介绍 NVIDIA Isaac Sim 现已支持 Microduck 原生 API，开发者可用同一接口向仿真或实体机器人发送运动指令并接收相机、传感器与状态数据。作者在 Jetson Orin Nano 上运行 Hermes 智能体与 Pollen 控制器，在 GPU 工作站上用 Isaac Sim 和 Newton 物理引擎模拟机器人及环境，构成硬件在环测试。文中演示了坐下、站起、环视识别物体、走向蓝球和翻滚等文本指令任务，并说明后续将把同一应用连接到实体 Microduck。",
+        "keyPoints": [
+          "Isaac Sim 支持 Microduck 原生 API，仿真与实体机器人共用同一应用接口。",
+          "Jetson Orin Nano 本地运行 Nemotron 3.5 Bolt 与 Cosmos 3 Edge 模型，负责语言理解与视觉分析。",
+          "硬件在环设置可重置场景、重复测试，并演示坐下、环视、走向蓝球等指令任务。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "65474bf4aa5c8f15",
+      "section": "news",
+      "category": "模型动态",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "source": "Anthropic 官方发布",
+      "recommended": false,
+      "titleZh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "summary": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+      "details": {
+        "overview": "Anthropic 发布两款模型。官方称 Opus 5.6 改善视觉理解及复杂任务处理，Sonnet 5.6 面向日常和高吞吐工作。",
+        "keyPoints": [
+          "两款模型的每 token 定价分别维持上一代水平。",
+          "Sonnet 5.6 成为 Claude 网页免费套餐的默认模型。"
+        ]
+      },
+      "status": "已发布",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
   ]

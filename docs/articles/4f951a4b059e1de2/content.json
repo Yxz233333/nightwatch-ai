@@ -1,0 +1,27 @@
+{
+  "id": "4f951a4b059e1de2",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+  "url": "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+  "date": "2026-12-19",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+  "abstractEnglish": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "数域上阿贝尔簇的Tate–Shafarevich群的有限性",
+  "details": {
+    "overview": "该稿件研究数域上阿贝尔簇的Tate–Shafarevich群，作者声称证明了该群对任意数域上的任意阿贝尔簇都是有限的。摘要仅给出这一结论，未提供证明思路、方法或具体条件；该结果尚待独立核验，仓库收录不代表已通过同行评议。",
+    "keyPoints": [
+      "研究对象为数域上的阿贝尔簇及其Tate–Shafarevich群。",
+      "作者声称证明了该群对任意此类阿贝尔簇均有限。",
+      "摘要未给出证明方法或细节，所称结果尚待独立核验。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1591657e67dc0bdb",
+  "section": "news",
+  "category": "模型动态",
+  "title": "OpenAI 推出 OpenAI Voyager 计划",
+  "url": "https://openai.com/index/voyager",
+  "date": "2026-12-21",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "限受邀机构的预览",
+  "publishedAt": "2026-12-21T14:00:00+00:00",
+  "recommendedOn": "2026-12-22",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Introducing OpenAI Voyager",
+  "titleZh": "OpenAI 推出 OpenAI Voyager 计划",
+  "summary": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。",
+  "details": {
+    "overview": "OpenAI 宣布推出 OpenAI Voyager 计划，面向部分企业与研究机构开放前沿 AI 能力，并与其合作开发新能力。首个通过该计划提供的模型是 GPT-Ada。原文称其在芯片设计、GPU 内核优化、3D 动画与游戏开发、机器人、物理工程、预测和软件工程等任务上取得进展，并强调将依据迭代部署原则评估风险、完善保障。",
+    "keyPoints": [
+      "Voyager 面向部分企业与研究机构，提供前沿能力并共同开发新能力。",
+      "首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 及合作平台使用。",
+      "原文称 GPT-Ada 在芯片设计、内核优化、机器人和软件工程等任务上表现突出。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
