@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T08:00:38+08:00",
+  "updatedAt": "2026-12-23T07:59:52+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-22",
+    "requestedThrough": "2026-12-23",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,14 +45,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1352,
+      "Codex GitHub Releases": 1364,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 248,
+      "ChatGPT 官方发布说明": 249,
       "DeepSeek 官方更新": 11,
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -62,7 +62,7 @@
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
       "Ai2 官方博客": 1,
-      "Google DeepMind 官方博客": 25,
+      "Google DeepMind 官方博客": 26,
       "Hugging Face 官方及社区博客": 21,
       "Microsoft Research 官方博客": 5,
       "ChatGPT Learn 官方变更日志": 11,
@@ -78,7 +78,7 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 58,
+      "OpenAI 官方发布": 62,
       "Hugging Face 原作者博客": 54,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
@@ -90,10 +90,12 @@
       "Anthropic 官方政策博客": 1,
       "Meta 官方新闻": 2,
       "Anthropic 官方产品博客": 1,
-      "Anthropic 官方发布": 1
+      "Anthropic 官方发布": 1,
+      "Kimi 官方博客": 1,
+      "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4620,
+    "total": 4640,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -176,21 +178,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 149,
-        "codex": 132,
-        "chatgpt": 24,
+        "news": 156,
+        "codex": 144,
+        "chatgpt": 25,
         "papers": 26
       }
     },
-    "lastCheckedAt": "2026-12-22T08:00:38+08:00",
+    "lastCheckedAt": "2026-12-23T07:59:52+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-22T08:00:38+08:00",
-      "addedArticles": 17,
-      "recommendationsAdded": 5,
+      "checkedAt": "2026-12-23T07:59:52+08:00",
+      "addedArticles": 20,
+      "recommendationsAdded": 3,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "OpenAI math 目录新增四篇手稿，PDF 均已验证。补录已核实的 Codex 测试版及厂商资讯。只有标签、缺少可核实发布页的构建暂缓。"
+          "result": "核对官方产品日志、Codex 测试版发布记录，补录已核实的 0.180.0-alpha.20；仅标签的 0.181.0-alpha.3 暂缓、厂商资讯。OpenAI math 目录哈希无变化。时间未详的资讯按原日期存档。"
         }
       ],
       "partialSources": [
@@ -108209,6 +108211,458 @@
         ]
       },
       "status": "已发布",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "84eddf01bcac1328",
+      "section": "news",
+      "category": "工具动态",
+      "title": "新版金融服务版ChatGPT借助GPT-6.3 Astra变得更智能",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-23",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "recommendedOn": "2026-12-23",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "titleZh": "新版金融服务版ChatGPT借助GPT-6.3 Astra变得更智能",
+      "summary": "OpenAI宣布更新金融服务版ChatGPT，基于GPT-6.3 Astra提升金融推理与判断能力，并改进金融搜索。",
+      "details": {
+        "overview": "OpenAI宣布更新金融服务版ChatGPT，基于GPT-6.3 Astra提升金融推理与判断能力，并改进金融搜索。新增公司筛选器、LSEG共识预期与Grata私营公司数据，以及邮件、Office插件、财报电话会回放等功能。作者称在56项内部投行任务评测中平均得分50.9%，高于Claude Fable 5.2的46.8%，且单任务成本约低70%；该评测为内部测试。",
+        "keyPoints": [
+          "基于GPT-6.3 Astra强化金融推理与判断，帮助分析师跨文件理解公司业绩驱动因素。",
+          "新增公司筛选器、LSEG共识预期和Grata私营公司数据，并扩展邮件与Office插件功能。",
+          "作者称在56项内部投行任务评测中平均得分50.9%，高于Claude Fable 5.2的46.8%。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "83a282cdda9a0b50",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "OpenAI安全案例方法的最新进展",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22",
+      "source": "OpenAI 官方发布",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "recommendedOn": "2026-12-23",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "An update on OpenAI’s approach to safety cases",
+      "titleZh": "OpenAI安全案例方法的最新进展",
+      "summary": "OpenAI介绍其安全案例机制：自Hugging Face事件后，要求涉及推理的研究任务在运行前须有获批安全案例，并由Control Room系统自动执行。",
+      "details": {
+        "overview": "OpenAI介绍其安全案例机制：自Hugging Face事件后，要求涉及推理的研究任务在运行前须有获批安全案例，并由Control Room系统自动执行。每个案例回答模型对齐程度、边界防护与运行中监控三个问题，由研究、安全负责人及治理机构审查。文中还披露了暂停大规模智能体协作实验、发布IM2前沿强化学习训练脱敏案例，以及9至11月至少41次暂停模型输出的情况。",
+        "keyPoints": [
+          "安全案例须回答模型对齐、边界防护和运行监控三问，由研究、安全负责人及治理机构审查。",
+          "因约1万个智能体协作的规模，OpenAI暂停相关研究近六周，后分阶段恢复并设并发上限。",
+          "IM2案例规定最高级别未解决警报须在30分钟内自动暂停模型输出，9至11月记录至少41次暂停。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "91712dbb7b26ce7d",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "OpenAI 在多伦多开设加拿大办公室",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "date": "2026-12-22",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Opening an OpenAI Office in Canada",
+      "titleZh": "OpenAI 在多伦多开设加拿大办公室",
+      "summary": "OpenAI 宣布在多伦多设立新办公室，称此举将深化对加拿大及其经济的投入，并借助当地人才与科技社区扩大团队、创造就业。",
+      "details": {
+        "overview": "OpenAI 宣布在多伦多设立新办公室，称此举将深化对加拿大及其经济的投入，并借助当地人才与科技社区扩大团队、创造就业。原文提到加拿大已进入其全球 API 开发者市场前十，并列举 Loblaw、KPMG Canada、Creative Destruction Lab 和 Village Media 等合作案例。该办公室的具体规模、招聘数量与时间表未在材料中披露。",
+        "keyPoints": [
+          "OpenAI 宣布在多伦多开设新办公室，称将扩大团队并为加拿大创造新就业机会。",
+          "原文称加拿大已位列 OpenAI 全球 API 开发者市场前十，并列举多家本地合作案例。",
+          "材料未披露办公室规模、招聘数量或具体时间表，相关细节需以官方后续信息为准。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "33479898136c85eb",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "titleZh": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
+      "summary": "OpenAI 发布内容称，并购领域 AI 代理公司 Hebbia 使用 GPT-6.3 Astra 后，投资者完成部分财务分析所需的步骤从约九步降至约五步。",
+      "details": {
+        "overview": "OpenAI 发布内容称，并购领域 AI 代理公司 Hebbia 使用 GPT-6.3 Astra 后，投资者完成部分财务分析所需的步骤从约九步降至约五步。Hebbia 自研模型先解析合同与财报并提取相关段落和数字，再交由 GPT-6.3 Astra 跨文档套用定义、重算杠杆率并追溯引用。作者称这有助于交易团队减少拼凑数字的时间，更多用于判断数字含义。",
+        "keyPoints": [
+          "Hebbia 自研模型解析复杂文档并提取相关段落与数字，再交给 GPT-6.3 Astra 处理。",
+          "Hebbia 测试中，部分财务分析由早期模型约九步降至 GPT-6.3 Astra 约五步。",
+          "案例中模型依据贷款协议及修订条款重算杠杆率，并定位缓冲变薄的季度。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "2600c928ff3092dd",
+      "section": "news",
+      "category": "工具动态",
+      "title": "为AI智能体引入实时安全监督",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-22",
+      "source": "Google DeepMind 官方博客",
+      "recommended": true,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "recommendedOn": "2026-12-23",
+      "recommendationReason": "滚动24小时内实际发布的官方消息。",
+      "titleEn": "Bringing real-time security oversight to AI agents",
+      "titleZh": "为AI智能体引入实时安全监督",
+      "summary": "谷歌DeepMind分享其内置安全监督智能体的早期评估与技术白皮书，针对自主AI智能体在多步工作流中执行命令、读取外部内容、访问文件时可能遭遇的提示注入攻击。",
+      "details": {
+        "overview": "谷歌DeepMind分享其内置安全监督智能体的早期评估与技术白皮书，针对自主AI智能体在多步工作流中执行命令、读取外部内容、访问文件时可能遭遇的提示注入攻击。该方案将规则代码、谷歌安全工具与选择性AI推理结合，在动作执行前检查真实行为，对常规操作放行、对高风险操作暂停或阻断。作者声称在内部部署与第三方测试中减少了成功攻击，同时保持工作流低中断。",
+        "keyPoints": [
+          "安全监督智能体在执行前检查多步工作流中的真实动作，而非仅检查提示与输出。",
+          "采用规则代码、安全工具与选择性AI推理的混合方式，以降低单一AI监控被误导的风险。",
+          "作者声称在对抗测试与第三方评估中减少成功攻击，并让近99%内部动作无中断通过。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      }
+    },
+    {
+      "id": "3c78594e9ca9395b",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.20 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.20 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T01:27:43Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "c6782d208d541645",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.21 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.21 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T03:45:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "66f35dd43544c710",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.22 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.22 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T05:12:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "aa6a7d5272c8a249",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.23 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.23 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T07:21:31Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "86d86ce3ec8c639a",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.24 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.24 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T08:43:26Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "506b2272d1f90bc9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.25 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.25 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T10:32:34Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "a0ce275e7aba3192",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.26 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.26 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T13:27:39Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "94dff7fa83c24cc8",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.27 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27",
+      "date": "2026-12-22",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.27 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T15:02:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "870e32952f673458",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.28 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28",
+      "date": "2026-12-23",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.28 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T17:36:20Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "a5e62996aa88cb06",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.180.0-alpha.29 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29",
+      "date": "2026-12-23",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.180.0-alpha.29 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T19:18:46Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "bb3aa95d0a6d1339",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.1 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+      "date": "2026-12-23",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.1 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T20:43:58Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "a77b4e273b4ceaa5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.2 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+      "date": "2026-12-23",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.2 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-22T22:29:22Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "f988e84db5d52f16",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT dot 可跟进会议并整理待办",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-meetings-20261222",
+      "date": "2026-12-22",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT dot 可跟进会议并整理待办",
+      "summary": "征得所有与会者同意后，dot 可以使用电脑音频转写会议，并在结束后整理会议记录和待办。",
+      "details": {
+        "overview": "征得所有与会者同意后，dot 可以使用电脑音频转写会议，并在结束后整理会议记录和待办。",
+        "keyPoints": [
+          "会议期间可私下向 dot 提问，结束后记录保存在 ChatGPT Space。",
+          "功能向符合条件的 macOS 桌面端 Business 和 Enterprise 用户逐步开放。Enterprise 需管理员启用。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "46ece4001be28974",
+      "section": "news",
+      "category": "模型动态",
+      "title": "月之暗面推出 Kimi K3.2 Flash",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "date": "2026-12-22",
+      "source": "Kimi 官方博客",
+      "recommended": false,
+      "titleZh": "月之暗面推出 Kimi K3.2 Flash",
+      "summary": "Kimi 发布面向日常任务的 K3.2 Flash，支持原生图片和视频输入及一百万 token 上下文。",
+      "details": {
+        "overview": "Kimi 发布面向日常任务的 K3.2 Flash，支持原生图片和视频输入及一百万 token 上下文。",
+        "keyPoints": [
+          "官方公告覆盖 Kimi Work、Kimi Code、网页和移动应用，账号可用时间取决于推出进度。",
+          "Kimi Code 日志单独记录了该平台的上线日期。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "b4921d767117c848",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Google Antigravity 推出安卓与 iOS 应用",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "date": "2026-12-21",
+      "source": "Google Antigravity 官方博客",
+      "recommended": false,
+      "titleZh": "Google Antigravity 推出安卓与 iOS 应用",
+      "summary": "Google 推出 Antigravity 移动应用，支持从手机发起、查看和调整编码任务。",
+      "details": {
+        "overview": "Google 推出 Antigravity 移动应用，支持从手机发起、查看和调整编码任务。",
+        "keyPoints": [
+          "可查看 Google 托管的远程任务，也可控制已配对的客户端会话。",
+          "可用性取决于平台、系统版本和账号资格。"
+        ]
+      },
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
