@@ -1,0 +1,27 @@
+{
+  "id": "84eddf01bcac1328",
+  "section": "news",
+  "category": "工具动态",
+  "title": "新版金融服务版ChatGPT借助GPT-6.3 Astra变得更智能",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "date": "2026-12-23",
+  "source": "OpenAI 官方发布",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-22T19:00:00+00:00",
+  "recommendedOn": "2026-12-23",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "titleZh": "新版金融服务版ChatGPT借助GPT-6.3 Astra变得更智能",
+  "summary": "OpenAI宣布更新金融服务版ChatGPT，基于GPT-6.3 Astra提升金融推理与判断能力，并改进金融搜索。",
+  "details": {
+    "overview": "OpenAI宣布更新金融服务版ChatGPT，基于GPT-6.3 Astra提升金融推理与判断能力，并改进金融搜索。新增公司筛选器、LSEG共识预期与Grata私营公司数据，以及邮件、Office插件、财报电话会回放等功能。作者称在56项内部投行任务评测中平均得分50.9%，高于Claude Fable 5.2的46.8%，且单任务成本约低70%；该评测为内部测试。",
+    "keyPoints": [
+      "基于GPT-6.3 Astra强化金融推理与判断，帮助分析师跨文件理解公司业绩驱动因素。",
+      "新增公司筛选器、LSEG共识预期和Grata私营公司数据，并扩展邮件与Office插件功能。",
+      "作者称在56项内部投行任务评测中平均得分50.9%，高于Claude Fable 5.2的46.8%。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "46ece4001be28974",
+  "section": "news",
+  "category": "模型动态",
+  "title": "月之暗面推出 Kimi K3.2 Flash",
+  "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+  "date": "2026-12-22",
+  "source": "Kimi 官方博客",
+  "recommended": false,
+  "titleZh": "月之暗面推出 Kimi K3.2 Flash",
+  "summary": "Kimi 发布面向日常任务的 K3.2 Flash，支持原生图片和视频输入及一百万 token 上下文。",
+  "details": {
+    "overview": "Kimi 发布面向日常任务的 K3.2 Flash，支持原生图片和视频输入及一百万 token 上下文。",
+    "keyPoints": [
+      "官方公告覆盖 Kimi Work、Kimi Code、网页和移动应用，账号可用时间取决于推出进度。",
+      "Kimi Code 日志单独记录了该平台的上线日期。"
+    ]
+  },
+  "status": "逐步推出",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

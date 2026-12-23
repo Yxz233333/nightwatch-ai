@@ -1,0 +1,27 @@
+{
+  "id": "2600c928ff3092dd",
+  "section": "news",
+  "category": "工具动态",
+  "title": "为AI智能体引入实时安全监督",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "date": "2026-12-22",
+  "source": "Google DeepMind 官方博客",
+  "recommended": true,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publishedAt": "2026-12-22T14:02:46+00:00",
+  "recommendedOn": "2026-12-23",
+  "recommendationReason": "滚动24小时内实际发布的官方消息。",
+  "titleEn": "Bringing real-time security oversight to AI agents",
+  "titleZh": "为AI智能体引入实时安全监督",
+  "summary": "谷歌DeepMind分享其内置安全监督智能体的早期评估与技术白皮书，针对自主AI智能体在多步工作流中执行命令、读取外部内容、访问文件时可能遭遇的提示注入攻击。",
+  "details": {
+    "overview": "谷歌DeepMind分享其内置安全监督智能体的早期评估与技术白皮书，针对自主AI智能体在多步工作流中执行命令、读取外部内容、访问文件时可能遭遇的提示注入攻击。该方案将规则代码、谷歌安全工具与选择性AI推理结合，在动作执行前检查真实行为，对常规操作放行、对高风险操作暂停或阻断。作者声称在内部部署与第三方测试中减少了成功攻击，同时保持工作流低中断。",
+    "keyPoints": [
+      "安全监督智能体在执行前检查多步工作流中的真实动作，而非仅检查提示与输出。",
+      "采用规则代码、安全工具与选择性AI推理的混合方式，以降低单一AI监控被误导的风险。",
+      "作者声称在对抗测试与第三方评估中减少成功攻击，并让近99%内部动作无中断通过。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T00:00:40.933Z",
+  "syncedAt": "2026-12-22T23:59:57.211Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -6047,6 +6047,28 @@
         ]
       },
       "status": "已公布可用",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "f988e84db5d52f16",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT dot 可跟进会议并整理待办",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-meetings-20261222",
+      "date": "2026-12-22",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT dot 可跟进会议并整理待办",
+      "summary": "征得所有与会者同意后，dot 可以使用电脑音频转写会议，并在结束后整理会议记录和待办。",
+      "details": {
+        "overview": "征得所有与会者同意后，dot 可以使用电脑音频转写会议，并在结束后整理会议记录和待办。",
+        "keyPoints": [
+          "会议期间可私下向 dot 提问，结束后记录保存在 ChatGPT Space。",
+          "功能向符合条件的 macOS 桌面端 Business 和 Enterprise 用户逐步开放。Enterprise 需管理员启用。"
+        ]
+      },
+      "status": "逐步推出",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }

@@ -1,0 +1,25 @@
+{
+  "id": "33479898136c85eb",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "date": "2026-12-21",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "titleZh": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
+  "summary": "OpenAI 发布内容称，并购领域 AI 代理公司 Hebbia 使用 GPT-6.3 Astra 后，投资者完成部分财务分析所需的步骤从约九步降至约五步。",
+  "details": {
+    "overview": "OpenAI 发布内容称，并购领域 AI 代理公司 Hebbia 使用 GPT-6.3 Astra 后，投资者完成部分财务分析所需的步骤从约九步降至约五步。Hebbia 自研模型先解析合同与财报并提取相关段落和数字，再交由 GPT-6.3 Astra 跨文档套用定义、重算杠杆率并追溯引用。作者称这有助于交易团队减少拼凑数字的时间，更多用于判断数字含义。",
+    "keyPoints": [
+      "Hebbia 自研模型解析复杂文档并提取相关段落与数字，再交给 GPT-6.3 Astra 处理。",
+      "Hebbia 测试中，部分财务分析由早期模型约九步降至 GPT-6.3 Astra 约五步。",
+      "案例中模型依据贷款协议及修订条款重算杠杆率，并定位缓冲变薄的季度。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
