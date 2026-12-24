@@ -1,0 +1,25 @@
+{
+  "id": "581bfaffd0c189a1",
+  "section": "news",
+  "category": "工具动态",
+  "title": "OpenAI 展示 GPT-Ada 辅助制作可编辑 3D 动画",
+  "url": "https://openai.com/index/animating-worlds",
+  "date": "2026-12-23",
+  "source": "OpenAI 官方发布",
+  "recommended": false,
+  "status": "受邀机构预览",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleEn": "Animating worlds",
+  "titleZh": "OpenAI 展示 GPT-Ada 辅助制作可编辑 3D 动画",
+  "summary": "OpenAI 介绍其 Voyager 计划中的 GPT‑Ada 模型如何辅助艺术家制作可编辑动画：模型可编写代码并调用专业 3D 工具，生成角色、环境与镜头运动，并模拟布料、流体、光照等物理效果。",
+  "details": {
+    "overview": "OpenAI 介绍其 Voyager 计划中的 GPT‑Ada 模型如何辅助艺术家制作可编辑动画：模型可编写代码并调用专业 3D 工具，生成角色、环境与镜头运动，并模拟布料、流体、光照等物理效果。文中展示了围巾飘动、冰下城市、露珠、鸟巢和空间站坠落等示例，还提到艺术家可通过对话反复修改场景，或手动接管编辑。该能力目前面向部分企业与研究机构早期开放。",
+    "keyPoints": [
+      "GPT‑Ada 可写代码并调用专业 3D 工具，生成可独立编辑的角色、环境与镜头。",
+      "示例中模型模拟布料、流体、光照等物理过程，并支持按提示反复修改场景。",
+      "相关能力通过 OpenAI Voyager 向部分企业与研究机构早期开放。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
