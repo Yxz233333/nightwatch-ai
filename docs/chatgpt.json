@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T00:05:44.643Z",
+  "syncedAt": "2026-12-25T00:02:19.878Z",
   "articles": [
     {
       "id": "d801af45ebed7c9b",
@@ -6066,6 +6066,28 @@
         "keyPoints": [
           "会议期间可私下向 dot 提问，结束后记录保存在 ChatGPT Space。",
           "功能向符合条件的 macOS 桌面端 Business 和 Enterprise 用户逐步开放。Enterprise 需管理员启用。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "536e0c1de67bfd74",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sound-chatgpt-20261223",
+      "date": "2026-12-23",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "summary": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+      "details": {
+        "overview": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+        "keyPoints": [
+          "向全球付费套餐的网页和桌面端逐步推出。",
+          "ChatGPT 需要较高推理等级，当前 API 暂不支持。"
         ]
       },
       "status": "逐步推出",

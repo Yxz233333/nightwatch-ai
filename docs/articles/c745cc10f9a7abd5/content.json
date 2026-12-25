@@ -1,0 +1,22 @@
+{
+  "id": "c745cc10f9a7abd5",
+  "section": "codex",
+  "category": "功能更新",
+  "title": "ChatGPT Work 与 Codex 逐步开放声音生成",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sound-codex-20261223",
+  "date": "2026-12-23",
+  "source": "ChatGPT 官方发布说明",
+  "recommended": false,
+  "titleZh": "ChatGPT Work 与 Codex 逐步开放声音生成",
+  "summary": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+  "details": {
+    "overview": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+    "keyPoints": [
+      "向全球付费套餐的网页和桌面端逐步推出。",
+      "ChatGPT 需要较高推理等级，当前 API 暂不支持。"
+    ]
+  },
+  "status": "逐步推出",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}

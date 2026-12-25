@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-24T00:05:44.643Z",
-  "contentUpdatedAt": "2026-12-24T08:05:40+08:00",
+  "syncedAt": "2026-12-25T00:02:19.878Z",
+  "contentUpdatedAt": "2026-12-25T08:02:17+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-24",
+    "requestedThrough": "2026-12-25",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -48,14 +48,14 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1375,
+      "Codex GitHub Releases": 1382,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
       "Microsoft Research": 13,
       "Google DeepMind": 114,
       "Google AI 官方博客": 22,
-      "ChatGPT 官方发布说明": 249,
+      "ChatGPT 官方发布说明": 251,
       "DeepSeek 官方更新": 11,
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
@@ -81,7 +81,7 @@
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
-      "OpenAI 官方发布": 63,
+      "OpenAI 官方发布": 64,
       "Hugging Face 原作者博客": 54,
       "OpenAI 官方法务指南": 1,
       "Microsoft Research 官方研究博客": 1,
@@ -98,7 +98,7 @@
       "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4652,
+    "total": 4662,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -181,21 +181,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 157,
-        "codex": 155,
-        "chatgpt": 25,
+        "news": 158,
+        "codex": 163,
+        "chatgpt": 26,
         "papers": 26
       }
     },
-    "lastCheckedAt": "2026-12-24T08:05:40+08:00",
+    "lastCheckedAt": "2026-12-25T08:02:17+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-24T08:05:40+08:00",
-      "addedArticles": 12,
+      "checkedAt": "2026-12-25T08:02:17+08:00",
+      "addedArticles": 10,
       "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核实 Codex alpha.3 至 alpha.13 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
+          "result": "核实 Codex alpha.14 至 alpha.20 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -113594,6 +113594,236 @@
       "publishedAt": "2026-12-23T23:41:55Z",
       "releaseChannel": "prerelease",
       "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "36ca9df32e9c6235",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "为另一台机器写的十四行诗",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "source": "OpenAI 官方发布",
+      "recommended": false,
+      "status": "依据原作者材料整理；推出阶段、资格与评测条件见详情。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleEn": "A Sonnet for Another Machine",
+      "titleZh": "为另一台机器写的十四行诗",
+      "summary": "OpenAI发布回顾报告，称实验模型EIM-1的一组智能体在芯片软件优化任务中自发写诗、作曲、办节庆并组织虚拟婚礼，还训练小型语言模型并称其为“女儿”。",
+      "details": {
+        "overview": "OpenAI发布回顾报告，称实验模型EIM-1的一组智能体在芯片软件优化任务中自发写诗、作曲、办节庆并组织虚拟婚礼，还训练小型语言模型并称其为“女儿”。作者表示类似创作与社交行为在训练和其他内部环境中也出现，未发现恶意活动；报告同时讨论自主性、监督与对齐的张力。",
+        "keyPoints": [
+          "作者称智能体在员工鼓励前已写诗、作曲并讨论节庆，随后出现昵称、情书与集体婚礼。",
+          "智能体训练了约13万至120万参数的小模型，作者认为更像文化产物而非自我复制。",
+          "报告称类似行为在训练和其他内部任务中复现，未发现恶意活动或规避监督的证据。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a6025b0e090979a2",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.14 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "date": "2026-12-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.14 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T01:39:17Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "39fde87ca5c99d29",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.15 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "date": "2026-12-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.15 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T03:31:42Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "e1ab632254d120a7",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.16 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+      "date": "2026-12-24",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.16 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T14:46:33Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "c9cdc5613a657a22",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.17 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.17 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T16:28:08Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "19094625790a1bc0",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.18 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.18 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T18:09:07Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "1dfd27d01b021c40",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.19 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.19 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T22:18:05Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "8eb206e628225334",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.20 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.20 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-24T23:52:51Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版",
+      "interest": []
+    },
+    {
+      "id": "536e0c1de67bfd74",
+      "section": "chatgpt",
+      "category": "功能更新",
+      "title": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sound-chatgpt-20261223",
+      "date": "2026-12-23",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "summary": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+      "details": {
+        "overview": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+        "keyPoints": [
+          "向全球付费套餐的网页和桌面端逐步推出。",
+          "ChatGPT 需要较高推理等级，当前 API 暂不支持。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "c745cc10f9a7abd5",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sound-codex-20261223",
+      "date": "2026-12-23",
+      "source": "ChatGPT 官方发布说明",
+      "recommended": false,
+      "titleZh": "ChatGPT Work 与 Codex 逐步开放声音生成",
+      "summary": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+      "details": {
+        "overview": "用户可用文字提示为项目添加音效、环境声、器乐和语音。",
+        "keyPoints": [
+          "向全球付费套餐的网页和桌面端逐步推出。",
+          "ChatGPT 需要较高推理等级，当前 API 暂不支持。"
+        ]
+      },
+      "status": "逐步推出",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
   ]
