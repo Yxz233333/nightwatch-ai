@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T08:02:17+08:00",
+  "updatedAt": "2026-12-26T08:03:47+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-25",
+    "requestedThrough": "2026-12-26",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1382,
+      "Codex GitHub Releases": 1384,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
@@ -95,7 +95,7 @@
       "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4662,
+    "total": 4664,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -179,20 +179,20 @@
       },
       "2026-12": {
         "news": 158,
-        "codex": 163,
+        "codex": 165,
         "chatgpt": 26,
         "papers": 26
       }
     },
-    "lastCheckedAt": "2026-12-25T08:02:17+08:00",
+    "lastCheckedAt": "2026-12-26T08:03:47+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-25T08:02:17+08:00",
-      "addedArticles": 10,
+      "checkedAt": "2026-12-26T08:03:47+08:00",
+      "addedArticles": 2,
       "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核实 Codex alpha.14 至 alpha.20 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
+          "result": "核实 Codex alpha.21 至 alpha.22 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -109150,6 +109150,50 @@
       },
       "status": "逐步推出",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "dfe2849707d02a92",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.21 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.21 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-25T01:41:49Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "d1fcf4b6d61623a8",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.22 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "date": "2026-12-25",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.22 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-25T04:29:15Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
     }
   ]
 }
