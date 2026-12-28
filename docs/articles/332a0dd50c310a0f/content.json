@@ -1,0 +1,27 @@
+{
+  "id": "332a0dd50c310a0f",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "数域上阿贝尔簇的Birch and Swinnerton-Dyer猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+  "abstractEnglish": "We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound $`O(X^{1/2+\\varepsilon})`$ for smooth sums over good places of norm comparable to X . This gives a holomorphic Euler logarithm on $`\\Re s>1`$, also for Artin twists. For the untwisted L -function the logarithm is real on $`(1,\\infty)`$, giving positivity of the leading coefficient.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "数域上阿贝尔簇的Birch and Swinnerton-Dyer猜想",
+  "details": {
+    "overview": "该稿件声称证明数域上每个阿贝尔簇的Birch and Swinnerton-Dyer猜想。作者表示，通过合成算术上同调中的体积比较得到中心阶与首项系数的绝对值；对Frobenius迹除以范数平方根，证明范数约为X的好素点光滑和满足O(X^{1/2+ε})界，从而在Re s>1上得到全纯Euler对数，并推广到Artin扭曲；未扭曲L函数的对数在(1,∞)上为实，给出首项系数为正。该结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称对任意数域上的每个阿贝尔簇证明BSD猜想。",
+      "作者用合成算术上同调的体积比较确定中心阶和首项系数绝对值。",
+      "对Frobenius迹的光滑和给出O(X^{1/2+ε})界，并据此得到Euler对数与正性。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

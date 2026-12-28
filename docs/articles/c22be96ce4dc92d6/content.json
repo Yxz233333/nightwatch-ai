@@ -1,0 +1,27 @@
+{
+  "id": "c22be96ce4dc92d6",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Artin 扭曲与等变 Birch 和 Swinnerton-Dyer 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture",
+  "abstractEnglish": "Let $`A/K`$ be an abelian variety and $`F/K`$ a finite Galois extension of number fields. For each irreducible complex representation $`\\tau`$ of $`\\mathrm{Gal}(F/K)`$, the order of $`L(A/K,\\tau,s)`$ at 1 equals the multiplicity of $`\\tau`$ in $`A(F)\\otimes\\mathbb{C}`$. Determinants in synthetic arithmetic cohomology give the modulus of the leading coefficient. A general arithmetic formula for its phase remains open. For rational-valued characters, BSD invariants over intermediate fields give the coefficient itself. For a quintic trace kernel, height pairings and Gauss sums give the phases of four derivatives. These characterwise formulas leave the integral equivariant Tamagawa number conjecture open.\n\nFor each prime p we realize every finite abelian p -group as $`\\text{Ш}(Z/\\mathbb{Q})[p^\\infty]`$ for some abelian variety $`Z/\\mathbb{Q}`$. Fix finitely many abelian varieties over number fields and a sufficiently large prime $`\\ell`$. For a positive density of primes $`q\\equiv1\\bmod\\ell`$, all their twists by Dirichlet characters of conductor q and $`\\ell`$-power order have nonzero central values. We also prove Kato’s cyclotomic main conjecture for elliptic curves over ℚ at every height-one prime not containing two.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Artin 扭曲与等变 Birch 和 Swinnerton-Dyer 猜想",
+  "details": {
+    "overview": "稿件研究数域上阿贝尔簇 A/K 与有限伽罗瓦扩张 F/K 的等变 BSD 猜想。摘要称，对每个不可约复表示 τ，L(A/K,τ,s) 在 1 处的零点阶等于 τ 在 A(F)⊗C 中的重数；合成算术上同调的行列式给出首项系数的模，但相位的一般算术公式仍未解决。作者对有理值特征、五次迹核等情形给出部分公式，并声称实现任意有限阿贝尔 p-群为某阿贝尔簇的 Ш 群，以及证明椭圆曲线在 ℚ 上的 Kato 分圆主猜想（高度一素点不含 2）。",
+    "keyPoints": [
+      "摘要称 L(A/K,τ,s) 在 1 处的零点阶等于 τ 在 A(F)⊗C 中的重数。",
+      "合成算术上同调的行列式给出首项系数的模，但一般相位公式仍开放。",
+      "作者声称对五次迹核用高度配对与高斯和给出四个导数的相位。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

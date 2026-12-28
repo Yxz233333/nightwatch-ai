@@ -1,0 +1,27 @@
+{
+  "id": "04304607dead25f9",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "合成算术上同调 III：周期、高度与调节子",
+  "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Synthetic arithmetic cohomology III. Periods, heights and regulators",
+  "abstractEnglish": "We use synthetic arithmetic cohomology to compare the leading coefficients predicted by the Birch and Swinnerton-Dyer conjecture. We give a determinant formula for their ratio when the two abelian varieties over ℚ have the same Mordell–Weil rank and are isogenous over $`\\overline{\\mathbb{Q}}`$. On an extension of each variety by a split torus we integrate along loops and paths to rational points. The resulting matrix records both the real Néron periods and the height pairing with the dual. At each finite prime the same loops and paths give the rational basis in which we compute the integral determinant of the strict Selmer complex.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "合成算术上同调 III：周期、高度与调节子",
+  "details": {
+    "overview": "该稿件利用合成算术上同调比较 Birch 和 Swinnerton-Dyer 猜想所预测的首项系数。作者声称，当两个定义在 ℚ 上的阿贝尔簇具有相同 Mordell–Weil 秩且在 $\\overline{\\mathbb{Q}}$ 上同源时，可给出其首项系数之比的确定性公式。方法是在每个簇由分裂环面扩张后，沿环路及到有理点的路径积分，所得矩阵同时记录实 Néron 周期与对偶的高度配对；在各有限素数处，同样的环路与路径给出计算严格 Selmer 复形整行列式的有理基。",
+    "keyPoints": [
+      "稿件提出用合成算术上同调比较 BSD 猜想预测的首项系数。",
+      "作者声称在相同 Mordell–Weil 秩且 $\\overline{\\mathbb{Q}}$ 上同源时给出比值行列式公式。",
+      "构造的矩阵同时记录实 Néron 周期与对偶高度配对，并用于有限素数处的整行列式。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

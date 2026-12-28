@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T23:56:09.173Z",
+  "syncedAt": "2026-12-28T00:00:16.319Z",
   "articles": [
     {
       "id": "fbfd5388d5181f79",
@@ -19843,6 +19843,222 @@
           "稿件声称证明正特征有限生成域上光滑真簇的除子 Tate 猜想。",
           "摘要表示在有限域上对每个可逆素数得到整系数结果。",
           "作者声称由此推出全局函数域上阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "7dfc17bd77a5cc95",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Artin全纯性与正插值",
+      "url": "https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Artin holomorphy and positive interpolation",
+      "abstractEnglish": "Let $`K/\\mathbb{Q}`$ be finite Galois with group G . Given a real $`h\\in C_c^\\infty(\\mathbb{R}\\times G)`$ and a closed half-line I , we construct a nonnegative smooth function P supported in $`I\\times G`$. For each irreducible representation of G and each zero of multiplicity m of its completed Artin L -function, the corresponding Fourier matrices of P and h agree through order $`m-1`$. We may prescribe any exponential rate of decay for P and all its derivatives. We also give another proof of Artin holomorphy and the Riemann hypothesis for finite-image representations over all number fields.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Artin全纯性与正插值",
+      "details": {
+        "overview": "稿件研究有限Galois扩张K/Q及其Galois群G。给定实值紧支撑光滑函数h与闭半直线I，作者构造支撑在I×G上的非负光滑函数P，使其与h的傅里叶矩阵在G的每个不可约表示对应的完备Artin L函数零点处，按零点重数m匹配到m-1阶；并可预设P及其各阶导数的指数衰减率。摘要还声称给出Artin全纯性及所有数域上有限像表示Riemann假设的另一证明，结果尚待独立核验。",
+        "keyPoints": [
+          "构造支撑于闭半直线与Galois群乘积上的非负光滑插值函数P。",
+          "P与h的傅里叶矩阵在每个Artin L函数零点处按重数匹配至m-1阶。",
+          "可预设P及其各阶导数的指数衰减率，并声称给出相关全纯性与Riemann假设的另一证明。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "021d3d876955272a",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "合成算术上同调 I：构造与黎曼–罗赫公式",
+      "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Synthetic arithmetic cohomology I. Construction and Riemann–Roch",
+      "abstractEnglish": "We construct synthetic arithmetic cohomology and prove a Riemann–Roch formula. On two axes the Euler characteristic is the product of the adjusted pole widths minus the energy of the diagonal multiplicity, a sum of squares over Artin zeros. For divisors with either width zero, only $`H^1`$ can contribute, so its length equals that sum. At each finite Galois level we give a sequence of such divisors, chosen without knowing the zeros. The resulting lengths determine the zero divisor of every completed irreducible Artin L -function at that level. For several axes we form a symmetric matrix with the adjusted widths on the diagonal and the square roots of the pair energies off the diagonal. Its determinant is the Euler characteristic whenever the pairs of positive energy form a forest.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "合成算术上同调 I：构造与黎曼–罗赫公式",
+      "details": {
+        "overview": "稿件提出一种合成算术上同调，并声称证明黎曼–罗赫公式。摘要表示，在两轴情形下，欧拉示性数等于调整后极点宽度之积减去对角重数的能量，该能量是 Artin 零点上的平方和；若某宽度为零，则仅 H^1 可贡献，其长度等于该平方和。作者还给出在每个有限 Galois 层上不依赖零点选取的除子序列，并称其长度可确定各完备不可约 Artin L 函数的零点除子。多轴情形下构造对称矩阵，在正能量对构成森林时其行列式等于欧拉示性数。",
+        "keyPoints": [
+          "构造合成算术上同调，并声称证明两轴情形的黎曼–罗赫公式。",
+          "欧拉示性数表示为调整宽度之积减去 Artin 零点平方和能量。",
+          "给出不依赖零点选取的除子序列，并称可确定 Artin L 函数零点除子。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8f4933f0ec67de8f",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "合成算术上同调 II：与伽罗瓦上同调的比较",
+      "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Synthetic arithmetic cohomology II. Comparison to Galois cohomology",
+      "abstractEnglish": "For finite Galois modules over a number field k , Laurent expansion on complexes of synthetic arithmetic sections in two variables recovers the localization maps up to isomorphism in the derived category of diagrams. We use auxiliary finite coefficients and one finite cyclotomic layer per coefficient prime. For an abelian variety $`A/k`$, we embed $`A[p^m]`$ in a larger local module so that exactly the classes in the Kummer image become zero. The resulting Selmer comparison gives finite certificates that specified points in $`A(k)`$ span $`A(k)\\otimes_{\\mathbb{Z}}\\mathbb{Q}`$. We also prove a product formula for local determinants whose defect is the alternating sum of lengths of cone cohomology.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "合成算术上同调 II：与伽罗瓦上同调的比较",
+      "details": {
+        "overview": "稿件研究数域 k 上有限伽罗瓦模的合成算术上同调，声称对双变量合成算术截面复形作洛朗展开，可在图表的导出范畴中恢复局部化映射的同构类。作者借助辅助有限系数及每个系数素数的一层有限分圆层，将阿贝尔簇 A/k 的 A[p^m] 嵌入更大的局部模，使 Kummer 像中的类恰好变为零；由此的 Selmer 比较给出有限证书，说明 A(k) 中指定点张成 A(k)⊗_Z Q。稿件还证明局部行列式的乘积公式，其缺陷为锥上同调长度的交错和。",
+        "keyPoints": [
+          "对双变量合成算术截面复形作洛朗展开，声称恢复局部化映射的导出范畴同构类。",
+          "将 A[p^m] 嵌入更大局部模，使 Kummer 像中的类恰好为零，并据此作 Selmer 比较。",
+          "声称得到有限证书，证明指定点张成 A(k)⊗_Z Q，并证明局部行列式乘积公式。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "04304607dead25f9",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "合成算术上同调 III：周期、高度与调节子",
+      "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Synthetic arithmetic cohomology III. Periods, heights and regulators",
+      "abstractEnglish": "We use synthetic arithmetic cohomology to compare the leading coefficients predicted by the Birch and Swinnerton-Dyer conjecture. We give a determinant formula for their ratio when the two abelian varieties over ℚ have the same Mordell–Weil rank and are isogenous over $`\\overline{\\mathbb{Q}}`$. On an extension of each variety by a split torus we integrate along loops and paths to rational points. The resulting matrix records both the real Néron periods and the height pairing with the dual. At each finite prime the same loops and paths give the rational basis in which we compute the integral determinant of the strict Selmer complex.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "合成算术上同调 III：周期、高度与调节子",
+      "details": {
+        "overview": "该稿件利用合成算术上同调比较 Birch 和 Swinnerton-Dyer 猜想所预测的首项系数。作者声称，当两个定义在 ℚ 上的阿贝尔簇具有相同 Mordell–Weil 秩且在 $\\overline{\\mathbb{Q}}$ 上同源时，可给出其首项系数之比的确定性公式。方法是在每个簇由分裂环面扩张后，沿环路及到有理点的路径积分，所得矩阵同时记录实 Néron 周期与对偶的高度配对；在各有限素数处，同样的环路与路径给出计算严格 Selmer 复形整行列式的有理基。",
+        "keyPoints": [
+          "稿件提出用合成算术上同调比较 BSD 猜想预测的首项系数。",
+          "作者声称在相同 Mordell–Weil 秩且 $\\overline{\\mathbb{Q}}$ 上同源时给出比值行列式公式。",
+          "构造的矩阵同时记录实 Néron 周期与对偶高度配对，并用于有限素数处的整行列式。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "4935cbea85a2ae82",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "有理数域上椭圆曲线的强 Birch 与 Swinnerton-Dyer 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ",
+      "abstractEnglish": "We prove the Birch and Swinnerton-Dyer leading coefficient formula for every elliptic curve E over ℚ. If E has rank r , take quadratic twists $`T_0,T_1`$ of ranks zero and one. Using exact samples at higher integers, we identify the central value of $`L(E,s)L(T_0,s)^{r-1}/L(T_1,s)^r`$ with a relative volume in synthetic arithmetic cohomology. We also prove that the values $`L(E,m)`$, indexed by ℚ-isogeny classes and integers $`m\\ge2`$, are algebraically independent over the field of pure periods.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "有理数域上椭圆曲线的强 Birch 与 Swinnerton-Dyer 猜想",
+      "details": {
+        "overview": "该稿件声称对有理数域 ℚ 上每条椭圆曲线 E 证明了 Birch 与 Swinnerton-Dyer 猜想的主项系数公式。作者在秩为 r 时取秩分别为 0 和 1 的二次扭曲 T₀、T₁，利用高整数处的精确采样，将 L(E,s)L(T₀,s)^{r-1}/L(T₁,s)^r 的中心值识别为合成算术上同调中的相对体积；并声称 L(E,m) 在纯周期域上代数独立。上述结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称对 ℚ 上所有椭圆曲线证明 BSD 主项系数公式。",
+          "作者用秩 0 与秩 1 的二次扭曲及高整数精确采样识别中心值。",
+          "另称按同源类与 m≥2 索引的 L(E,m) 在纯周期域上代数独立。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "ae2f4013d886e971",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "合成算术上同调 IV：阿贝尔簇的 L-函数",
+      "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Synthetic arithmetic cohomology IV. <i>L</i>-functions of abelian varieties",
+      "abstractEnglish": "We continue the L -function of every abelian variety A over a number field K from its Euler product to $`s=1`$. On every branch reaching 1, the order of vanishing is $`\\mathrm{rank}\\,A(K)`$ and the absolute value of the leading coefficient is given by the Birch and Swinnerton-Dyer formula. Relative volume comparisons determine the logarithm of this absolute value up to one constant per Galois orbit of simple geometric isogeny classes. We realize the Lie coordinates at all places by a single isomorphism in synthetic arithmetic cohomology. The product formula for its change of volume forces each constant to vanish.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "合成算术上同调 IV：阿贝尔簇的 L-函数",
+      "details": {
+        "overview": "该稿件研究数域 K 上任意阿贝尔簇 A 的 L-函数，将其从欧拉乘积延拓至 s=1。作者声称，在每条到达 1 的分支上，零点阶等于 rank A(K)，首项系数的绝对值由 Birch 和 Swinnerton-Dyer 公式给出；相对体积比较可将该绝对值的对数确定到每个 Galois 轨道一个常数，并借助合成算术上同调中的单一同构及体积变换的乘积公式迫使这些常数消失。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件将阿贝尔簇 L-函数从欧拉乘积延拓到 s=1，并讨论各分支的零点阶。",
+          "作者声称零点阶为 rank A(K)，首项系数绝对值满足 Birch 和 Swinnerton-Dyer 公式。",
+          "通过合成算术上同调中的同构与体积乘积公式，作者声称可消去剩余常数。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "332a0dd50c310a0f",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "数域上阿贝尔簇的Birch and Swinnerton-Dyer猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+      "abstractEnglish": "We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound $`O(X^{1/2+\\varepsilon})`$ for smooth sums over good places of norm comparable to X . This gives a holomorphic Euler logarithm on $`\\Re s>1`$, also for Artin twists. For the untwisted L -function the logarithm is real on $`(1,\\infty)`$, giving positivity of the leading coefficient.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "数域上阿贝尔簇的Birch and Swinnerton-Dyer猜想",
+      "details": {
+        "overview": "该稿件声称证明数域上每个阿贝尔簇的Birch and Swinnerton-Dyer猜想。作者表示，通过合成算术上同调中的体积比较得到中心阶与首项系数的绝对值；对Frobenius迹除以范数平方根，证明范数约为X的好素点光滑和满足O(X^{1/2+ε})界，从而在Re s>1上得到全纯Euler对数，并推广到Artin扭曲；未扭曲L函数的对数在(1,∞)上为实，给出首项系数为正。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称对任意数域上的每个阿贝尔簇证明BSD猜想。",
+          "作者用合成算术上同调的体积比较确定中心阶和首项系数绝对值。",
+          "对Frobenius迹的光滑和给出O(X^{1/2+ε})界，并据此得到Euler对数与正性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "c22be96ce4dc92d6",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "Artin 扭曲与等变 Birch 和 Swinnerton-Dyer 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf",
+      "date": "2026-12-25",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture",
+      "abstractEnglish": "Let $`A/K`$ be an abelian variety and $`F/K`$ a finite Galois extension of number fields. For each irreducible complex representation $`\\tau`$ of $`\\mathrm{Gal}(F/K)`$, the order of $`L(A/K,\\tau,s)`$ at 1 equals the multiplicity of $`\\tau`$ in $`A(F)\\otimes\\mathbb{C}`$. Determinants in synthetic arithmetic cohomology give the modulus of the leading coefficient. A general arithmetic formula for its phase remains open. For rational-valued characters, BSD invariants over intermediate fields give the coefficient itself. For a quintic trace kernel, height pairings and Gauss sums give the phases of four derivatives. These characterwise formulas leave the integral equivariant Tamagawa number conjecture open.\n\nFor each prime p we realize every finite abelian p -group as $`\\text{Ш}(Z/\\mathbb{Q})[p^\\infty]`$ for some abelian variety $`Z/\\mathbb{Q}`$. Fix finitely many abelian varieties over number fields and a sufficiently large prime $`\\ell`$. For a positive density of primes $`q\\equiv1\\bmod\\ell`$, all their twists by Dirichlet characters of conductor q and $`\\ell`$-power order have nonzero central values. We also prove Kato’s cyclotomic main conjecture for elliptic curves over ℚ at every height-one prime not containing two.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "Artin 扭曲与等变 Birch 和 Swinnerton-Dyer 猜想",
+      "details": {
+        "overview": "稿件研究数域上阿贝尔簇 A/K 与有限伽罗瓦扩张 F/K 的等变 BSD 猜想。摘要称，对每个不可约复表示 τ，L(A/K,τ,s) 在 1 处的零点阶等于 τ 在 A(F)⊗C 中的重数；合成算术上同调的行列式给出首项系数的模，但相位的一般算术公式仍未解决。作者对有理值特征、五次迹核等情形给出部分公式，并声称实现任意有限阿贝尔 p-群为某阿贝尔簇的 Ш 群，以及证明椭圆曲线在 ℚ 上的 Kato 分圆主猜想（高度一素点不含 2）。",
+        "keyPoints": [
+          "摘要称 L(A/K,τ,s) 在 1 处的零点阶等于 τ 在 A(F)⊗C 中的重数。",
+          "合成算术上同调的行列式给出首项系数的模，但一般相位公式仍开放。",
+          "作者声称对五次迹核用高度配对与高斯和给出四个导数的相位。"
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },

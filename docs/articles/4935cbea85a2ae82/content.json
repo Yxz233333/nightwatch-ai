@@ -1,0 +1,27 @@
+{
+  "id": "4935cbea85a2ae82",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "有理数域上椭圆曲线的强 Birch 与 Swinnerton-Dyer 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ",
+  "abstractEnglish": "We prove the Birch and Swinnerton-Dyer leading coefficient formula for every elliptic curve E over ℚ. If E has rank r , take quadratic twists $`T_0,T_1`$ of ranks zero and one. Using exact samples at higher integers, we identify the central value of $`L(E,s)L(T_0,s)^{r-1}/L(T_1,s)^r`$ with a relative volume in synthetic arithmetic cohomology. We also prove that the values $`L(E,m)`$, indexed by ℚ-isogeny classes and integers $`m\\ge2`$, are algebraically independent over the field of pure periods.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "有理数域上椭圆曲线的强 Birch 与 Swinnerton-Dyer 猜想",
+  "details": {
+    "overview": "该稿件声称对有理数域 ℚ 上每条椭圆曲线 E 证明了 Birch 与 Swinnerton-Dyer 猜想的主项系数公式。作者在秩为 r 时取秩分别为 0 和 1 的二次扭曲 T₀、T₁，利用高整数处的精确采样，将 L(E,s)L(T₀,s)^{r-1}/L(T₁,s)^r 的中心值识别为合成算术上同调中的相对体积；并声称 L(E,m) 在纯周期域上代数独立。上述结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称对 ℚ 上所有椭圆曲线证明 BSD 主项系数公式。",
+      "作者用秩 0 与秩 1 的二次扭曲及高整数精确采样识别中心值。",
+      "另称按同源类与 m≥2 索引的 L(E,m) 在纯周期域上代数独立。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

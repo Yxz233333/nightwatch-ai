@@ -1,0 +1,27 @@
+{
+  "id": "021d3d876955272a",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "合成算术上同调 I：构造与黎曼–罗赫公式",
+  "url": "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Synthetic arithmetic cohomology I. Construction and Riemann–Roch",
+  "abstractEnglish": "We construct synthetic arithmetic cohomology and prove a Riemann–Roch formula. On two axes the Euler characteristic is the product of the adjusted pole widths minus the energy of the diagonal multiplicity, a sum of squares over Artin zeros. For divisors with either width zero, only $`H^1`$ can contribute, so its length equals that sum. At each finite Galois level we give a sequence of such divisors, chosen without knowing the zeros. The resulting lengths determine the zero divisor of every completed irreducible Artin L -function at that level. For several axes we form a symmetric matrix with the adjusted widths on the diagonal and the square roots of the pair energies off the diagonal. Its determinant is the Euler characteristic whenever the pairs of positive energy form a forest.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "合成算术上同调 I：构造与黎曼–罗赫公式",
+  "details": {
+    "overview": "稿件提出一种合成算术上同调，并声称证明黎曼–罗赫公式。摘要表示，在两轴情形下，欧拉示性数等于调整后极点宽度之积减去对角重数的能量，该能量是 Artin 零点上的平方和；若某宽度为零，则仅 H^1 可贡献，其长度等于该平方和。作者还给出在每个有限 Galois 层上不依赖零点选取的除子序列，并称其长度可确定各完备不可约 Artin L 函数的零点除子。多轴情形下构造对称矩阵，在正能量对构成森林时其行列式等于欧拉示性数。",
+    "keyPoints": [
+      "构造合成算术上同调，并声称证明两轴情形的黎曼–罗赫公式。",
+      "欧拉示性数表示为调整宽度之积减去 Artin 零点平方和能量。",
+      "给出不依赖零点选取的除子序列，并称可确定 Artin L 函数零点除子。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

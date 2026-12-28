@@ -1,0 +1,27 @@
+{
+  "id": "7dfc17bd77a5cc95",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "Artin全纯性与正插值",
+  "url": "https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf",
+  "date": "2026-12-25",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Artin holomorphy and positive interpolation",
+  "abstractEnglish": "Let $`K/\\mathbb{Q}`$ be finite Galois with group G . Given a real $`h\\in C_c^\\infty(\\mathbb{R}\\times G)`$ and a closed half-line I , we construct a nonnegative smooth function P supported in $`I\\times G`$. For each irreducible representation of G and each zero of multiplicity m of its completed Artin L -function, the corresponding Fourier matrices of P and h agree through order $`m-1`$. We may prescribe any exponential rate of decay for P and all its derivatives. We also give another proof of Artin holomorphy and the Riemann hypothesis for finite-image representations over all number fields.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "Artin全纯性与正插值",
+  "details": {
+    "overview": "稿件研究有限Galois扩张K/Q及其Galois群G。给定实值紧支撑光滑函数h与闭半直线I，作者构造支撑在I×G上的非负光滑函数P，使其与h的傅里叶矩阵在G的每个不可约表示对应的完备Artin L函数零点处，按零点重数m匹配到m-1阶；并可预设P及其各阶导数的指数衰减率。摘要还声称给出Artin全纯性及所有数域上有限像表示Riemann假设的另一证明，结果尚待独立核验。",
+    "keyPoints": [
+      "构造支撑于闭半直线与Galois群乘积上的非负光滑插值函数P。",
+      "P与h的傅里叶矩阵在每个Artin L函数零点处按重数匹配至m-1阶。",
+      "可预设P及其各阶导数的指数衰减率，并声称给出相关全纯性与Riemann假设的另一证明。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
