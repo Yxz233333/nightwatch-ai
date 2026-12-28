@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T00:00:16.319Z",
+  "syncedAt": "2026-12-28T23:56:12.356Z",
   "articles": [
     {
       "id": "e985bef486a031bf",
@@ -52059,6 +52059,28 @@
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       },
+      "interest": []
+    },
+    {
+      "id": "94dfafc7c2ee7daa",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Google 介绍搜索 AI 模式的年度目标规划用法",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "titleZh": "Google 介绍搜索 AI 模式的年度目标规划用法",
+      "summary": "Google 分享六种使用搜索和 AI 模式规划新年目标的方法。",
+      "details": {
+        "overview": "Google 分享六种使用搜索和 AI 模式规划新年目标的方法。",
+        "keyPoints": [
+          "其中一个示例是连接 Google Wallet，借助搜索中的个人智能功能规划财务目标。",
+          "文章介绍已有功能的使用场景，具体发布时间未详。"
+        ]
+      },
+      "status": "使用指南",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
       "interest": []
     }
   ]
