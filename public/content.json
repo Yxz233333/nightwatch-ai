@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T08:00:12+08:00",
+  "updatedAt": "2026-12-29T07:56:05+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-28",
+    "requestedThrough": "2026-12-29",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -45,7 +45,7 @@
     "sourceCounts": {
       "OpenAI 官方新闻": 762,
       "Hugging Face 官方博客": 254,
-      "Codex GitHub Releases": 1394,
+      "Codex GitHub Releases": 1396,
       "NVIDIA 官方博客": 392,
       "Anthropic 官方新闻与研究": 257,
       "MiniMax 官方博客": 2,
@@ -74,7 +74,7 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 30,
+      "Google 官方博客": 31,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
@@ -95,7 +95,7 @@
       "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4682,
+    "total": 4685,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -178,21 +178,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 158,
-        "codex": 175,
+        "news": 159,
+        "codex": 177,
         "chatgpt": 26,
         "papers": 34
       }
     },
-    "lastCheckedAt": "2026-12-28T08:00:12+08:00",
+    "lastCheckedAt": "2026-12-29T07:56:05+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-28T08:00:12+08:00",
-      "addedArticles": 17,
+      "checkedAt": "2026-12-29T07:56:05+08:00",
+      "addedArticles": 3,
       "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核实 Codex alpha.24 至 alpha.32 已发布，官方未列详细变更。OpenAI math 目录新增8篇手稿，PDF已核验。今日推荐无已核实的新增条目。"
+          "result": "核实 Codex alpha.33 和 alpha.34 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -109622,6 +109622,71 @@
         ],
         "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
       }
+    },
+    {
+      "id": "4318ce512acc3e79",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.33 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "date": "2026-12-28",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.33 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-28T06:53:21Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "af3906a2727080c9",
+      "section": "codex",
+      "category": "功能更新",
+      "title": "Codex CLI 0.181.0-alpha.34 测试版发布",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "date": "2026-12-29",
+      "source": "Codex GitHub Releases",
+      "recommended": false,
+      "titleZh": "Codex CLI 0.181.0-alpha.34 测试版发布",
+      "summary": "该版本已通过预发布渠道发布。",
+      "details": {
+        "overview": "该版本已通过预发布渠道发布。",
+        "keyPoints": [
+          "发布正文列出版本号。",
+          "官方未提供逐项变更说明。"
+        ]
+      },
+      "publishedAt": "2026-12-28T17:39:14Z",
+      "releaseChannel": "prerelease",
+      "status": "已发布测试版"
+    },
+    {
+      "id": "94dfafc7c2ee7daa",
+      "section": "news",
+      "category": "工具动态",
+      "title": "Google 介绍搜索 AI 模式的年度目标规划用法",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "titleZh": "Google 介绍搜索 AI 模式的年度目标规划用法",
+      "summary": "Google 分享六种使用搜索和 AI 模式规划新年目标的方法。",
+      "details": {
+        "overview": "Google 分享六种使用搜索和 AI 模式规划新年目标的方法。",
+        "keyPoints": [
+          "其中一个示例是连接 Google Wallet，借助搜索中的个人智能功能规划财务目标。",
+          "文章介绍已有功能的使用场景，具体发布时间未详。"
+        ]
+      },
+      "status": "使用指南",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
 }
