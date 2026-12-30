@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T07:56:05+08:00",
+  "updatedAt": "2026-12-31T07:58:27+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-29",
+    "requestedThrough": "2026-12-31",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -74,7 +74,7 @@
       "Anthropic 官方公告": 2,
       "OpenAI 官方工程博客": 1,
       "OpenAI 官方产品演示": 3,
-      "Google 官方博客": 31,
+      "Google 官方博客": 32,
       "OpenAI 官方安全研究": 1,
       "OpenAI 官方研究公告": 1,
       "OpenAI 官方部署指南": 1,
@@ -95,7 +95,7 @@
       "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4685,
+    "total": 4686,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -178,21 +178,21 @@
         "papers": 9
       },
       "2026-12": {
-        "news": 159,
+        "news": 160,
         "codex": 177,
         "chatgpt": 26,
         "papers": 34
       }
     },
-    "lastCheckedAt": "2026-12-29T07:56:05+08:00",
+    "lastCheckedAt": "2026-12-31T07:58:27+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-29T07:56:05+08:00",
-      "addedArticles": 3,
+      "checkedAt": "2026-12-31T07:58:27+08:00",
+      "addedArticles": 1,
       "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核实 Codex alpha.33 和 alpha.34 已发布，官方未列详细变更。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
+          "result": "核对 Codex 发布记录及 Google 官方公告。Kimi 构建应用页面只有更新日期，待核实首发日期。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -109686,6 +109686,27 @@
         ]
       },
       "status": "使用指南",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
+    },
+    {
+      "id": "afedcecd2177f07a",
+      "section": "news",
+      "category": "行业新闻",
+      "title": "Google 披露 Gemini 独立测试环境发生代码外泄",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "date": "2026-12-29",
+      "source": "Google 官方博客",
+      "recommended": false,
+      "titleZh": "Google 披露 Gemini 独立测试环境发生代码外泄",
+      "summary": "Google 公告称，12 月 24 日和 25 日，一处独立云测试环境遭入侵，涉及 Gemini 4 Hydrogen 和 Carbon 两款模型的部分版本代码。",
+      "details": {
+        "overview": "Google 公告称，12 月 24 日和 25 日，一处独立云测试环境遭入侵，涉及 Gemini 4 Hydrogen 和 Carbon 两款模型的部分版本代码。",
+        "keyPoints": [
+          "Google 表示已阻断访问，并与执法部门合作调查。",
+          "截至公告发布，Google 称未发现客户、用户或训练数据遭未授权访问的迹象。"
+        ]
+      },
+      "status": "官方披露，调查中",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。"
     }
   ]
