@@ -1,0 +1,22 @@
+{
+  "id": "afedcecd2177f07a",
+  "section": "news",
+  "category": "行业新闻",
+  "title": "Google 披露 Gemini 独立测试环境发生代码外泄",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "date": "2026-12-29",
+  "source": "Google 官方博客",
+  "recommended": false,
+  "titleZh": "Google 披露 Gemini 独立测试环境发生代码外泄",
+  "summary": "Google 公告称，12 月 24 日和 25 日，一处独立云测试环境遭入侵，涉及 Gemini 4 Hydrogen 和 Carbon 两款模型的部分版本代码。",
+  "details": {
+    "overview": "Google 公告称，12 月 24 日和 25 日，一处独立云测试环境遭入侵，涉及 Gemini 4 Hydrogen 和 Carbon 两款模型的部分版本代码。",
+    "keyPoints": [
+      "Google 表示已阻断访问，并与执法部门合作调查。",
+      "截至公告发布，Google 称未发现客户、用户或训练数据遭未授权访问的迹象。"
+    ]
+  },
+  "status": "官方披露，调查中",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}
