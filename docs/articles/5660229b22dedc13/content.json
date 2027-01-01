@@ -1,0 +1,27 @@
+{
+  "id": "5660229b22dedc13",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXIV. 严格转移约化为分裂 E₈ 的两个检验",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXIV. Strict transfer reduced to two tests for split E₈",
+  "abstractEnglish": "Langlands transfer to every quasi-split group over number fields, with the full local parameter prescribed at every place, is equivalent to two existence assertions for split E₈. One concerns embeddings of L -groups, the other base change along primitive nonnormal extensions. Both need only be tested on globally generic, everywhere tempered cuspidal representations. Neither assertion is settled here.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXIV. 严格转移约化为分裂 E₈ 的两个检验",
+  "details": {
+    "overview": "该稿件讨论数域上向任意准分裂群的 Langlands 转移，并在每个位点指定完整局部参数。摘要表示，这一转移等价于关于分裂 E₈ 的两个存在性断言：一个涉及 L-群的嵌入，另一个涉及沿本原非正规扩张的基变换。作者声称，两者只需在全局泛型且处处缓增的尖点表示上检验；但摘要明确说明，这两个断言均未在此解决。",
+    "keyPoints": [
+      "稿件将数域上带完整局部参数的 Langlands 转移约化为分裂 E₈ 的两个存在性断言。",
+      "两个断言分别涉及 L-群嵌入和沿本原非正规扩张的基变换。",
+      "作者称只需在全局泛型、处处缓增的尖点表示上检验，且未解决这两个断言。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

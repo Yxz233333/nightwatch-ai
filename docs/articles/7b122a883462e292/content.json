@@ -1,0 +1,27 @@
+{
+  "id": "7b122a883462e292",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "III. 算术张量曲线上的局部Weil群与分歧",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "III. Local Weil groups and ramification on the arithmetic tensor curve",
+  "abstractEnglish": "For each admissible Euclidean price on rational tensors we construct an arithmetic tensor curve with the following symmetries on all number field covers. The stabilizer of a marked point is the local Weil group at infinity and the local Weil group times SU(2) at a finite place. At each prime p an elliptic curve with split multiplicative reduction at p gives the compact coordinate. We determine the measure of returns. At finite places, averages of traces at positive times give the Euler factors. The jumps at time zero give an operator whose spectral projections recover the upper ramification groups.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "III. 算术张量曲线上的局部Weil群与分歧",
+  "details": {
+    "overview": "稿件针对有理张量上的每个容许欧几里得价格，构造一条算术张量曲线，并考察其在所有数域覆盖上的对称性。摘要称，标记点的稳定子在无穷处为局部Weil群，在有限处为局部Weil群与SU(2)的乘积；每个素数p处由在p有分裂乘法约化的椭圆曲线给出紧坐标。作者还确定返回测度，并称有限处正时刻迹平均给出Euler因子，零时刻跳跃给出可恢复上分歧群的算子。",
+    "keyPoints": [
+      "稿件为每个容许欧几里得价格构造算术张量曲线，并研究其在数域覆盖上的对称性。",
+      "标记点稳定子在无穷处为局部Weil群，在有限处为局部Weil群乘SU(2)。",
+      "摘要称正时刻迹平均给出Euler因子，零时刻跳跃算子的谱投影恢复上分歧群。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

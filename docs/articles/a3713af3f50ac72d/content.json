@@ -1,0 +1,27 @@
+{
+  "id": "a3713af3f50ac72d",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXVI.A. 例外群的重数权与向分裂 F₄ 的转移",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXVI.A. Multiplicity weights for exceptional groups and transfer to split F₄",
+  "abstractEnglish": "For regular root-integral elliptic Weil parameters of bounded image, we prove that the ordinary multiplicity weight in type F₄ is one. We obtain the same conclusion in types E₆, E₇, E₈ under explicit integral Hecke identities. We also give a transfer criterion for split F₄. For an irreducible automorphic subquotient and an admissible L -map with regular root-integral output at infinity, the criterion gives an automorphic subquotient over the original field realizing the prescribed parameters at every place. It requires a separate comparison of signed Euler ranks at the prime 2 only if the projected L -map has proper Zariski closure and a bounded elliptic ordinary parameter realizing the tuple has one of three specified Zariski closures.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXVI.A. 例外群的重数权与向分裂 F₄ 的转移",
+  "details": {
+    "overview": "该稿件研究例外型群中正则根整椭圆 Weil 参数的重数权问题。作者声称，对有界像的正则根整椭圆 Weil 参数，F₄ 型中的普通重数权为 1；在显式整 Hecke 恒等式条件下，E₆、E₇、E₈ 型也得到相同结论。稿件还给出分裂 F₄ 的转移判据：对不可约自守子商和无穷处输出正则根整的可容许 L-映射，可在原域上构造实现各处置定参数的自守子商，仅在特定 Zariski 闭包情形下需额外比较素数 2 处的带符号 Euler 秩。",
+    "keyPoints": [
+      "作者声称 F₄ 型正则根整椭圆 Weil 参数的有界像情形下普通重数权为 1。",
+      "在显式整 Hecke 恒等式条件下，E₆、E₇、E₈ 型得到相同重数权结论。",
+      "给出分裂 F₄ 转移判据，并说明仅在特定 Zariski 闭包情形下需比较素数 2 处的带符号 Euler 秩。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

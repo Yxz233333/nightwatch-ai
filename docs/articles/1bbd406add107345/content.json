@@ -1,0 +1,27 @@
+{
+  "id": "1bbd406add107345",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXV. p进局部朗兰兹对应中的整系数表示包",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXV. Integral packets in the p-adic local Langlands correspondence",
+  "abstractEnglish": "We give a fully faithful derived transform of smooth p -power torsion representations of a marked inner form over a p -adic field. Over each completed residual profile, a coherent sheaf and its endomorphism order describe the integral packets. Torsion in the ordinary fibers of the sheaf controls the lifting of packet functionals. With the full Galois action we identify the quotient on which the locally analytic transform is fully faithful. With coefficients in a finite extension of ℚ p , the mixed correspondence realizes every map from an analytic image to the specialization of an integral image.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXV. p进局部朗兰兹对应中的整系数表示包",
+  "details": {
+    "overview": "稿件研究p进域上带标记内形式的光滑p幂挠表示的导出变换。作者声称，在每个完备剩余轮廓上，用凝聚层及其自同态序描述整性包，并称该层普通纤维中的挠控制包泛函的提升；借助完整伽罗瓦作用，作者识别出局部解析变换完全忠实的商。系数取ℚp的有限扩张时，混合对应实现从解析像到整性像特殊化的所有映射。结果尚待独立核验。",
+    "keyPoints": [
+      "稿件给出带标记内形式光滑p幂挠表示的完全忠实导出变换。",
+      "作者声称凝聚层及其自同态序描述整性包，普通纤维挠控制包泛函提升。",
+      "系数取ℚp有限扩张时，混合对应实现解析像到整性像特殊化的所有映射。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

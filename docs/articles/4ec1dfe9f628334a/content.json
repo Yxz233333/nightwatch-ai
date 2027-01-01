@@ -1,0 +1,27 @@
+{
+  "id": "4ec1dfe9f628334a",
+  "section": "papers",
+  "category": "组合数学与图论",
+  "title": "欧几里得平面的色数为七",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+  "date": "2026-12-09",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "The chromatic number of the Euclidean plane is seven",
+  "abstractEnglish": "We prove that every six-coloring of the Euclidean plane contains a monochromatic pair at distance one. Together with Isbell’s seven-color tiling this resolves the Hadwiger–Nelson problem. The proof works in ZFC for arbitrary color classes. A transfer theorem reduces the problem to measurable colorings that separate almost every unit pair. From such a coloring we construct a closed cover and use a computer-assisted classification of its boundary configurations to build a plane map. We obtain a contradiction in each of two cases, using winding numbers in one and positive curvature in the other.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "欧几里得平面的色数为七",
+  "details": {
+    "overview": "该稿件声称证明了欧几里得平面的任意六染色都包含距离为一的同色点对，并结合Isbell的七色铺砌，声称解决了Hadwiger–Nelson问题。摘要表示证明在ZFC中适用于任意颜色类，先通过转移定理归约到可测染色，再构造闭覆盖，借助计算机辅助分类边界构型建立平面地图，并在两种情形下分别用绕数与正曲率导出矛盾。该结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称任意六染色都存在距离为一的同色点对，结合七色铺砌解决Hadwiger–Nelson问题。",
+      "摘要表示证明在ZFC中适用于任意颜色类，并通过转移定理归约到可测染色。",
+      "证明依赖计算机辅助的边界构型分类，并分别用绕数和正曲率导出矛盾。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

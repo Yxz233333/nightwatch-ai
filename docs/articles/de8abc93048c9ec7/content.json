@@ -1,0 +1,27 @@
+{
+  "id": "de8abc93048c9ec7",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XVII. Hodge–Tate 权为 0 和 1 时的 Fontaine–Mazur 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XVII. The Fontaine–Mazur conjecture in Hodge–Tate weights zero and one",
+  "abstractEnglish": "Over any number field, an irreducible geometric ℓ-adic Galois representation whose Hodge–Tate weights over all embeddings form the set {0, 1} is a summand of the rational Tate module of a simple abelian variety after extension of scalars. The variety is unique up to isogeny over the given field. In arbitrary weights we characterize tensor generation by Tate modules using the Hodge–Tate cocharacters of the monodromy group. For fixed ℓ and varying number field we reduce the remaining cases of the Fontaine–Mazur conjecture to geometric lifts of fundamental representations of individual simple groups. For rational quotients of finite type of the Betti tensor group of pure systems, we characterize adelic openness after finite extension by an integral condition on cocharacters.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XVII. Hodge–Tate 权为 0 和 1 时的 Fontaine–Mazur 猜想",
+  "details": {
+    "overview": "稿件研究数域上的不可约几何 ℓ-adic Galois 表示。摘要声称，若其在所有嵌入下的 Hodge–Tate 权恰为 {0,1}，则经标量扩张后是某个单阿贝尔簇有理 Tate 模的直和项，且该簇在给定域上同源意义下唯一。作者还用单值群的 Hodge–Tate 余特征刻画 Tate 模的张量生成，并将 Fontaine–Mazur 猜想的剩余情形归约到单群的几何提升。",
+    "keyPoints": [
+      "摘要声称 Hodge–Tate 权为 {0,1} 的不可约几何表示对应单阿贝尔簇的 Tate 模直和项。",
+      "作者用单值群的 Hodge–Tate 余特征刻画 Tate 模的张量生成。",
+      "稿件将 Fontaine–Mazur 猜想的剩余情形归约到单群基本表示的几何提升。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

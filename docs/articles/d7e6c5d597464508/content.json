@@ -1,0 +1,27 @@
+{
+  "id": "d7e6c5d597464508",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "牛顿爆炸与超双曲逃逸的精确相体积阈值",
+  "url": "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+  "date": "2026-12-29",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Sharp phase-volume thresholds for Newtonian explosion and superhyperbolic escape",
+  "abstractEnglish": "For six or more gravitating bodies, noncollision singularities occur on a set of positive phase volume for every choice of positive masses, in the plane and in space. The diameter tends to infinity in finite time. This disproves Simon's conjecture of almost-everywhere global existence. Up to five bodies the conjecture holds. Complete motions with superlinear escape have positive volume starting at five bodies. With at most four, almost surely each body's mean velocity converges. We determine the joint support of lifetimes and growth rates at both ends, even at fixed energy and angular momentum. The construction carries positive flux through infinitely many encounters of a traveling binary. It uses two companion theorems and depends on four computer checks in the three-body proof.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "牛顿爆炸与超双曲逃逸的精确相体积阈值",
+  "details": {
+    "overview": "该稿件研究多体引力系统中非碰撞奇点与超线性逃逸的相体积阈值。作者声称，对六个及以上引力体，无论质量如何选择，在平面和空间中非碰撞奇点都占据正相体积，且直径在有限时间内趋于无穷，从而否定Simon的几乎处处全局存在猜想；五体及以下该猜想成立。稿件还声称五体起超线性逃逸的完整运动具有正体积，四体及以下平均速度几乎必然收敛，并给出寿命与增长率的联合支撑。相关结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称六体及以上非碰撞奇点具有正相体积，直径在有限时间内趋于无穷。",
+      "摘要表示五体及以下Simon猜想成立，四体及以下平均速度几乎必然收敛。",
+      "构造通过移动双星的无限次相遇传递正通量，三体证明依赖四次计算机检查。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

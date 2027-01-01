@@ -1,0 +1,27 @@
+{
+  "id": "235a226ef29f0823",
+  "section": "papers",
+  "category": "组合数学与图论",
+  "title": "欧氏距离着色的有限检验",
+  "url": "https://github.com/openai/math/blob/main/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+  "date": "2026-12-09",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Finite tests for Euclidean distance colorings",
+  "abstractEnglish": "Fix any set of forbidden distances in $`\\mathbb{R}^d`$, $`d\\ge 2`$. The maximum upper Banach density attainable with $`k`$ measurable color classes equals the infimum of the $`k`$-colorable fractions of finite sets. A Borel partial coloring attains this density. If $`k`$ colors suffice everywhere, there is a measurable proper $`k`$-coloring locally constant on a dense open set. For unit distance, graphs of arbitrarily large girth determine both this density and the minimum spatially averaged probability that the endpoints of a unit segment have the same color.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "欧氏距离着色的有限检验",
+  "details": {
+    "overview": "稿件研究 $\\mathbb{R}^d$（$d\\ge 2$）中给定禁用距离集合的着色问题。作者声称，用 $k$ 个可测颜色类可达到的最大上 Banach 密度，等于有限集合中可 $k$ 着色比例的下确界，并存在达到该密度的 Borel 部分着色。若处处可用 $k$ 色，则存在在稠密开集上局部常值的可测正常 $k$ 着色；对单位距离，任意大围长图可决定该密度及单位线段两端同色的最小空间平均概率。",
+    "keyPoints": [
+      "作者声称最大上 Banach 密度等于有限集合可 $k$ 着色比例的下确界。",
+      "若处处可用 $k$ 色，存在在稠密开集上局部常值的可测正常 $k$ 着色。",
+      "对单位距离，任意大围长图可决定该密度与单位线段两端同色的最小平均概率。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

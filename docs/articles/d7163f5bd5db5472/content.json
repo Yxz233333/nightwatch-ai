@@ -1,0 +1,27 @@
+{
+  "id": "d7163f5bd5db5472",
+  "section": "papers",
+  "category": "偏微分方程",
+  "title": "无外力三维Navier–Stokes方程的稳健爆破III：黏性剪切流中的压力反馈",
+  "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/paper.pdf",
+  "date": "2026-12-28",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Robust blowup in unforced 3D Navier–Stokes III: Pressure feedback in a viscous shear flow",
+  "abstractEnglish": "We use unstable shears to suppress disturbances in the velocity transmitted to a smaller region. We study a modified viscous vorticity equation on the three-torus with a prescribed incident velocity and a truncated Biot–Savart law. One initial state nearly cancels a class of small harmonic perturbations in every time integral of the transmitted velocity coefficients. Varying the initial vorticity gives exact local control of finitely many velocity and strain measurements. We give conditions on the earlier viscous preparation of the layer that preserve the pressure response.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "无外力三维Navier–Stokes方程的稳健爆破III：黏性剪切流中的压力反馈",
+  "details": {
+    "overview": "稿件研究三维环面上的修正黏性涡量方程，设定给定入射速度并采用截断的Biot–Savart律。作者利用不稳定剪切抑制传入较小区域的速度扰动，并构造一个初始状态，使其在每个时间积分中几乎抵消一类小谐波扰动；通过改变初始涡量，可对有限多个速度与应变测量实现精确局部控制。摘要还给出保持压力响应的黏性层预备条件。所称结果尚待独立核验。",
+    "keyPoints": [
+      "研究对象为三维环面上的修正黏性涡量方程，含给定入射速度与截断Biot–Savart律。",
+      "作者声称存在初始状态，可在时间积分中近乎抵消一类小谐波速度扰动。",
+      "改变初始涡量可局部精确控制有限多个速度与应变测量，并给出保持压力响应的条件。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

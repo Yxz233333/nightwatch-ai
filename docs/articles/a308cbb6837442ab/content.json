@@ -1,0 +1,27 @@
+{
+  "id": "a308cbb6837442ab",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XIX. 自守形式上的非线性泊松求和与转移",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XIX. Nonlinear Poisson summation and transfer on automorphic forms",
+  "abstractEnglish": "We prove a spectral form of Braverman–Kazhdan Poisson summation for positively graded data on products of general linear groups and their inner forms over number fields. Each rational boundary point contributes a functional of the adelic germ of the test. We construct transfer operators to split general linear groups without a grading condition on the transfer. Starting with any nonzero smooth vector in a unitary cuspidal representation, we obtain the entire target standard module by varying the test. The proof uses all-place reciprocity, temperedness and the critical-line divisor from earlier papers in this series.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XIX. 自守形式上的非线性泊松求和与转移",
+  "details": {
+    "overview": "稿件提出一种谱形式的Braverman–Kazhdan泊松求和，适用于数域上一般线性群乘积及其内形式上的正分级数据。作者声称，每个有理边界点对应测试函数adelic芽的一个泛函，并构造转移算子以在不要求转移满足分级条件的情况下分裂一般线性群。摘要表示，从酉尖点表示中任一非零光滑向量出发，通过改变测试函数可得到整个目标标准模；证明依赖全位互反律、温性及前文中的临界线除子。",
+    "keyPoints": [
+      "提出适用于数域上一般线性群乘积及其内形式正分级数据的谱形式泊松求和。",
+      "构造转移算子，使一般线性群的分裂不再要求转移满足分级条件。",
+      "摘要称从酉尖点表示的非零光滑向量出发，改变测试函数可得到整个目标标准模。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

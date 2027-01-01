@@ -1,0 +1,27 @@
+{
+  "id": "85ba0fabcdfba662",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "牛顿三体问题中的辛逼近与散射",
+  "url": "https://github.com/openai/math/blob/main/preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+  "date": "2026-12-29",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Symplectic approximation and scattering in the Newtonian three-body problem",
+  "abstractEnglish": "Fix three positive masses and a negative energy. In the plane or in space, a common positive iterate of a regularized Newtonian return map approximates prescribed symplectic embeddings of finitely many disjoint balls with disjoint images, to any prescribed finite derivative order. The angular momentum can be arbitrarily small. For a finite list of elementary maps we can fix the angular momentum and section once and improve accuracy by passing to smaller scales. Orbits through this section match binary shapes at infinity. Compact returns distinguish changes in mass ratios and angular momentum. The proof is computer-assisted.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "牛顿三体问题中的辛逼近与散射",
+  "details": {
+    "overview": "稿件研究固定三个正质量与负能量下的牛顿三体问题，在平面或空间中考察正则化牛顿回归映射的某个共同正迭代。摘要表示，该迭代可在任意有限导数阶上逼近若干互不相交球体的指定辛嵌入，且角动量可任意小；对有限个初等映射，可固定角动量和截面，通过缩小尺度提高精度。作者还声称，穿过该截面的轨道在无穷远处匹配双星形状，紧致回归可区分质量比与角动量的变化。证明为计算机辅助，结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称正则化牛顿回归映射的共同正迭代可逼近指定辛嵌入，达到任意有限导数阶。",
+      "摘要表示角动量可任意小，并可在固定角动量与截面后通过缩小尺度提高精度。",
+      "作者声称轨道在无穷远处匹配双星形状，紧致回归可区分质量比和角动量变化。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

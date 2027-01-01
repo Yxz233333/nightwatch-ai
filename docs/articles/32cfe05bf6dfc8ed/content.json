@@ -1,0 +1,27 @@
+{
+  "id": "32cfe05bf6dfc8ed",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 IV：聚焦引力波对坍缩的稳定化",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse IV: Stabilization by focused gravitational waves",
+  "abstractEnglish": "We use focused gravitational waves to stabilize vacuum collapse, a step in constructing an open set of counterexamples to cosmic censorship. In the discretely self-similar spacetimes we construct, the linearized evolution in the collapsing region decays exponentially at fixed incoming profile and frame rates. The loss of one derivative is independent of the number of echoes. In the expanding region we can prescribe the quadratic return on any finite number of neutral modes. For each m ≥ 1 we thus obtain one interior with exactly 2 m nearby nonisometric exteriors periodic under the same echo, all attracting small perturbations at fixed inflow.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 IV：聚焦引力波对坍缩的稳定化",
+  "details": {
+    "overview": "该稿件研究如何用聚焦引力波稳定真空引力坍缩，作为构造宇宙监督猜想反例开集的一步。作者声称，在所构造的离散自相似时空中，坍缩区的线性化演化在固定入射剖面与帧率下指数衰减，且损失一个导数与回声次数无关；在膨胀区可对任意有限个中性模规定二次返回。由此对每个 m≥1 得到一个内部对应恰好 2m 个邻近非等距外部，且均吸引固定流入下的小扰动。结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称坍缩区线性化演化在固定入射剖面与帧率下指数衰减。",
+      "损失一个导数与回声次数无关，膨胀区可规定有限个中性模的二次返回。",
+      "每个 m≥1 得到一个内部对应 2m 个邻近非等距外部，均吸引小扰动。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

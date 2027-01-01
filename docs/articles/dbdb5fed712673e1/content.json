@@ -1,0 +1,27 @@
+{
+  "id": "dbdb5fed712673e1",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XIII. 混合互反律与 Bloch–Kato 猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XIII. Mixed reciprocity and the Bloch–Kato conjecture",
+  "abstractEnglish": "We prove the Bloch–Kato conjecture on the order of vanishing for geometric Galois representations over number fields. For such a representation X , the order at zero of the finite L -function of its Tate dual equals the dimension of the Selmer group of X minus the dimension of the Galois invariants in X . Omitting Euler factors relaxes the Selmer conditions at exactly those places. After extension of scalars to ℂ, we construct a tensor equivalence with logarithmic connections on the arithmetic tensor curve preserving the full unfiltered Weil–Deligne functors at finite places. We exhibit the freedom left in this equivalence even after identifying all first extensions of pure objects.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XIII. 混合互反律与 Bloch–Kato 猜想",
+  "details": {
+    "overview": "该稿件声称证明了数域上几何 Galois 表示的 Bloch–Kato 猜想：其 Tate 对偶的有限 L-函数在零点的消失阶，等于该表示的 Selmer 群维数减去 Galois 不变子空间维数。作者还称，省略 Euler 因子会恰好在相应位置放宽 Selmer 条件；标量扩张到 ℂ 后，可构造与算术张量曲线上对数联络的张量等价，并保持有限处的未过滤 Weil–Deligne 函子。摘要还表示，即使识别所有纯对象的一阶扩张，该等价仍留有自由度。",
+    "keyPoints": [
+      "稿件声称证明数域上几何 Galois 表示的 Bloch–Kato 消失阶猜想。",
+      "摘要表示，省略 Euler 因子会恰好在对应位置放宽 Selmer 条件。",
+      "作者称构造了保持有限处未过滤 Weil–Deligne 函子的张量等价，并刻画其剩余自由度。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

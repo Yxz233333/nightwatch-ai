@@ -1,0 +1,27 @@
+{
+  "id": "5abb789afe918b21",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 VI：黑洞形成与真空奇点的隐匿",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse VI: Black hole formation and the concealment of vacuum singularities",
+  "abstractEnglish": "We construct an open set of smooth, asymptotically flat vacuum data in four dimensions for which a black hole forms and weak cosmic censorship fails. We vary a late gravitational wave, keeping the geometry near the singularity fixed. Between the thresholds for formation and concealment, the area of the event horizon grows without bound and future null infinity ends at finite Bondi time in every direction. At the second threshold null infinity is complete, yet light from arbitrarily large curvature still reaches the whole sky. Only beyond it is the Kretschmann scalar bounded in the visible region.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 VI：黑洞形成与真空奇点的隐匿",
+  "details": {
+    "overview": "该稿件在四维渐近平坦真空条件下构造了一组光滑初值数据，作者声称其中会形成黑洞且弱宇宙监督失效。研究通过调节晚期引力波、保持奇点附近几何不变，考察黑洞形成与奇点隐匿之间的阈值区间：事件视界面积无界增长，未来零无穷在有限邦迪时间终止；在第二阈值处零无穷完整，但任意大曲率的光仍可到达全天区。作者据此认为只有越过该阈值，可见区域的克雷奇曼标量才有界。",
+    "keyPoints": [
+      "稿件构造四维渐近平坦真空初值数据，声称黑洞形成且弱宇宙监督失效。",
+      "调节晚期引力波并固定奇点附近几何，比较形成与隐匿阈值之间的行为。",
+      "阈值区间内视界面积无界增长，未来零无穷在有限邦迪时间终止。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

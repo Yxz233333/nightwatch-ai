@@ -1,0 +1,27 @@
+{
+  "id": "0be9470e8780399f",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXI. 约化群的拉马努金问题",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXI. Ramanujan for reductive groups",
+  "abstractEnglish": "Let π be an irreducible unitary automorphic representation of a connected reductive group over a number field, weakly contained in automorphic L 2 . We prove that temperedness at one spherical place implies temperedness at all spherical places. We give an exact test in terms of one adjoint Satake eigenvalue. In the discrete spectrum and for constituents of normalized unitary induction from discrete data, a Whittaker model at one place or temperedness at infinitely many places implies temperedness everywhere.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXI. 约化群的拉马努金问题",
+  "details": {
+    "overview": "稿件研究数域上连通约化群的自守表示，对象是弱包含于自守L²中的不可约酉自守表示。作者声称，若π在一个球面位点满足tempered性，则在所有球面位点都满足；并给出用单个伴随Satake特征值判定的精确检验。对于离散谱中的表示，以及由离散数据经归一化酉诱导所得成分，作者还声称一个位点存在Whittaker模型或在无穷多个位点tempered，即可推出处处tempered。该结果尚待独立核验。",
+    "keyPoints": [
+      "研究对象为数域上连通约化群的不可约酉自守表示，且弱包含于自守L²。",
+      "作者声称一个球面位点的tempered性可推出所有球面位点的tempered性，并给出伴随Satake特征值检验。",
+      "对离散谱及归一化酉诱导成分，作者声称Whittaker模型或无穷多个位点的tempered性可推出处处tempered。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

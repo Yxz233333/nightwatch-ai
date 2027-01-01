@@ -1,0 +1,27 @@
+{
+  "id": "a6da0875b131537c",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXIX. 周期、特殊值与算术张量曲线的选择",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXIX. Periods, special values, and the choice of arithmetic tensor curve",
+  "abstractEnglish": "We compare the arithmetic obtained from different choices of tensor price. For any family of admissible prices there is one rational tensor comparison that preserves entire period matrices and Galois actions at every place on systems supplying asymptotically all independent mixed period coordinates in a chosen exhaustion. We give a growth criterion for agreement on every system. On a fixed curve we study what the expansions of L -functions at integers add to the field of periods. We prove that Euler's constant and log(2π) are algebraically independent over the field of all mixed periods of the curve. In particular, Euler's constant is not a period in the sense of Kontsevich and Zagier, as they conjectured. At finite primes we show how signed central values on individual rank-zero summands of abelian homology can force higher logarithmic coefficients of p -adic Artin L -functions.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXIX. 周期、特殊值与算术张量曲线的选择",
+  "details": {
+    "overview": "稿件比较不同张量价格选择所得的算术结构。作者声称，对任意容许价格族，存在一个有理张量比较，在所选穷尽中提供渐近全部独立混合周期坐标的系统上，于每个位置保持完整周期矩阵与伽罗瓦作用，并给出逐系统一致的增长率判据。在固定曲线上，作者研究整数处L函数展开对周期域的贡献，声称欧拉常数与log(2π)在该曲线全部混合周期域上代数独立，从而欧拉常数不是Kontsevich–Zagier意义下的周期；还讨论有限素数处阿贝尔同调秩零分量的带符号中心值如何迫使p进Artin L函数更高对数系数。",
+    "keyPoints": [
+      "作者声称存在有理张量比较，可在各位置保持周期矩阵与伽罗瓦作用。",
+      "给出增长率判据，用于判断各系统上的一致性。",
+      "声称欧拉常数与log(2π)在曲线混合周期域上代数独立，故欧拉常数非周期。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

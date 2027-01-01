@@ -1,0 +1,27 @@
+{
+  "id": "bcef9a5135f014da",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XVI.A. 扩张的最低高阶 Chow 次数",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XVI.A. The least higher Chow degree of an extension",
+  "abstractEnglish": "For a nonzero extension of the unit by a coefficient of strictly negative weights in rational geometric realizations over a number field, we determine the least higher Chow degree of a cycle whose Abel–Jacobi class pushes out to the given extension. It is d − 1 if the smallest supporting subobject has lowest weight − d . One smooth rational affine cubic attains all the individual minima in any finite-dimensional space of classes. We also determine the degree for embeddings of the coefficient and characterize when the same cycle can be used in both directions. All three minima can differ for a single class.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XVI.A. 扩张的最低高阶 Chow 次数",
+  "details": {
+    "overview": "稿件研究数域上有理几何实现中，由严格负权系数对单位作非零扩张的情形，确定其 Abel–Jacobi 类推出该扩张的循环的最低高阶 Chow 次数。作者声称，若最小支撑子对象的最低权为 −d，则该次数为 d−1；并称一条光滑有理仿射三次曲线可在任意有限维类空间中同时达到各个最小值。稿件还讨论系数嵌入对应的次数，以及同一循环能否双向使用；作者指出单个类的三个最小值可能不同。结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称最低高阶 Chow 次数由最小支撑子对象的最低权决定，为 d−1。",
+      "一条光滑有理仿射三次曲线可在任意有限维类空间中同时达到各个最小值。",
+      "稿件刻画同一循环能否双向使用，并指出单个类的三个最小值可能不同。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

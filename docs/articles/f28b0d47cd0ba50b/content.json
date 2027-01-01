@@ -1,0 +1,27 @@
+{
+  "id": "f28b0d47cd0ba50b",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "IX. Higgs丛、对数联络与消失阶",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "IX. Higgs bundles, logarithmic connections, and orders of vanishing",
+  "abstractEnglish": "On the arithmetic tensor curve, a nilpotent Higgs field on a graded coefficient bundle specifies a logarithmic connection. A quadratic correction at infinity makes the connection flat and preserves every finite residue. This gives an exact symmetric tensor equivalence. For a connection M consider extensions of the unit by M that split as unfiltered Weil–Deligne representations outside a finite set S of finite places. The dimension of this space of classes minus dim Hom( 1 , M ) is the order at zero of the finite L -function of the Tate dual of M with S omitted.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "IX. Higgs丛、对数联络与消失阶",
+  "details": {
+    "overview": "稿件研究算术张量曲线上的Higgs丛与对数联络。摘要称，分次系数丛上的幂零Higgs场可确定一个对数联络，无穷远处的二次修正使联络平坦并保持所有有限留数，从而给出精确的对称张量等价。作者还考虑单位对象被联络M扩张、且在有限个有限位点外分裂为未过滤Weil–Deligne表示的情形，并声称其类空间维数减去Hom(1,M)的维数，等于去掉S后M的Tate对偶的有限L函数在零点的阶。",
+    "keyPoints": [
+      "分次系数丛上的幂零Higgs场可指定对数联络，无穷远处二次修正使其平坦。",
+      "二次修正保持所有有限留数，摘要称由此得到精确的对称张量等价。",
+      "类空间维数减去Hom(1,M)维数，被声称等于相应有限L函数在零点的阶。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

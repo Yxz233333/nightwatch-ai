@@ -1,0 +1,27 @@
+{
+  "id": "94f7cc4ff2b8c574",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XV.A. Artin L-函数的带符号特殊值",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XV.A. Signed special values of Artin L-functions",
+  "abstractEnglish": "Let V be an Artin representation over a number field with coefficient field E . At every integer the leading coefficients of L ( V , s ) under all embeddings of E are the period and regulator evaluations of one vector over E , with their signs and phases. At each prime a single system of integral determinant bases realizes these vectors in compactly supported Galois cohomology for all V , number fields and integers.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XV.A. Artin L-函数的带符号特殊值",
+  "details": {
+    "overview": "稿件研究数域上Artin表示V的L-函数在整数点的特殊值。摘要表示，在系数域E的所有嵌入下，L(V,s)在各整数点的首项系数可由E上一个向量的周期与调节子赋值统一给出，并包含其符号与相位；对每个素数，作者声称存在一套整系数行列式基，可在紧支撑Galois上同调中同时实现这些向量。该结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称，L(V,s)在整数点的首项系数可由E上一个向量的周期与调节子赋值统一描述。",
+      "摘要表示，该描述同时涵盖各嵌入下的符号与相位信息。",
+      "作者声称，对每个素数存在一套整系数行列式基，可在紧支撑Galois上同调中实现这些向量。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

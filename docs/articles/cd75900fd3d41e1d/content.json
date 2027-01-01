@@ -1,0 +1,27 @@
+{
+  "id": "cd75900fd3d41e1d",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXVI. 数域上的整系数 Hecke 作用与互反律",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXVI. Integral Hecke actions and reciprocity over number fields",
+  "abstractEnglish": "We describe the integral cochains of arithmetic quotients of GL n over a number field, with their Hecke operators and boundary maps, in terms of Galois parameters and local representations. For an absolutely irreducible balanced parameter modulo p , we determine the first Hecke eigenspace at any prescribed level. For this parameter every system of eigenvalues of commuting Hecke operators in higher degrees already occurs in that eigenspace. Conversely, from the cochains in any infinite set of ranks, with specified wild inertia operators at one place above p , we recover the absolute Galois group.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXVI. 数域上的整系数 Hecke 作用与互反律",
+  "details": {
+    "overview": "该稿件研究数域上 GL_n 算术商的整系数上链，结合 Hecke 算子与边界映射，用 Galois 参数和局部表示加以刻画。作者声称，对模 p 的绝对不可约平衡参数，可在任意指定层确定首个 Hecke 特征空间，且更高次数的交换 Hecke 算子特征值系统已出现在该空间中；反过来，由任意无限多个秩的上链及 p 上方某处的指定野惯性算子，可恢复绝对 Galois 群。结果尚待独立核验。",
+    "keyPoints": [
+      "稿件以 Galois 参数和局部表示描述 GL_n 算术商的整系数上链、Hecke 算子及边界映射。",
+      "作者声称对模 p 绝对不可约平衡参数，可在任意指定层确定首个 Hecke 特征空间。",
+      "作者声称由无限多个秩的上链和指定野惯性算子可恢复绝对 Galois 群。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

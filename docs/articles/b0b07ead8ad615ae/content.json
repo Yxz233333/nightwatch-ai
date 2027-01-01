@@ -1,0 +1,27 @@
+{
+  "id": "b0b07ead8ad615ae",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "VII.A. 算术张量曲线上格修改与截面空间",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "VII.A. Lattice modifications and spaces of sections on the arithmetic tensor curve",
+  "abstractEnglish": "We construct spaces of sections for chains of lattice modifications at marked positions on the arithmetic tensor curve. We compute the limiting normalized ranks from the top self-intersection of a polarization determined by the times of the modifications. In the generic category, products of sections for disjoint sets of measurements span the space for their union. We choose the spaces so that these products are compatible already at each finite resolution.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "VII.A. 算术张量曲线上格修改与截面空间",
+  "details": {
+    "overview": "该稿件研究算术张量曲线上标记位置处格修改链的截面空间构造。作者声称，可由修改时刻所决定的极化之最高自交数计算极限归一化秩；在一般范畴中，互不相交测量集合的截面乘积张成其并集对应的空间，且所构造的空间使这些乘积在每个有限分辨率下即已相容。摘要未给出具体曲线、修改链或计算实例，相关结论尚待独立核验。",
+    "keyPoints": [
+      "稿件构造算术张量曲线上标记位置处格修改链的截面空间。",
+      "作者声称由修改时刻确定的极化最高自交数可计算极限归一化秩。",
+      "一般范畴中，不相交测量集合的截面乘积张成并集空间，并在有限分辨率下相容。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fef75dd66229fce9",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXIII. 通用尖点转移与尖锐基变换",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXIII. Universal cuspidal transfer and sharp base change",
+  "abstractEnglish": "We characterize the L -homomorphisms into a prescribed group of classical type that transfer every cuspidal representation to a cuspidal representation, with the full local parameters, over every finite extension of a number field. Under sharp restrictions on the degree of the normal closure, we give a weighted lower bound for each cuspidal multiplicity after base change. The bound uses one system of local weights for the cuspidal and discrete spectra.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXIII. 通用尖点转移与尖锐基变换",
+  "details": {
+    "overview": "该稿件研究数域任意有限扩张上的L-同态，刻画其将每个尖点表示连同完整局部参数转移为尖点表示的条件，并针对正规闭包次数给出尖锐限制。作者声称在此条件下得到基变换后每个尖点重数的加权下界，且该界使用同一套局部权重处理尖点谱与离散谱。摘要未给出具体群、权重构造或证明细节，所称结果尚待独立核验。",
+    "keyPoints": [
+      "稿件刻画将每个尖点表示连同完整局部参数转移为尖点表示的L-同态。",
+      "在正规闭包次数的尖锐限制下，作者声称给出基变换后尖点重数的加权下界。",
+      "该下界使用同一套局部权重处理尖点谱与离散谱。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

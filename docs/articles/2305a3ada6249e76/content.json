@@ -1,0 +1,27 @@
+{
+  "id": "2305a3ada6249e76",
+  "section": "papers",
+  "category": "偏微分方程",
+  "title": "无外力三维Navier–Stokes方程的稳健爆破 V：跨黏度的回归剖面与控制",
+  "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf",
+  "date": "2026-12-28",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Robust blowup in unforced 3D Navier–Stokes V: Returning profiles and control across viscosities",
+  "abstractEnglish": "We construct infinitely many stable blowup profiles that repeat up to rotation in rescaled variables. At viscosity one, we can assign global regularity or any of these profiles to finitely many prescribed positive multiples of one smooth, compactly supported initial velocity. At each blowup we can specify the time, point, phase and orientation exactly. Nearby initial velocities preserve the outcomes and profile classes while these coordinates vary. After a sufficiently small late kick the flow resumes tracking the same class. We also prove a separate theorem on preparing regular states across viscosities and determine the homotopy type of the common basin.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "无外力三维Navier–Stokes方程的稳健爆破 V：跨黏度的回归剖面与控制",
+  "details": {
+    "overview": "该稿件研究无外力三维Navier–Stokes方程，作者声称构造了无穷多个稳定爆破剖面，这些剖面在重标度变量下仅相差旋转而重复出现。在黏度为1时，可对同一光滑紧支撑初速度的有限多个指定正倍数，分别指定全局正则性或任一此类剖面，并精确设定爆破时间、位置、相位与方向；邻近初速度在坐标变化时仍保持结果与剖面类别，足够小的后期扰动后流动仍追踪同一类别。稿件另证跨黏度制备正则状态的定理，并确定共同吸引域的伦型。",
+    "keyPoints": [
+      "作者声称构造无穷多个稳定爆破剖面，在重标度变量下按旋转重复。",
+      "可对同一初速度的有限多个正倍数指定正则性或爆破剖面，并精确控制时间、位置、相位与方向。",
+      "邻近初速度保持结果与剖面类别，足够小的后期扰动后仍追踪同一类别。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

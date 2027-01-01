@@ -1,0 +1,27 @@
+{
+  "id": "c8e7210c9dc1f287",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XV. 阿贝尔簇的首项与算术体积",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XV. Leading terms and arithmetic volumes for abelian varieties",
+  "abstractEnglish": "For an abelian variety over a number field, the regularized determinant on the nonstationary forms of the arithmetic tensor curve gives the leading term of its L -function up to an explicit power of 2π. The numerical Birch and Swinnerton-Dyer formula identifies this determinant with a ratio of Haar volumes. For the whole first homology we construct a signed integral generator of the inverse determinant of compactly supported cohomology. A determinant basis for the regular representation of any finite Galois quotient extends to a compatible system. Its values on Artin representations after one fixed twist determine such a system uniquely.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XV. 阿贝尔簇的首项与算术体积",
+  "details": {
+    "overview": "稿件研究数域上阿贝尔簇的L函数首项与算术体积。作者声称，算术张量曲线非平稳形式上的正则化行列式给出L函数首项，仅差2π的显式幂；数值Birch和Swinnerton-Dyer公式将该行列式与Haar体积之比对应。稿件还构造紧支上同调逆行列式的带符号整生成元，并讨论有限Galois商正则表示的行列式基如何延拓为相容系统。",
+    "keyPoints": [
+      "作者声称正则化行列式给出L函数首项，误差为2π的显式幂。",
+      "数值Birch和Swinnerton-Dyer公式将行列式识别为Haar体积之比。",
+      "构造紧支上同调逆行列式的带符号整生成元，并讨论相容行列式基系统。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

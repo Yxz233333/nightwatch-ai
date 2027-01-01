@@ -1,0 +1,27 @@
+{
+  "id": "631beb6b474ee9fc",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXII. 严格转移与算术重数公式",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXII. Strict transfer and the arithmetic multiplicity formula",
+  "abstractEnglish": "For every finite extension E / F of number fields we prove strict transfer of automorphic subquotients under admissible L -homomorphisms, from any connected reductive group over F to quasi-split groups of types A through D and G₂ over E . A single subquotient realizes the prescribed local Langlands parameters at all places, including monodromy at the finite places. For connected reductive groups we give a weighted formula on the arithmetic tensor curve for the discrete multiplicity of an individual representation. In the classical and G₂ cases it is a sum of dimensions of spaces of invariants.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXII. 严格转移与算术重数公式",
+  "details": {
+    "overview": "该稿件研究数域有限扩张 E/F 上的自守表示。作者声称，对任意 F 上的连通约化群到 E 上 A 至 D 型及 G₂ 型拟分裂群的可容许 L-同态，可证明自守子商的严格转移，并由单个子商在所有位置实现给定的局部 Langlands 参数，包括有限位置的单值性。稿件还给出算术张量曲线上单个表示离散重数的加权公式，在经典群与 G₂ 情形下为不变量空间维数之和。结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称对 A 至 D 型及 G₂ 型拟分裂群证明自守子商的严格转移。",
+      "单个自守子商可在所有位置实现给定局部 Langlands 参数，含有限位置单值性。",
+      "给出算术张量曲线上离散重数的加权公式，经典与 G₂ 情形为不变量空间维数之和。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

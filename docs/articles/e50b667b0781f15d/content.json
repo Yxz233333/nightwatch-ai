@@ -1,0 +1,27 @@
+{
+  "id": "e50b667b0781f15d",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XI. Selmer群与中心零点的重数",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XI. Selmer groups and the multiplicity of a central zero",
+  "abstractEnglish": "For a geometric Galois representation of weight −1 over a number field, we bound the dimension of its Bloch–Kato Selmer group by the order of its L -function at the center. In particular, a nonzero central value forces the Selmer group to vanish. To detect extension classes we compare fixed points of affine Frobenius actions. On the product of two copies of the arithmetic tensor curve the translations cancel along a graph. This lets us bound the number of independent classes using the harmonic spectrum of the semisimplification.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XI. Selmer群与中心零点的重数",
+  "details": {
+    "overview": "该稿件研究数域上权为−1的几何Galois表示，作者声称用其L函数在中心处的零点阶数来界定Bloch–Kato Selmer群的维数；特别地，中心值非零时Selmer群应为零。为检测扩张类，作者比较仿射Frobenius作用的固定点，并在算术张量曲线两份乘积上利用沿图的平移抵消，以半单化的调和谱控制独立类数目。上述结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称以L函数中心零点阶数界定Bloch–Kato Selmer群维数。",
+      "中心L值非零时，稿件称Selmer群必为零。",
+      "通过仿射Frobenius固定点与半单化调和谱检测扩张类。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

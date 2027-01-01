@@ -1,0 +1,27 @@
+{
+  "id": "95d0c10b9dea1076",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "VI. 算术张量曲线上的几何伽罗瓦表示及其伴随表示",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "VI. Geometric Galois representations and their companions on the arithmetic tensor curve",
+  "abstractEnglish": "For each admissible tensor price we construct a correspondence on one arithmetic tensor curve between semisimple geometric Galois representations and algebraic coefficients. It matches full local parameters at every place of every number field. Each finite list of representations has companions at every prime over the completions of one number field. In weight w the completed L -function has all its zeros on Re s = (1 + w )/2, with multiplicities given by harmonic forms. We deduce the Hasse–Weil conjecture for the L -functions of smooth proper varieties over number fields.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "VI. 算术张量曲线上的几何伽罗瓦表示及其伴随表示",
+  "details": {
+    "overview": "该稿件研究算术张量曲线上的几何伽罗瓦表示。作者声称，对每个容许张量价格构造半单几何伽罗瓦表示与代数系数之间的对应，并在每个数域的每个位点匹配完整局部参数；有限表示列表在数域完备化的每个素数处都有伴随表示。摘要还称，权为w的完备L函数零点均位于Re s=(1+w)/2，重数由调和形式给出，并据此推出数域上光滑真簇L函数的Hasse–Weil猜想。上述结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称在算术张量曲线上构造半单几何伽罗瓦表示与代数系数的对应。",
+      "摘要表示该对应在每个数域的每个位点匹配完整局部参数。",
+      "作者声称由此推出数域上光滑真簇L函数的Hasse–Weil猜想。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

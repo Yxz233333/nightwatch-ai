@@ -1,0 +1,27 @@
+{
+  "id": "605136a490866947",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "牛顿爆炸与半经典极限中的超线性逃逸",
+  "url": "https://github.com/openai/math/blob/main/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf",
+  "date": "2026-12-29",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Newtonian explosions and superlinear escape in the semiclassical limit",
+  "abstractEnglish": "For Newtonian ensembles with zero collision probability, the semiclassical mass at infinity in both position and momentum equals the probability of explosion by the observation time. With position divided by elapsed time, the minimum mass at joint infinity over all diverging time scales also counts complete orbits of superlinear growth. In both the plane and space, the positive-volume thresholds are six bodies for explosion and five for superlinear escape. For six equal masses, take pure product states with a standard Gaussian classical limit. At every fixed positive time the entanglement entropy across every particle bipartition diverges as ℏ → 0. Each bounded rational detector window has a computable limiting probability at time one. Choosing window sizes to recover survival to arbitrary accuracy is equivalent to solving the halting problem.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "牛顿爆炸与半经典极限中的超线性逃逸",
+  "details": {
+    "overview": "该稿件研究零碰撞概率的牛顿多体系统在半经典极限下的行为。摘要表示，位置与动量同时趋于无穷的半经典质量等于观测时间前发生爆炸的概率；将位置除以经过时间后，联合无穷处的最小质量还能计入超线性增长的完整轨道。作者声称，在平面和空间中，爆炸的正体积阈值均为六体，超线性逃逸为五体。对六个等质量粒子，作者还讨论纯乘积态、纠缠熵发散及检测窗口概率的可计算性。",
+    "keyPoints": [
+      "摘要称，位置与动量联合无穷处的半经典质量等于观测时间前的爆炸概率。",
+      "作者声称，平面和空间中爆炸的正体积阈值为六体，超线性逃逸为五体。",
+      "六个等质量粒子的纯乘积态在固定正时间下，各粒子二分纠缠熵随ℏ→0发散。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "95178b3b967f9b69",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XV.B. 代数Hecke L-函数的周期与带符号首项",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XV.B. Periods and signed leading terms of algebraic Hecke L-functions",
+  "abstractEnglish": "For a pure potentially abelian coefficient on a marked arithmetic tensor curve and an integer j , we express the leading term of the finite L -function at j , at every complex embedding, by evaluating a single vector over the coefficient field. At each prime one integral orientation, fixed by Artin representations, gives these vectors for all coefficients and all j . We describe which mixed coefficients inherit the comparison.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XV.B. 代数Hecke L-函数的周期与带符号首项",
+  "details": {
+    "overview": "该稿件研究带标记算术张量曲线上纯潜在阿贝尔系数对应的有限L-函数，作者声称可在每个复嵌入下，通过求值系数域上的单个向量来表达该L-函数在整数j处的首项。稿件还称，在每个素数处，由Artin表示固定的一个整定向可同时给出所有系数和所有j对应的这些向量，并描述了哪些混合系数继承这一比较。摘要未给出具体证明细节，所称结果尚待独立核验。",
+    "keyPoints": [
+      "稿件以带标记算术张量曲线上的纯潜在阿贝尔系数为对象，研究有限L-函数在整数j处的首项。",
+      "作者声称可用系数域上的单个向量，在每个复嵌入下表达该首项。",
+      "由Artin表示固定的整定向被用于统一给出所有系数与j的向量，并讨论混合系数的继承。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

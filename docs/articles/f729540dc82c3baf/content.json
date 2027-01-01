@@ -1,0 +1,27 @@
+{
+  "id": "f729540dc82c3baf",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 I：真空中弱宇宙审查与强宇宙审查的失效",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse I: Failure of weak and strong cosmic censorship in vacuum",
+  "abstractEnglish": "We construct an open set of smooth vacuum data in four spacetime dimensions for which weak and strong cosmic censorship both fail. No black hole forms in the maximal Cauchy development. Light from arbitrarily large curvature reaches every direction at infinity before a finite last Bondi time in that direction. Almost every freely falling observer receives such signals and crosses a smooth part of the Cauchy horizon. The development admits a continuum of conformally inequivalent maximal smooth vacuum extensions. Along any one axis the observer's tidal readings agree to all orders at the crossing and distinguish every pair of extensions arbitrarily soon afterwards. Incoming gravitational waves can produce this collapse from an exactly flat early past.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 I：真空中弱宇宙审查与强宇宙审查的失效",
+  "details": {
+    "overview": "该稿件在四维时空中构造了一组开集的平滑真空初值数据，作者声称弱宇宙监督与强宇宙监督同时失效。其最大柯西发展中不形成黑洞；来自任意大曲率的光在有限末邦迪时间前到达无穷远各方向，几乎所有自由落体观察者都会接收到这类信号并穿过柯西视界的平滑部分。该发展还存在连续多个共形不等价的极大平滑真空延拓，且沿任一轴观察者的潮汐读数在穿越时各阶一致、随后很快区分不同延拓。作者还称入射引力波可从完全平坦的早期过去产生这种坍缩。",
+    "keyPoints": [
+      "作者构造开集平滑真空初值，声称弱、强宇宙监督同时失效且不形成黑洞。",
+      "任意大曲率光信号在有限末邦迪时间前到达无穷远各方向，多数自由落体观察者会穿越平滑柯西视界。",
+      "发展存在连续共形不等价极大平滑延拓，潮汐读数穿越时各阶一致、随后可区分。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

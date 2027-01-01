@@ -1,0 +1,27 @@
+{
+  "id": "09bb9af62d214847",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "牛顿引力中的通用计算与算法随机性",
+  "url": "https://github.com/openai/math/blob/main/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+  "date": "2026-12-29",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Universal computation and algorithmic randomness in Newtonian gravity",
+  "abstractEnglish": "For six equal Newtonian masses with standard Gaussian initial data, the probability of surviving to time one is a Chaitin halting probability. Decoding one position coordinate then gives the exact output law of a universal prefix-free machine, with no output on failure to survive. With positive probability the explosion time is Martin-Löf random given the launch. These results hold from six bodies on. For two to five bodies the decoded law is computable. Yet with five bodies, tests of one growth exponent have probabilities random relative to arbitrarily high finite iterates of the halting problem. We allow arbitrary positive masses in the plane and in space, with computation relative to the mass ratios.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "牛顿引力中的通用计算与算法随机性",
+  "details": {
+    "overview": "该稿件研究牛顿引力多体系统与算法随机性的联系。作者声称，对六个等质量牛顿质点采用标准高斯初始数据时，存活至时刻1的概率是Chaitin停机概率；解码一个位置坐标可得到通用前缀无关机器的精确输出律，未存活则无输出。作者还声称爆炸时间在给定发射条件下以正概率为Martin-Löf随机，且这些结果从六体起成立；二至五体时解码律可计算，但五体情形下某增长指数检验的概率相对于停机问题的任意高有限迭代是随机的。稿件允许平面和空间中任意正质量，计算相对于质量比进行。",
+    "keyPoints": [
+      "作者声称六体等质量牛顿系统存活至时刻1的概率是Chaitin停机概率。",
+      "解码一个位置坐标可得到通用前缀无关机器的输出律，未存活时无输出。",
+      "作者声称爆炸时间以正概率为Martin-Löf随机，且二至五体时解码律可计算。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

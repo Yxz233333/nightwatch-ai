@@ -1,0 +1,27 @@
+{
+  "id": "2bae71ac31137f9f",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "X.A. 算术张量曲线Weil核的单连通性",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "X.A. Simple connectivity of the Weil kernel of the arithmetic tensor curve",
+  "abstractEnglish": "At every admissible tensor price we construct a marked arithmetic tensor curve whose Weil kernel is a product of simply connected compact simple Lie groups. Over each number field a finite cover of its compact symmetry group descends to the absolute Galois group precisely when the circles at infinity lift. A failure of simple connectivity would force a positivity inequality for Weil's explicit formula without a pole term. We contradict it by computing finitely many moments of prime sums over a family of cuspidal representations of odd orthogonal groups.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "X.A. 算术张量曲线Weil核的单连通性",
+  "details": {
+    "overview": "稿件提出，在每个容许张量价格处构造一条带标记的算术张量曲线，其Weil核是单连通紧单李群的乘积。作者声称，在任意数域上，紧对称群的有限覆盖何时下降到绝对Galois群，取决于无穷远处的圆是否提升。若单连通性失效，将迫使Weil显式公式在没有极点项时满足一个正性不等式；稿件通过计算奇正交群一族尖点表示上素数和的有限多个矩来反驳该不等式。上述结果尚待独立核验。",
+    "keyPoints": [
+      "构造带标记的算术张量曲线，其Weil核为单连通紧单李群乘积。",
+      "作者声称有限覆盖下降到绝对Galois群当且仅当无穷远处的圆可提升。",
+      "通过奇正交群尖点表示上素数和的有限矩计算，反驳单连通性失效所导出的正性不等式。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

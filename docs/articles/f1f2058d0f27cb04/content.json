@@ -1,0 +1,27 @@
+{
+  "id": "f1f2058d0f27cb04",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 II：引力辐射与零无穷远的终点",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse II: Gravitational radiation and the endpoints of null infinity",
+  "abstractEnglish": "We give a physical test for completeness of future null infinity, a central condition in weak cosmic censorship. In an optical neighborhood of a last cut, the limiting affine lengths of transverse light rays measure the remaining Bondi time up to normalization, even at a continuous conformal boundary. We prove stability of past causal geodesic completeness and of the exterior through a prescribed outgoing cut. Near a smooth regular past with a Schwarzschild end, we construct maximal smooth retarded vacuum spacetimes for an open set of incoming Schwartz news. They are unique for given news in a fixed Bondi frame. Compact pulses are dense and give an exactly flat early past.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 II：引力辐射与零无穷远的终点",
+  "details": {
+    "overview": "该稿件研究弱宇宙监督中的核心条件——未来零无穷远的完备性，并提出一种物理检验方法。作者声称，在最后截面的光学邻域中，横向光线的极限仿射长度可在归一化意义下度量剩余Bondi时间，即使共形边界连续也成立。稿件还证明过去因果测地完备性及指定出射截面外部的稳定性，并在带Schwarzschild端的正则过去附近，为开集入射Schwartz新闻构造极大光滑推迟真空时空，且固定Bondi标架下唯一。",
+    "keyPoints": [
+      "提出检验未来零无穷远完备性的物理判据，以横向光线极限仿射长度度量剩余Bondi时间。",
+      "证明过去因果测地完备性与指定出射截面外部的稳定性。",
+      "为开集入射Schwartz新闻构造极大光滑推迟真空时空，并称固定Bondi标架下唯一。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

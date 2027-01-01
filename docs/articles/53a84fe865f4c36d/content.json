@@ -1,0 +1,27 @@
+{
+  "id": "53a84fe865f4c36d",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "IV. 谱行列式与完备L-函数的零点",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "IV. Spectral determinants and the zeros of completed L-functions",
+  "abstractEnglish": "We express the completed Euler product of a unitary coefficient on the arithmetic tensor curve by zeta-regularized determinants on harmonic forms. Its divisor is the signed spectrum of time, and its zeros lie on the critical line. We recover the conductor from the local symmetries. On the square, before taking the compact quotient, we construct a correspondence supported in arbitrarily short time. Given its profile and the compact markings, its cyclic intersection numbers of every order n ≥ 2 determine the harmonic spectrum with multiplicities on every number field cover.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "IV. 谱行列式与完备L-函数的零点",
+  "details": {
+    "overview": "该稿件研究算术张量曲线上酉系数的完备欧拉乘积，提出用调和形式上的zeta正则化行列式来表达它。摘要声称其除子对应时间的带符号谱，零点位于临界线上，并可由局部对称性恢复导子。作者还在取紧商之前的平方上构造了支撑于任意短时间的对应，并声称给定其轮廓与紧标记后，各阶n≥2的循环交数可确定每个数域覆盖上的调和谱及其重数。上述结果尚待独立核验。",
+    "keyPoints": [
+      "稿件提出以调和形式上的zeta正则化行列式表达算术张量曲线上酉系数的完备欧拉乘积。",
+      "摘要声称该除子为时间的带符号谱、零点位于临界线，并可由局部对称性恢复导子。",
+      "作者声称在平方上构造任意短时间支撑的对应，其循环交数可确定各数域覆盖上的调和谱。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

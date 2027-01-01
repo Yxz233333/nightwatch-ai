@@ -1,0 +1,27 @@
+{
+  "id": "fce68815e312cfb3",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 III：真空波与光的聚焦",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse III: Vacuum waves and the focusing of light",
+  "abstractEnglish": "We construct vacuum gravitational waves that focus light as a gas of massless particles would. Transverse displacements converge through caustics. Between caustics the missing null Ricci curvature reappears in the mean squared shear along each ray. In our discretely self-similar vacuum spacetimes a light ray encounters unbounded curvature in finite affine time. A beam along this ray collapses at two distinct rates without a conjugate point. Signals from arbitrarily late on the ray can reach every point of a second, regular similarity horizon. This focusing is a local ingredient of the counterexamples to cosmic censorship in [Paper I](preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf).",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 III：真空波与光的聚焦",
+  "details": {
+    "overview": "稿件构造了能像无质量粒子气体那样聚焦光线的真空引力波：横向位移经焦散会聚，焦散之间缺失的零Ricci曲率以沿每条光线的剪切均方形式重新出现。作者声称，在其离散自相似真空时空中，光线会在有限仿射时间内遇到无界曲率；沿该光线的光束以两种不同速率坍缩，却不出现共轭点。该聚焦被描述为论文I中宇宙监督反例的局部要素，结果尚待独立核验。",
+    "keyPoints": [
+      "构造真空引力波，使横向位移经焦散会聚，类似无质量粒子气体的聚焦。",
+      "焦散之间，缺失的零Ricci曲率以沿光线的剪切均方形式重新出现。",
+      "在离散自相似真空中，光线有限仿射时间内遇无界曲率，光束以两种速率坍缩且无共轭点。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

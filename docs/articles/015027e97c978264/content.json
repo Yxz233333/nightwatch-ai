@@ -1,0 +1,27 @@
+{
+  "id": "015027e97c978264",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "I. 算术张量曲线与欧拉乘积的零点",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "I. The arithmetic tensor curve and the zeros of Euler products",
+  "abstractEnglish": "We construct a geometric analogue for number fields of the base curve of a function field. We call this space, together with its flow and its system of arithmetic sections, the arithmetic tensor curve. We construct sections in independent variables using a functional on tensors that extends logarithmic matrix rank. A finite place of norm q gives an orbit of period log q . For each continuous finite-dimensional representation of the compact symmetry group, the returns give Euler factors at all but finitely many primes. The incomplete product continues meromorphically to Re s > 0. Degrees of spaces of sections determine its zeros there with multiplicities. All lie on Re s = 1/2. This applies, in unitary normalization, over every number field to finite-image twists of tensor products of symmetric powers of non-CM elliptic curves defined over ℚ.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "I. 算术张量曲线与欧拉乘积的零点",
+  "details": {
+    "overview": "该稿件为数域构造了函数域基曲线的几何类比，称为算术张量曲线，包含其流与算术截面系统。作者利用延拓对数矩阵秩的张量泛函构造独立变量截面，并称范数为q的有限位给出周期log q的轨道；对紧对称群的连续有限维表示，返回给出除有限多个素数外的欧拉因子。摘要表示不完全乘积可亚纯延拓至Re s>0，截面空间维数决定其零点及重数，且零点均位于Re s=1/2。该结果被声称适用于ℚ上非CM椭圆曲线对称幂张量积的有限像扭曲。",
+    "keyPoints": [
+      "构造数域上函数域基曲线的几何类比——算术张量曲线及其流与算术截面系统。",
+      "范数为q的有限位给出周期log q的轨道，返回产生除有限多个素数外的欧拉因子。",
+      "摘要声称不完全乘积可亚纯延拓至Re s>0，零点均位于Re s=1/2。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

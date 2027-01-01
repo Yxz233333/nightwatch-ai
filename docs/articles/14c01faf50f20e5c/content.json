@@ -1,0 +1,27 @@
+{
+  "id": "14c01faf50f20e5c",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XII. 中心阶与 Bloch–Kato Selmer 群",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XII. Central orders and Bloch–Kato Selmer groups",
+  "abstractEnglish": "For a semisimple geometric Galois representation of weight −1 over a number field, the order of vanishing of its L -function at the center equals the dimension of its Bloch–Kato Selmer group. For the lower bound on this dimension we use one system of equations on sections of the arithmetic tensor curve. Stationary harmonic forms give independent solutions modulo those coming from lifts at infinity. At the given coefficient prime Selmer classes bound the rank of the same quotient. The orders for Artin twists determine the full Selmer character over each finite Galois extension.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XII. 中心阶与 Bloch–Kato Selmer 群",
+  "details": {
+    "overview": "稿件研究数域上权为 −1 的半单几何 Galois 表示，声称其 L 函数在中心处的消失阶等于 Bloch–Kato Selmer 群的维数。为给出维数下界，作者在算术张量曲线的截面上使用一个方程组，并称平稳调和形式在模去来自无穷远提升的解后给出独立解；在给定系数素数处，Selmer 类又界定了同一商空间的秩。摘要还表示，Artin 扭曲的阶可决定每个有限 Galois 扩张上的完整 Selmer 特征。该结果尚待独立核验。",
+    "keyPoints": [
+      "研究对象为数域上权 −1 的半单几何 Galois 表示及其中心 L 值消失阶。",
+      "作者声称中心消失阶等于 Bloch–Kato Selmer 群维数，并用算术张量曲线上的方程组给出下界。",
+      "摘要表示 Artin 扭曲的阶可决定各有限 Galois 扩张上的完整 Selmer 特征。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

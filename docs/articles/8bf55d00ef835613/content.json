@@ -1,0 +1,27 @@
+{
+  "id": "8bf55d00ef835613",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "VII.B. 算术张量曲线上截面映射的特殊化",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "VII.B. Specialization of section maps on the arithmetic tensor curve",
+  "abstractEnglish": "A weighted intersection on the arithmetic tensor curve can produce new maps of sections at the prime where it is measured. We give two ways to replace such maps by ordinary ones while preserving the limiting weighted measurements. One keeps the measuring prime fixed. The other starts with independently movable positions and varies the prime. Both preserve the earlier relations in a matrix and the limiting readings of its cone cut at a continuity point of the phase measure.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "VII.B. 算术张量曲线上截面映射的特殊化",
+  "details": {
+    "overview": "稿件研究算术张量曲线上的加权相交：在测量所用的素数处，这种相交会产生新的截面映射。作者提出两种将其替换为普通映射的方法，同时保持极限加权测量不变：一种固定测量素数，另一种从可独立移动的位置出发并改变素数。摘要称，两种方法都保留了矩阵中先前的关系，以及在相位测度连续点处截取锥体所得的极限读数。材料未给出具体构造与证明细节，所称结果尚待独立核验。",
+    "keyPoints": [
+      "研究对象是算术张量曲线上的加权相交及其在测量素数处产生的截面映射。",
+      "作者提出固定测量素数和改变素数两种特殊化方式，以普通映射替代原映射。",
+      "摘要称两种方式均保持矩阵中的既有关系及相位测度连续点处的锥体极限读数。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

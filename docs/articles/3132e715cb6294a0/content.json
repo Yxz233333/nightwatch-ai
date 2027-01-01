@@ -1,0 +1,27 @@
+{
+  "id": "3132e715cb6294a0",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XVIII. 算术谱流与有理点的高度",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XVIII. Arithmetic spectral flow and the heights of rational points",
+  "abstractEnglish": "For an elliptic curve of rank r over ℚ without complex multiplication, we vary the Euler factors at good primes. On one marked surface the Kummer class of every nontorsion rational point has r nonzero orthogonal components, one on each branch of the central zero. Their squared norms sum to twice the canonical height. For r ≥ 3 the share on any one branch determines the rational line of the point.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XVIII. 算术谱流与有理点的高度",
+  "details": {
+    "overview": "稿件研究无复乘的ℚ上秩为r的椭圆曲线，通过改变好素数处的欧拉因子，考察一个标记曲面上的Kummer类。作者声称，每个非挠有理点的Kummer类在中心零点的各分支上都有r个非零正交分量，其平方范数之和等于两倍典范高度；当r≥3时，任一分支上的份额即可确定该有理点所在的ℚ直线。该结果尚待独立核验。",
+    "keyPoints": [
+      "稿件通过改变好素数处的欧拉因子，研究无复乘椭圆曲线的Kummer类。",
+      "作者声称非挠有理点的Kummer类在中心零点各分支上有r个非零正交分量。",
+      "摘要表示各分量平方范数之和为两倍典范高度，且r≥3时单分支份额可确定有理直线。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

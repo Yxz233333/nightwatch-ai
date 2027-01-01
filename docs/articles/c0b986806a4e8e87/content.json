@@ -1,0 +1,27 @@
+{
+  "id": "c0b986806a4e8e87",
+  "section": "papers",
+  "category": "偏微分方程",
+  "title": "无外力三维Navier–Stokes方程中的稳健爆破 I：势流对涡量的准备",
+  "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/paper.pdf",
+  "date": "2026-12-28",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Robust blowup in unforced 3D Navier–Stokes I: Vorticity preparation by potential flows",
+  "abstractEnglish": "We show how a prescribed flow that retraces its own particle trajectories can amplify vorticity. Diffusion prevents the return motion from undoing the gain. For a bounded family of smooth solenoidal velocity targets supported in a ball, we construct one such motion, irrotational there. We choose an arbitrarily small initial velocity for each target. The velocity at the end of the motion approximates the target uniformly over a compact interval of positive viscosities.\n\nIn the cascade leading to stable blowup, each region must prepare vorticity for the next. In a local viscous model we bound the cost of preparing a vortex layer and estimate its response to disturbances in individual frequency bands. We also show how to store measurements for later use in a model allowing vorticity to be trimmed and reweighted.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "无外力三维Navier–Stokes方程中的稳健爆破 I：势流对涡量的准备",
+  "details": {
+    "overview": "该稿件研究无外力三维Navier–Stokes方程中涡量放大的机制。作者声称，可构造一种沿自身粒子轨迹返回的势流，使涡量在返回过程中因扩散而无法被抵消；对球内支撑的一族光滑无散速度目标，可选取任意小的初速度，使运动末速度在一段正黏度区间上一致逼近目标。稿件还讨论级联爆破中各区为下一区准备涡量的局部黏性模型，并估计涡层准备代价及对分频扰动的响应。",
+    "keyPoints": [
+      "作者构造沿自身粒子轨迹返回的势流，声称扩散可阻止返回运动抵消涡量增益。",
+      "对球内支撑的光滑无散速度目标，可选取任意小初速度，使末速度在正黏度区间上一致逼近目标。",
+      "在局部黏性模型中，稿件给出涡层准备代价的界，并估计其对分频扰动的响应。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

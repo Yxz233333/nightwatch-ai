@@ -1,0 +1,27 @@
+{
+  "id": "cdadd506437cc359",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "真空引力坍缩 V：真空坍缩中的稳定吸引子与曲率增长",
+  "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Vacuum gravitational collapse V: Stable attractors and curvature growth in vacuum collapse",
+  "abstractEnglish": "We construct stable attractors for vacuum collapse in four spacetime dimensions. Near the singularity the rescaled metric approaches the same discretely self-similar geometry for a whole open set of asymptotically flat data. Nonlinear wave interactions regenerate the incoming radiation. In each basin a family of freely falling observers measures a common oscillating curvature profile in remaining proper time. The profile and its blowup exponent are intrinsic to the spacetime. Across basins the exponents are dense in an interval above two. Weak cosmic censorship fails throughout each basin. In every direction, light from arbitrarily large curvature reaches future null infinity before a finite last Bondi time.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "真空引力坍缩 V：真空坍缩中的稳定吸引子与曲率增长",
+  "details": {
+    "overview": "该稿件研究四维时空中的真空引力坍缩，声称对一大类渐近平坦初值构造了稳定吸引子：在奇点附近，重标度度规趋于同一离散自相似几何，非线性波相互作用会再生入射辐射。作者表示，同一吸引域内的自由落体观测者会测得共同的振荡曲率剖面，其爆破指数为时空内禀量；不同吸引域的指数在大于2的某区间内稠密。摘要还声称弱宇宙监督在各吸引域内失效，且来自任意大曲率的光可在有限最后Bondi时间前到达未来零无穷。上述结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称对开放集的渐近平坦初值构造了稳定吸引子，奇点附近重标度度规趋于同一离散自相似几何。",
+      "作者表示同一吸引域内自由落体观测者测得共同振荡曲率剖面，爆破指数为时空内禀量。",
+      "摘要声称弱宇宙监督在各吸引域内失效，且任意大曲率的光可在有限最后Bondi时间前到达未来零无穷。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

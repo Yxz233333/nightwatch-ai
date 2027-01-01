@@ -1,0 +1,27 @@
+{
+  "id": "1b915eaa9d985796",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XXVII. 局部包与有序特征簇的维数",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XXVII. Local packets and the dimensions of ordered eigenvarieties",
+  "abstractEnglish": "For GL n over a number field, we determine the action of the group at p on the lowest-degree Hecke eigenspace in completed cohomology attached to an absolutely irreducible p -adic Galois representation. We determine which ordered characters occur at finite slope and in which degrees. Using higher periods, we prove Hansen's dimension formula for every branch through a point with absolutely irreducible odd geometric Galois parameter.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XXVII. 局部包与有序特征簇的维数",
+  "details": {
+    "overview": "稿件研究数域上GL_n的完备上同调，考察与绝对不可约p进伽罗瓦表示相关的、最低次数的Hecke特征空间，并确定p处群的作用。作者声称确定了有限斜率下哪些有序特征出现及其所在次数，并借助高阶周期证明：对具有绝对不可约奇几何伽罗瓦参数的点，经过该点的每个分支都满足Hansen维数公式。该结果涉及有序特征簇的局部结构与维数，但尚待独立核验。",
+    "keyPoints": [
+      "研究对象是数域上GL_n完备上同调中最低次数的Hecke特征空间及其p处群作用。",
+      "作者声称确定有限斜率下出现的有序特征及其次数。",
+      "利用高阶周期，作者声称对相关点经过的每个分支证明Hansen维数公式。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

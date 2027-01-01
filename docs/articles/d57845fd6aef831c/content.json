@@ -1,0 +1,27 @@
+{
+  "id": "d57845fd6aef831c",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "XVI. Abel–Jacobi 像与 Selmer 类的支撑",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "XVI. Abel–Jacobi images and the support of Selmer classes",
+  "abstractEnglish": "Fix a smooth projective variety X over a number field K . For all sufficiently large p and every finite extension E / K , each discrete Selmer class in degree 2 m − 1 and twist m has an absolute representative on X E supported in codimension at least m − 1. Support in codimension at least m singles out the image of the ℚ p -span of Abel–Jacobi classes of cycles on X E . At every prime we recover the Selmer groups at every finite precision from higher Chow classes over the cyclotomic tower with a trivialization at one good fibre, imposing the Bloch–Kato local conditions on descent.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "XVI. Abel–Jacobi 像与 Selmer 类的支撑",
+  "details": {
+    "overview": "稿件研究数域 K 上光滑射影簇 X 的 Selmer 类。摘要声称，对充分大的 p 及任意有限扩张 E/K，次数 2m−1、扭曲 m 的离散 Selmer 类在 X_E 上都有支撑余维至少 m−1 的绝对代表；若支撑余维至少 m，则恰好刻画 X_E 上循环的 Abel–Jacobi 类的 ℚ_p 张成之像。作者还声称可在各素数处由分圆塔上的高阶 Chow 类恢复任意有限精度的 Selmer 群，并在下降时施加 Bloch–Kato 局部条件。结果尚待独立核验。",
+    "keyPoints": [
+      "摘要声称离散 Selmer 类在 X_E 上存在支撑余维至少 m−1 的绝对代表。",
+      "支撑余维至少 m 被用来刻画 Abel–Jacobi 类 ℚ_p 张成的像。",
+      "作者声称借助分圆塔上的高阶 Chow 类与 Bloch–Kato 局部条件恢复各精度 Selmer 群。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

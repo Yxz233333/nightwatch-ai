@@ -1,0 +1,27 @@
+{
+  "id": "cbb89a1680ffe0cf",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "V. 由单个系数素数得到权重–单值化与 Frobenius 半单性",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "V. Weight–monodromy and Frobenius semisimplicity from one coefficient prime",
+  "abstractEnglish": "From a single coefficient prime we prove weight–monodromy and Frobenius semisimplicity at every finite place for semisimple geometric Galois representations of number fields. Two sharp integrality bounds hold even for nonsplit extensions. We deduce weight–monodromy for smooth proper varieties over every finite extension of ℚ p . For p -adic étale cohomology the operators act on potentially semistable periods.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "V. 由单个系数素数得到权重–单值化与 Frobenius 半单性",
+  "details": {
+    "overview": "该稿件研究数域上半单几何 Galois 表示，声称仅凭一个系数素数即可在每个有限位证明权重–单值性与 Frobenius 半单性，并给出两条即使对非分裂扩张也成立的尖锐整性界。作者据此推出 ℚ_p 的每个有限扩张上光滑真簇的权重–单值性，并说明在 p 进 étale 上同调中相关算子作用于潜在半稳定周期。上述结果尚待独立核验。",
+    "keyPoints": [
+      "稿件声称由单个系数素数推出所有有限位上的权重–单值性与 Frobenius 半单性。",
+      "两条尖锐整性界被声称对非分裂扩张同样成立。",
+      "作者据此推出 ℚ_p 有限扩张上光滑真簇的权重–单值性。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bfe85c423dc1b932",
+  "section": "papers",
+  "category": "偏微分方程",
+  "title": "无外力三维Navier–Stokes方程中的稳健爆破 IV：自维持级联的稳定性",
+  "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+  "date": "2026-12-28",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Robust blowup in unforced 3D Navier–Stokes IV: Stability of a self-sustaining cascade",
+  "abstractEnglish": "We prove stable finite-time breakdown for unforced three-dimensional Navier–Stokes flow at every positive viscosity. There are open balls of initial velocities in H 3 , L ∞ and L 3 about the same smooth, compactly supported velocity. The first singularity occurs at a single point. Its time and location depend Hölder continuously on the data. Pressure feedback stabilizes successive transfers to smaller scales.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "无外力三维Navier–Stokes方程中的稳健爆破 IV：自维持级联的稳定性",
+  "details": {
+    "overview": "该稿件研究无外力三维Navier–Stokes流在任意正黏度下的有限时间爆破稳定性。作者声称，在同一个光滑紧支撑初速度周围，H³、L∞和L³空间中存在开球，使其中初值均发生稳定爆破；首次奇点出现在单点，其时间和位置对数据呈Hölder连续依赖，压力反馈稳定了向更小尺度的连续传递。该结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称在任意正黏度下证明无外力三维Navier–Stokes流的稳定有限时间爆破。",
+      "同一光滑紧支撑初速度周围，H³、L∞和L³空间中存在开球初值集合。",
+      "首次奇点位于单点，时间与位置Hölder连续依赖数据，压力反馈稳定小尺度传递。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

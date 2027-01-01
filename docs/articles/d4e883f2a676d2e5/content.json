@@ -1,0 +1,27 @@
+{
+  "id": "d4e883f2a676d2e5",
+  "section": "papers",
+  "category": "数学物理",
+  "title": "牛顿N体问题中的潮汐观测与操控",
+  "url": "https://github.com/openai/math/blob/main/preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+  "date": "2026-12-29",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "Tidal observation and steering in the Newtonian N-body problem",
+  "abstractEnglish": "Under separation and orientation hypotheses, a close Newtonian triple can recover the mass ratios and relative motions of distant bodies from their tide, up to rotation and similarity. The encounter can use these measurements to permute cells of a small section box. Both the error and the flux lost in the permutation on each regular joint level of energy and angular momentum can be smaller than any prescribed inverse power of the separation. We estimate the phase volume available for prescribing the binary orbit shape and the relative speed and longitude of escape. The results hold for arbitrary positive masses in the plane and in space.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "牛顿N体问题中的潮汐观测与操控",
+  "details": {
+    "overview": "稿件研究牛顿N体问题中一个紧密三体系统如何通过潮汐效应观测远处天体。摘要表示，在分离与取向假设下，该系统可从潮汐中恢复远处天体的质量比和相对运动，但只能确定到旋转与相似变换；随后可利用这些测量置换小截面盒中的单元。作者声称，在能量和角动量的每个正则联合能级上，置换误差与通量损失可小于分离度的任意给定负幂，并估计了用于规定双星轨道形状及逃逸相对速度与经度的相体积。结果适用于平面和空间中的任意正质量。",
+    "keyPoints": [
+      "紧密牛顿三体可借潮汐恢复远处天体的质量比与相对运动，但仅确定到旋转和相似变换。",
+      "作者声称，在能量与角动量的正则联合能级上，置换误差和通量损失可小于分离度的任意给定负幂。",
+      "摘要估计了规定双星轨道形状及逃逸相对速度与经度可用的相体积，并称结果适用于平面和空间中的任意正质量。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

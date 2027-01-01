@@ -1,0 +1,27 @@
+{
+  "id": "9fd468a36a560d5f",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "VIII. 数域上一般线性群的朗兰兹互反律与函子性",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "VIII. Langlands reciprocity and functoriality for general linear groups over number fields",
+  "abstractEnglish": "For every number field F , the group of motions of the arithmetic tensor curve over F is a global Langlands group. Its irreducible unitary representations of dimension n correspond bijectively to unitary cuspidal representations of GL n (𝔸 F ). Restriction gives the full local Langlands parameter at every place. On the field covers of one curve this gives functoriality for algebraic operations, base change, ordinary induction and tensor induction. We prove the strong Artin conjecture and identify the cuspidal factors and root number in each degree of the Hasse–Weil functional equation for smooth proper varieties.",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "VIII. 数域上一般线性群的朗兰兹互反律与函子性",
+  "details": {
+    "overview": "该稿件研究数域 F 上算术张量曲线的运动群，作者声称它是全局朗兰兹群，其 n 维不可约酉表示与 GL_n(𝔸_F) 的酉尖点表示一一对应，并通过限制得到各处的完整局部朗兰兹参数。稿件还声称在单条曲线的域覆盖上得到代数运算、基变换、普通诱导与张量诱导的函子性，并证明强阿廷猜想、识别光滑射影簇 Hasse–Weil 函数方程各次数的尖点因子与根数。上述结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称算术张量曲线的运动群构成全局朗兰兹群，其 n 维不可约酉表示与 GL_n(𝔸_F) 的酉尖点表示一一对应。",
+      "稿件表示通过限制可得到每个位点的完整局部朗兰兹参数，并在单条曲线的域覆盖上给出多种函子性。",
+      "作者声称证明强阿廷猜想，并识别光滑射影簇 Hasse–Weil 函数方程各次数的尖点因子与根数。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}

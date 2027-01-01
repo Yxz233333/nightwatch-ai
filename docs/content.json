@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "title": "夜行 · AI 阅读入口",
-  "syncedAt": "2026-12-30T23:58:30.197Z",
-  "contentUpdatedAt": "2026-12-31T07:58:27+08:00",
+  "syncedAt": "2027-01-01T00:06:44.561Z",
+  "contentUpdatedAt": "2027-01-01T08:06:38+08:00",
   "coverage": {
     "requestedFrom": "2025-09-01",
-    "requestedThrough": "2026-12-31",
+    "requestedThrough": "2027-01-01",
     "scope": "已核实官方发布说明、GitHub Releases、官方 RSS 与新闻研究归档；不是全网穷尽清单。",
     "historyAddedBySource": {
       "ChatGPT 官方发布说明": 207,
@@ -60,7 +60,7 @@
       "既有归档": 745,
       "ChatGPT 与 Codex 官方变更日志": 127,
       "Gemini 官方发布说明": 32,
-      "OpenAI 数学仓库": 47,
+      "OpenAI 数学仓库": 104,
       "Meta AI 官方博客": 10,
       "Anthropic 官方迁移归档": 2,
       "OpenAI 官方研究": 4,
@@ -98,7 +98,7 @@
       "Google Antigravity 官方博客": 1
     },
     "excludedNonAINews": 33,
-    "total": 4686,
+    "total": 4743,
     "byMonth": {
       "2026-10": {
         "news": 209,
@@ -184,18 +184,18 @@
         "news": 160,
         "codex": 177,
         "chatgpt": 26,
-        "papers": 34
+        "papers": 91
       }
     },
-    "lastCheckedAt": "2026-12-31T07:58:27+08:00",
+    "lastCheckedAt": "2027-01-01T08:06:38+08:00",
     "dailyCheck": {
-      "checkedAt": "2026-12-31T07:58:27+08:00",
-      "addedArticles": 1,
+      "checkedAt": "2027-01-01T08:06:38+08:00",
+      "addedArticles": 57,
       "recommendationsAdded": 0,
       "checks": [
         {
           "source": "OpenAI / Codex / DeepMind / Anthropic / HF / NVIDIA",
-          "result": "核对 Codex 发布记录及 Google 官方公告。Kimi 构建应用页面只有更新日期，待核实首发日期。OpenAI math 目录哈希无变化。今日推荐无已核实的新增条目。"
+          "result": "OpenAI math 目录更新至 821 篇，补录 57 篇，另有一篇既有手稿的路径变动，保留原链接。新增 PDF 均核验通过。今日推荐无已核实的新增条目。"
         }
       ],
       "partialSources": [
@@ -114406,6 +114406,1545 @@
       },
       "status": "官方披露，调查中",
       "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "interest": []
+    },
+    {
+      "id": "4ec1dfe9f628334a",
+      "section": "papers",
+      "category": "组合数学与图论",
+      "title": "欧几里得平面的色数为七",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+      "date": "2026-12-09",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "The chromatic number of the Euclidean plane is seven",
+      "abstractEnglish": "We prove that every six-coloring of the Euclidean plane contains a monochromatic pair at distance one. Together with Isbell’s seven-color tiling this resolves the Hadwiger–Nelson problem. The proof works in ZFC for arbitrary color classes. A transfer theorem reduces the problem to measurable colorings that separate almost every unit pair. From such a coloring we construct a closed cover and use a computer-assisted classification of its boundary configurations to build a plane map. We obtain a contradiction in each of two cases, using winding numbers in one and positive curvature in the other.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "欧几里得平面的色数为七",
+      "details": {
+        "overview": "该稿件声称证明了欧几里得平面的任意六染色都包含距离为一的同色点对，并结合Isbell的七色铺砌，声称解决了Hadwiger–Nelson问题。摘要表示证明在ZFC中适用于任意颜色类，先通过转移定理归约到可测染色，再构造闭覆盖，借助计算机辅助分类边界构型建立平面地图，并在两种情形下分别用绕数与正曲率导出矛盾。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称任意六染色都存在距离为一的同色点对，结合七色铺砌解决Hadwiger–Nelson问题。",
+          "摘要表示证明在ZFC中适用于任意颜色类，并通过转移定理归约到可测染色。",
+          "证明依赖计算机辅助的边界构型分类，并分别用绕数和正曲率导出矛盾。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "235a226ef29f0823",
+      "section": "papers",
+      "category": "组合数学与图论",
+      "title": "欧氏距离着色的有限检验",
+      "url": "https://github.com/openai/math/blob/main/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+      "date": "2026-12-09",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Finite tests for Euclidean distance colorings",
+      "abstractEnglish": "Fix any set of forbidden distances in $`\\mathbb{R}^d`$, $`d\\ge 2`$. The maximum upper Banach density attainable with $`k`$ measurable color classes equals the infimum of the $`k`$-colorable fractions of finite sets. A Borel partial coloring attains this density. If $`k`$ colors suffice everywhere, there is a measurable proper $`k`$-coloring locally constant on a dense open set. For unit distance, graphs of arbitrarily large girth determine both this density and the minimum spatially averaged probability that the endpoints of a unit segment have the same color.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "欧氏距离着色的有限检验",
+      "details": {
+        "overview": "稿件研究 $\\mathbb{R}^d$（$d\\ge 2$）中给定禁用距离集合的着色问题。作者声称，用 $k$ 个可测颜色类可达到的最大上 Banach 密度，等于有限集合中可 $k$ 着色比例的下确界，并存在达到该密度的 Borel 部分着色。若处处可用 $k$ 色，则存在在稠密开集上局部常值的可测正常 $k$ 着色；对单位距离，任意大围长图可决定该密度及单位线段两端同色的最小空间平均概率。",
+        "keyPoints": [
+          "作者声称最大上 Banach 密度等于有限集合可 $k$ 着色比例的下确界。",
+          "若处处可用 $k$ 色，存在在稠密开集上局部常值的可测正常 $k$ 着色。",
+          "对单位距离，任意大围长图可决定该密度与单位线段两端同色的最小平均概率。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "c0b986806a4e8e87",
+      "section": "papers",
+      "category": "偏微分方程",
+      "title": "无外力三维Navier–Stokes方程中的稳健爆破 I：势流对涡量的准备",
+      "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/paper.pdf",
+      "date": "2026-12-28",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Robust blowup in unforced 3D Navier–Stokes I: Vorticity preparation by potential flows",
+      "abstractEnglish": "We show how a prescribed flow that retraces its own particle trajectories can amplify vorticity. Diffusion prevents the return motion from undoing the gain. For a bounded family of smooth solenoidal velocity targets supported in a ball, we construct one such motion, irrotational there. We choose an arbitrarily small initial velocity for each target. The velocity at the end of the motion approximates the target uniformly over a compact interval of positive viscosities.\n\nIn the cascade leading to stable blowup, each region must prepare vorticity for the next. In a local viscous model we bound the cost of preparing a vortex layer and estimate its response to disturbances in individual frequency bands. We also show how to store measurements for later use in a model allowing vorticity to be trimmed and reweighted.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "无外力三维Navier–Stokes方程中的稳健爆破 I：势流对涡量的准备",
+      "details": {
+        "overview": "该稿件研究无外力三维Navier–Stokes方程中涡量放大的机制。作者声称，可构造一种沿自身粒子轨迹返回的势流，使涡量在返回过程中因扩散而无法被抵消；对球内支撑的一族光滑无散速度目标，可选取任意小的初速度，使运动末速度在一段正黏度区间上一致逼近目标。稿件还讨论级联爆破中各区为下一区准备涡量的局部黏性模型，并估计涡层准备代价及对分频扰动的响应。",
+        "keyPoints": [
+          "作者构造沿自身粒子轨迹返回的势流，声称扩散可阻止返回运动抵消涡量增益。",
+          "对球内支撑的光滑无散速度目标，可选取任意小初速度，使末速度在正黏度区间上一致逼近目标。",
+          "在局部黏性模型中，稿件给出涡层准备代价的界，并估计其对分频扰动的响应。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0b6c0bddcd01e578",
+      "section": "papers",
+      "category": "偏微分方程",
+      "title": "无外力三维Navier–Stokes方程的稳健爆破 II：涡层生成的调和场",
+      "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026/paper.pdf",
+      "date": "2026-12-28",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Robust blowup in unforced 3D Navier–Stokes II: Harmonic fields generated by vortex layers",
+      "abstractEnglish": "We show how moving vorticity can generate a prescribed potential flow in a neighboring region. On finitely many disjoint balls, a smooth three-dimensional Euler flow of finite energy can realize arbitrary smooth histories of harmonic gradients exactly. The force acts outside the balls and can be arbitrarily small in any fixed Sobolev norm. We use pairs of short waves in a vortex layer to drive a current far from the waves. For a cascade in which each layer prepares the next, we match the inward and outward harmonic expansions to any prescribed finite accuracy in an approximate Euler evolution.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "无外力三维Navier–Stokes方程的稳健爆破 II：涡层生成的调和场",
+      "details": {
+        "overview": "该稿件研究运动涡量如何在邻近区域生成指定的势流。作者声称，在有限个互不相交的球上，有限能量的光滑三维Euler流可以精确实现任意光滑的调和梯度历史；作用力位于球外，且在任何固定Sobolev范数下可任意小。方法是用涡层中的成对短波驱动远离波区的流动，并在级联中让每一层为下一层作准备，使近似Euler演化中的内外调和展开达到任意有限精度。",
+        "keyPoints": [
+          "作者声称有限能量光滑三维Euler流可在多个球上精确实现任意光滑调和梯度历史。",
+          "作用力位于球外，且在任何固定Sobolev范数下可任意小。",
+          "利用涡层中的成对短波驱动远处流动，并通过级联匹配内外调和展开。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d7163f5bd5db5472",
+      "section": "papers",
+      "category": "偏微分方程",
+      "title": "无外力三维Navier–Stokes方程的稳健爆破III：黏性剪切流中的压力反馈",
+      "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/paper.pdf",
+      "date": "2026-12-28",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Robust blowup in unforced 3D Navier–Stokes III: Pressure feedback in a viscous shear flow",
+      "abstractEnglish": "We use unstable shears to suppress disturbances in the velocity transmitted to a smaller region. We study a modified viscous vorticity equation on the three-torus with a prescribed incident velocity and a truncated Biot–Savart law. One initial state nearly cancels a class of small harmonic perturbations in every time integral of the transmitted velocity coefficients. Varying the initial vorticity gives exact local control of finitely many velocity and strain measurements. We give conditions on the earlier viscous preparation of the layer that preserve the pressure response.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "无外力三维Navier–Stokes方程的稳健爆破III：黏性剪切流中的压力反馈",
+      "details": {
+        "overview": "稿件研究三维环面上的修正黏性涡量方程，设定给定入射速度并采用截断的Biot–Savart律。作者利用不稳定剪切抑制传入较小区域的速度扰动，并构造一个初始状态，使其在每个时间积分中几乎抵消一类小谐波扰动；通过改变初始涡量，可对有限多个速度与应变测量实现精确局部控制。摘要还给出保持压力响应的黏性层预备条件。所称结果尚待独立核验。",
+        "keyPoints": [
+          "研究对象为三维环面上的修正黏性涡量方程，含给定入射速度与截断Biot–Savart律。",
+          "作者声称存在初始状态，可在时间积分中近乎抵消一类小谐波速度扰动。",
+          "改变初始涡量可局部精确控制有限多个速度与应变测量，并给出保持压力响应的条件。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "bfe85c423dc1b932",
+      "section": "papers",
+      "category": "偏微分方程",
+      "title": "无外力三维Navier–Stokes方程中的稳健爆破 IV：自维持级联的稳定性",
+      "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+      "date": "2026-12-28",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Robust blowup in unforced 3D Navier–Stokes IV: Stability of a self-sustaining cascade",
+      "abstractEnglish": "We prove stable finite-time breakdown for unforced three-dimensional Navier–Stokes flow at every positive viscosity. There are open balls of initial velocities in H 3 , L ∞ and L 3 about the same smooth, compactly supported velocity. The first singularity occurs at a single point. Its time and location depend Hölder continuously on the data. Pressure feedback stabilizes successive transfers to smaller scales.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "无外力三维Navier–Stokes方程中的稳健爆破 IV：自维持级联的稳定性",
+      "details": {
+        "overview": "该稿件研究无外力三维Navier–Stokes流在任意正黏度下的有限时间爆破稳定性。作者声称，在同一个光滑紧支撑初速度周围，H³、L∞和L³空间中存在开球，使其中初值均发生稳定爆破；首次奇点出现在单点，其时间和位置对数据呈Hölder连续依赖，压力反馈稳定了向更小尺度的连续传递。该结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称在任意正黏度下证明无外力三维Navier–Stokes流的稳定有限时间爆破。",
+          "同一光滑紧支撑初速度周围，H³、L∞和L³空间中存在开球初值集合。",
+          "首次奇点位于单点，时间与位置Hölder连续依赖数据，压力反馈稳定小尺度传递。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2305a3ada6249e76",
+      "section": "papers",
+      "category": "偏微分方程",
+      "title": "无外力三维Navier–Stokes方程的稳健爆破 V：跨黏度的回归剖面与控制",
+      "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf",
+      "date": "2026-12-28",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Robust blowup in unforced 3D Navier–Stokes V: Returning profiles and control across viscosities",
+      "abstractEnglish": "We construct infinitely many stable blowup profiles that repeat up to rotation in rescaled variables. At viscosity one, we can assign global regularity or any of these profiles to finitely many prescribed positive multiples of one smooth, compactly supported initial velocity. At each blowup we can specify the time, point, phase and orientation exactly. Nearby initial velocities preserve the outcomes and profile classes while these coordinates vary. After a sufficiently small late kick the flow resumes tracking the same class. We also prove a separate theorem on preparing regular states across viscosities and determine the homotopy type of the common basin.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "无外力三维Navier–Stokes方程的稳健爆破 V：跨黏度的回归剖面与控制",
+      "details": {
+        "overview": "该稿件研究无外力三维Navier–Stokes方程，作者声称构造了无穷多个稳定爆破剖面，这些剖面在重标度变量下仅相差旋转而重复出现。在黏度为1时，可对同一光滑紧支撑初速度的有限多个指定正倍数，分别指定全局正则性或任一此类剖面，并精确设定爆破时间、位置、相位与方向；邻近初速度在坐标变化时仍保持结果与剖面类别，足够小的后期扰动后流动仍追踪同一类别。稿件另证跨黏度制备正则状态的定理，并确定共同吸引域的伦型。",
+        "keyPoints": [
+          "作者声称构造无穷多个稳定爆破剖面，在重标度变量下按旋转重复。",
+          "可对同一初速度的有限多个正倍数指定正则性或爆破剖面，并精确控制时间、位置、相位与方向。",
+          "邻近初速度保持结果与剖面类别，足够小的后期扰动后仍追踪同一类别。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "015027e97c978264",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "I. 算术张量曲线与欧拉乘积的零点",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "I. The arithmetic tensor curve and the zeros of Euler products",
+      "abstractEnglish": "We construct a geometric analogue for number fields of the base curve of a function field. We call this space, together with its flow and its system of arithmetic sections, the arithmetic tensor curve. We construct sections in independent variables using a functional on tensors that extends logarithmic matrix rank. A finite place of norm q gives an orbit of period log q . For each continuous finite-dimensional representation of the compact symmetry group, the returns give Euler factors at all but finitely many primes. The incomplete product continues meromorphically to Re s > 0. Degrees of spaces of sections determine its zeros there with multiplicities. All lie on Re s = 1/2. This applies, in unitary normalization, over every number field to finite-image twists of tensor products of symmetric powers of non-CM elliptic curves defined over ℚ.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "I. 算术张量曲线与欧拉乘积的零点",
+      "details": {
+        "overview": "该稿件为数域构造了函数域基曲线的几何类比，称为算术张量曲线，包含其流与算术截面系统。作者利用延拓对数矩阵秩的张量泛函构造独立变量截面，并称范数为q的有限位给出周期log q的轨道；对紧对称群的连续有限维表示，返回给出除有限多个素数外的欧拉因子。摘要表示不完全乘积可亚纯延拓至Re s>0，截面空间维数决定其零点及重数，且零点均位于Re s=1/2。该结果被声称适用于ℚ上非CM椭圆曲线对称幂张量积的有限像扭曲。",
+        "keyPoints": [
+          "构造数域上函数域基曲线的几何类比——算术张量曲线及其流与算术截面系统。",
+          "范数为q的有限位给出周期log q的轨道，返回产生除有限多个素数外的欧拉因子。",
+          "摘要声称不完全乘积可亚纯延拓至Re s>0，零点均位于Re s=1/2。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "e9c031271d10f3a5",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "II. Hecke L-函数的调和形式与Hilbert–Pólya算子",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "II. Harmonic forms and Hilbert–Pólya operators for Hecke L-functions",
+      "abstractEnglish": "For every unitary Hecke character χ of a number field F , we construct a self-adjoint operator D χ on harmonic one-forms with coefficient χ on the arithmetic tensor curve of F . The eigenvalues of ½ + iD χ are exactly the zeros of the completed L -function, with multiplicity. Following Deninger’s approach to the Hilbert–Pólya problem, we obtain the metric from heights. The separate count of zeros uses our earlier proofs of the Riemann hypothesis for Dedekind zeta functions and of Artin holomorphy.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "II. Hecke L-函数的调和形式与Hilbert–Pólya算子",
+      "details": {
+        "overview": "稿件针对数域F的每个酉Hecke特征χ，在F的算术张量曲线上构造作用于带χ系数的调和1-形式的自伴算子Dχ，并声称½+iDχ的特征值（计重数）恰为完备L-函数的零点。作者沿用Deninger处理Hilbert–Pólya问题的思路，由高度得到度量；零点计数则依赖其此前关于Dedekind zeta函数黎曼假设和Artin全纯性的证明。该结果尚待独立核验。",
+        "keyPoints": [
+          "对每个酉Hecke特征χ，在算术张量曲线上构造自伴算子Dχ，作用于带χ系数的调和1-形式。",
+          "作者声称½+iDχ的特征值按重数恰为完备L-函数的零点，并沿用Deninger思路由高度得到度量。",
+          "零点计数依赖作者此前关于Dedekind zeta函数黎曼假设与Artin全纯性的证明。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "7b122a883462e292",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "III. 算术张量曲线上的局部Weil群与分歧",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "III. Local Weil groups and ramification on the arithmetic tensor curve",
+      "abstractEnglish": "For each admissible Euclidean price on rational tensors we construct an arithmetic tensor curve with the following symmetries on all number field covers. The stabilizer of a marked point is the local Weil group at infinity and the local Weil group times SU(2) at a finite place. At each prime p an elliptic curve with split multiplicative reduction at p gives the compact coordinate. We determine the measure of returns. At finite places, averages of traces at positive times give the Euler factors. The jumps at time zero give an operator whose spectral projections recover the upper ramification groups.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "III. 算术张量曲线上的局部Weil群与分歧",
+      "details": {
+        "overview": "稿件针对有理张量上的每个容许欧几里得价格，构造一条算术张量曲线，并考察其在所有数域覆盖上的对称性。摘要称，标记点的稳定子在无穷处为局部Weil群，在有限处为局部Weil群与SU(2)的乘积；每个素数p处由在p有分裂乘法约化的椭圆曲线给出紧坐标。作者还确定返回测度，并称有限处正时刻迹平均给出Euler因子，零时刻跳跃给出可恢复上分歧群的算子。",
+        "keyPoints": [
+          "稿件为每个容许欧几里得价格构造算术张量曲线，并研究其在数域覆盖上的对称性。",
+          "标记点稳定子在无穷处为局部Weil群，在有限处为局部Weil群乘SU(2)。",
+          "摘要称正时刻迹平均给出Euler因子，零时刻跳跃算子的谱投影恢复上分歧群。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "53a84fe865f4c36d",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "IV. 谱行列式与完备L-函数的零点",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "IV. Spectral determinants and the zeros of completed L-functions",
+      "abstractEnglish": "We express the completed Euler product of a unitary coefficient on the arithmetic tensor curve by zeta-regularized determinants on harmonic forms. Its divisor is the signed spectrum of time, and its zeros lie on the critical line. We recover the conductor from the local symmetries. On the square, before taking the compact quotient, we construct a correspondence supported in arbitrarily short time. Given its profile and the compact markings, its cyclic intersection numbers of every order n ≥ 2 determine the harmonic spectrum with multiplicities on every number field cover.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "IV. 谱行列式与完备L-函数的零点",
+      "details": {
+        "overview": "该稿件研究算术张量曲线上酉系数的完备欧拉乘积，提出用调和形式上的zeta正则化行列式来表达它。摘要声称其除子对应时间的带符号谱，零点位于临界线上，并可由局部对称性恢复导子。作者还在取紧商之前的平方上构造了支撑于任意短时间的对应，并声称给定其轮廓与紧标记后，各阶n≥2的循环交数可确定每个数域覆盖上的调和谱及其重数。上述结果尚待独立核验。",
+        "keyPoints": [
+          "稿件提出以调和形式上的zeta正则化行列式表达算术张量曲线上酉系数的完备欧拉乘积。",
+          "摘要声称该除子为时间的带符号谱、零点位于临界线，并可由局部对称性恢复导子。",
+          "作者声称在平方上构造任意短时间支撑的对应，其循环交数可确定各数域覆盖上的调和谱。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "cbb89a1680ffe0cf",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "V. 由单个系数素数得到权重–单值化与 Frobenius 半单性",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "V. Weight–monodromy and Frobenius semisimplicity from one coefficient prime",
+      "abstractEnglish": "From a single coefficient prime we prove weight–monodromy and Frobenius semisimplicity at every finite place for semisimple geometric Galois representations of number fields. Two sharp integrality bounds hold even for nonsplit extensions. We deduce weight–monodromy for smooth proper varieties over every finite extension of ℚ p . For p -adic étale cohomology the operators act on potentially semistable periods.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "V. 由单个系数素数得到权重–单值化与 Frobenius 半单性",
+      "details": {
+        "overview": "该稿件研究数域上半单几何 Galois 表示，声称仅凭一个系数素数即可在每个有限位证明权重–单值性与 Frobenius 半单性，并给出两条即使对非分裂扩张也成立的尖锐整性界。作者据此推出 ℚ_p 的每个有限扩张上光滑真簇的权重–单值性，并说明在 p 进 étale 上同调中相关算子作用于潜在半稳定周期。上述结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称由单个系数素数推出所有有限位上的权重–单值性与 Frobenius 半单性。",
+          "两条尖锐整性界被声称对非分裂扩张同样成立。",
+          "作者据此推出 ℚ_p 有限扩张上光滑真簇的权重–单值性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "95d0c10b9dea1076",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "VI. 算术张量曲线上的几何伽罗瓦表示及其伴随表示",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "VI. Geometric Galois representations and their companions on the arithmetic tensor curve",
+      "abstractEnglish": "For each admissible tensor price we construct a correspondence on one arithmetic tensor curve between semisimple geometric Galois representations and algebraic coefficients. It matches full local parameters at every place of every number field. Each finite list of representations has companions at every prime over the completions of one number field. In weight w the completed L -function has all its zeros on Re s = (1 + w )/2, with multiplicities given by harmonic forms. We deduce the Hasse–Weil conjecture for the L -functions of smooth proper varieties over number fields.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "VI. 算术张量曲线上的几何伽罗瓦表示及其伴随表示",
+      "details": {
+        "overview": "该稿件研究算术张量曲线上的几何伽罗瓦表示。作者声称，对每个容许张量价格构造半单几何伽罗瓦表示与代数系数之间的对应，并在每个数域的每个位点匹配完整局部参数；有限表示列表在数域完备化的每个素数处都有伴随表示。摘要还称，权为w的完备L函数零点均位于Re s=(1+w)/2，重数由调和形式给出，并据此推出数域上光滑真簇L函数的Hasse–Weil猜想。上述结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称在算术张量曲线上构造半单几何伽罗瓦表示与代数系数的对应。",
+          "摘要表示该对应在每个数域的每个位点匹配完整局部参数。",
+          "作者声称由此推出数域上光滑真簇L函数的Hasse–Weil猜想。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "b0b07ead8ad615ae",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "VII.A. 算术张量曲线上格修改与截面空间",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "VII.A. Lattice modifications and spaces of sections on the arithmetic tensor curve",
+      "abstractEnglish": "We construct spaces of sections for chains of lattice modifications at marked positions on the arithmetic tensor curve. We compute the limiting normalized ranks from the top self-intersection of a polarization determined by the times of the modifications. In the generic category, products of sections for disjoint sets of measurements span the space for their union. We choose the spaces so that these products are compatible already at each finite resolution.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "VII.A. 算术张量曲线上格修改与截面空间",
+      "details": {
+        "overview": "该稿件研究算术张量曲线上标记位置处格修改链的截面空间构造。作者声称，可由修改时刻所决定的极化之最高自交数计算极限归一化秩；在一般范畴中，互不相交测量集合的截面乘积张成其并集对应的空间，且所构造的空间使这些乘积在每个有限分辨率下即已相容。摘要未给出具体曲线、修改链或计算实例，相关结论尚待独立核验。",
+        "keyPoints": [
+          "稿件构造算术张量曲线上标记位置处格修改链的截面空间。",
+          "作者声称由修改时刻确定的极化最高自交数可计算极限归一化秩。",
+          "一般范畴中，不相交测量集合的截面乘积张成并集空间，并在有限分辨率下相容。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "8bf55d00ef835613",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "VII.B. 算术张量曲线上截面映射的特殊化",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "VII.B. Specialization of section maps on the arithmetic tensor curve",
+      "abstractEnglish": "A weighted intersection on the arithmetic tensor curve can produce new maps of sections at the prime where it is measured. We give two ways to replace such maps by ordinary ones while preserving the limiting weighted measurements. One keeps the measuring prime fixed. The other starts with independently movable positions and varies the prime. Both preserve the earlier relations in a matrix and the limiting readings of its cone cut at a continuity point of the phase measure.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "VII.B. 算术张量曲线上截面映射的特殊化",
+      "details": {
+        "overview": "稿件研究算术张量曲线上的加权相交：在测量所用的素数处，这种相交会产生新的截面映射。作者提出两种将其替换为普通映射的方法，同时保持极限加权测量不变：一种固定测量素数，另一种从可独立移动的位置出发并改变素数。摘要称，两种方法都保留了矩阵中先前的关系，以及在相位测度连续点处截取锥体所得的极限读数。材料未给出具体构造与证明细节，所称结果尚待独立核验。",
+        "keyPoints": [
+          "研究对象是算术张量曲线上的加权相交及其在测量素数处产生的截面映射。",
+          "作者提出固定测量素数和改变素数两种特殊化方式，以普通映射替代原映射。",
+          "摘要称两种方式均保持矩阵中的既有关系及相位测度连续点处的锥体极限读数。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a4d7c1ba7c1e0927",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "VII. 大黎曼假设与广义拉马努金猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "VII. The grand Riemann hypothesis and the generalized Ramanujan conjecture",
+      "abstractEnglish": "For any number field F , any n ≥ 1 and any unitary cuspidal automorphic representation π of GL n (𝔸 F ), we prove that all zeros of its completed standard L -function lie on the critical line and that π is tempered at every place. In particular we prove Selberg's 1/4 eigenvalue conjecture for congruence subgroups. From the Hecke action we construct a coefficient V π on the arithmetic tensor curve. The order of each zero is the dimension of the corresponding space of harmonic one-forms with coefficients in V π ∨ .",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "VII. 大黎曼假设与广义拉马努金猜想",
+      "details": {
+        "overview": "该稿件声称，对任意数域F、任意n≥1以及GL_n(𝔸_F)的任意酉尖点自守表示π，其完备标准L函数的所有零点都位于临界线上，且π在每个位点都是tempered的；作者还声称由此证明了同余子群的Selberg 1/4特征值猜想。稿件进一步利用Hecke作用在算术张量曲线上构造系数V_π，并称每个零点的阶等于以V_π^∨为系数的调和1-形式空间的维数。上述结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称证明完备标准L函数零点均在临界线上，且π处处tempered。",
+          "摘要表示由此推出同余子群的Selberg 1/4特征值猜想。",
+          "利用Hecke作用构造系数V_π，并将零点阶数与调和1-形式空间维数对应。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "9fd468a36a560d5f",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "VIII. 数域上一般线性群的朗兰兹互反律与函子性",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "VIII. Langlands reciprocity and functoriality for general linear groups over number fields",
+      "abstractEnglish": "For every number field F , the group of motions of the arithmetic tensor curve over F is a global Langlands group. Its irreducible unitary representations of dimension n correspond bijectively to unitary cuspidal representations of GL n (𝔸 F ). Restriction gives the full local Langlands parameter at every place. On the field covers of one curve this gives functoriality for algebraic operations, base change, ordinary induction and tensor induction. We prove the strong Artin conjecture and identify the cuspidal factors and root number in each degree of the Hasse–Weil functional equation for smooth proper varieties.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "VIII. 数域上一般线性群的朗兰兹互反律与函子性",
+      "details": {
+        "overview": "该稿件研究数域 F 上算术张量曲线的运动群，作者声称它是全局朗兰兹群，其 n 维不可约酉表示与 GL_n(𝔸_F) 的酉尖点表示一一对应，并通过限制得到各处的完整局部朗兰兹参数。稿件还声称在单条曲线的域覆盖上得到代数运算、基变换、普通诱导与张量诱导的函子性，并证明强阿廷猜想、识别光滑射影簇 Hasse–Weil 函数方程各次数的尖点因子与根数。上述结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称算术张量曲线的运动群构成全局朗兰兹群，其 n 维不可约酉表示与 GL_n(𝔸_F) 的酉尖点表示一一对应。",
+          "稿件表示通过限制可得到每个位点的完整局部朗兰兹参数，并在单条曲线的域覆盖上给出多种函子性。",
+          "作者声称证明强阿廷猜想，并识别光滑射影簇 Hasse–Weil 函数方程各次数的尖点因子与根数。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f28b0d47cd0ba50b",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "IX. Higgs丛、对数联络与消失阶",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "IX. Higgs bundles, logarithmic connections, and orders of vanishing",
+      "abstractEnglish": "On the arithmetic tensor curve, a nilpotent Higgs field on a graded coefficient bundle specifies a logarithmic connection. A quadratic correction at infinity makes the connection flat and preserves every finite residue. This gives an exact symmetric tensor equivalence. For a connection M consider extensions of the unit by M that split as unfiltered Weil–Deligne representations outside a finite set S of finite places. The dimension of this space of classes minus dim Hom( 1 , M ) is the order at zero of the finite L -function of the Tate dual of M with S omitted.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "IX. Higgs丛、对数联络与消失阶",
+      "details": {
+        "overview": "稿件研究算术张量曲线上的Higgs丛与对数联络。摘要称，分次系数丛上的幂零Higgs场可确定一个对数联络，无穷远处的二次修正使联络平坦并保持所有有限留数，从而给出精确的对称张量等价。作者还考虑单位对象被联络M扩张、且在有限个有限位点外分裂为未过滤Weil–Deligne表示的情形，并声称其类空间维数减去Hom(1,M)的维数，等于去掉S后M的Tate对偶的有限L函数在零点的阶。",
+        "keyPoints": [
+          "分次系数丛上的幂零Higgs场可指定对数联络，无穷远处二次修正使其平坦。",
+          "二次修正保持所有有限留数，摘要称由此得到精确的对称张量等价。",
+          "类空间维数减去Hom(1,M)维数，被声称等于相应有限L函数在零点的阶。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "2bae71ac31137f9f",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "X.A. 算术张量曲线Weil核的单连通性",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "X.A. Simple connectivity of the Weil kernel of the arithmetic tensor curve",
+      "abstractEnglish": "At every admissible tensor price we construct a marked arithmetic tensor curve whose Weil kernel is a product of simply connected compact simple Lie groups. Over each number field a finite cover of its compact symmetry group descends to the absolute Galois group precisely when the circles at infinity lift. A failure of simple connectivity would force a positivity inequality for Weil's explicit formula without a pole term. We contradict it by computing finitely many moments of prime sums over a family of cuspidal representations of odd orthogonal groups.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "X.A. 算术张量曲线Weil核的单连通性",
+      "details": {
+        "overview": "稿件提出，在每个容许张量价格处构造一条带标记的算术张量曲线，其Weil核是单连通紧单李群的乘积。作者声称，在任意数域上，紧对称群的有限覆盖何时下降到绝对Galois群，取决于无穷远处的圆是否提升。若单连通性失效，将迫使Weil显式公式在没有极点项时满足一个正性不等式；稿件通过计算奇正交群一族尖点表示上素数和的有限多个矩来反驳该不等式。上述结果尚待独立核验。",
+        "keyPoints": [
+          "构造带标记的算术张量曲线，其Weil核为单连通紧单李群乘积。",
+          "作者声称有限覆盖下降到绝对Galois群当且仅当无穷远处的圆可提升。",
+          "通过奇正交群尖点表示上素数和的有限矩计算，反驳单连通性失效所导出的正性不等式。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0dc70bc05c5376f2",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "X. 典范 Langlands 群及其局部映射",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "X. The canonical Langlands group and its local maps",
+      "abstractEnglish": "Any two marked arithmetic tensor curves realizing unitary cuspidal reciprocity for GL n in all ranks give isomorphic groups over Weil. The isomorphism respecting the labels over every number field is unique up to conjugation by the Weil kernel. The projection to Weil splits, yet for each continuous homomorphic section its Frobenius lifts fail to be conjugate to the marked ones on a set of primes of natural density one. With common Weil localizations, the local maps are conjugate at infinity. On each global orbit of simple factors a finite test decides conjugacy of the whole projected maps at every finite place. For logarithmic connections we construct two equivalences which can differ. One respects tensor products. The other identifies the filtered Weil–Deligne pairs at every finite place. They agree on extensions between pure objects when one factors through Weil.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "X. 典范 Langlands 群及其局部映射",
+      "details": {
+        "overview": "稿件研究实现 GL n 各秩酉尖点互反的带标记算术张量曲线，作者声称任意两条这样的曲线所给出的 Weil 上群同构，且保持标记的同构在 Weil 核共轭意义下唯一。摘要还讨论到 Weil 的投影分裂、Frobenius 提升的共轭失败、无穷处局部映射共轭，以及用有限检验判定有限处投影映射共轭；并对对数联络构造两种可能不同的等价。结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称两条带标记算术张量曲线给出 Weil 上同构群，保持标记的同构在 Weil 核共轭下唯一。",
+          "投影到 Weil 分裂，但每个连续同态截面的 Frobenius 提升在自然密度一的素数集上不与标记提升共轭。",
+          "对对数联络构造两种可能不同的等价：一种保持张量积，另一种识别各有限处的滤过 Weil–Deligne 对。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "e50b667b0781f15d",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XI. Selmer群与中心零点的重数",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XI. Selmer groups and the multiplicity of a central zero",
+      "abstractEnglish": "For a geometric Galois representation of weight −1 over a number field, we bound the dimension of its Bloch–Kato Selmer group by the order of its L -function at the center. In particular, a nonzero central value forces the Selmer group to vanish. To detect extension classes we compare fixed points of affine Frobenius actions. On the product of two copies of the arithmetic tensor curve the translations cancel along a graph. This lets us bound the number of independent classes using the harmonic spectrum of the semisimplification.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XI. Selmer群与中心零点的重数",
+      "details": {
+        "overview": "该稿件研究数域上权为−1的几何Galois表示，作者声称用其L函数在中心处的零点阶数来界定Bloch–Kato Selmer群的维数；特别地，中心值非零时Selmer群应为零。为检测扩张类，作者比较仿射Frobenius作用的固定点，并在算术张量曲线两份乘积上利用沿图的平移抵消，以半单化的调和谱控制独立类数目。上述结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称以L函数中心零点阶数界定Bloch–Kato Selmer群维数。",
+          "中心L值非零时，稿件称Selmer群必为零。",
+          "通过仿射Frobenius固定点与半单化调和谱检测扩张类。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "14c01faf50f20e5c",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XII. 中心阶与 Bloch–Kato Selmer 群",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XII. Central orders and Bloch–Kato Selmer groups",
+      "abstractEnglish": "For a semisimple geometric Galois representation of weight −1 over a number field, the order of vanishing of its L -function at the center equals the dimension of its Bloch–Kato Selmer group. For the lower bound on this dimension we use one system of equations on sections of the arithmetic tensor curve. Stationary harmonic forms give independent solutions modulo those coming from lifts at infinity. At the given coefficient prime Selmer classes bound the rank of the same quotient. The orders for Artin twists determine the full Selmer character over each finite Galois extension.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XII. 中心阶与 Bloch–Kato Selmer 群",
+      "details": {
+        "overview": "稿件研究数域上权为 −1 的半单几何 Galois 表示，声称其 L 函数在中心处的消失阶等于 Bloch–Kato Selmer 群的维数。为给出维数下界，作者在算术张量曲线的截面上使用一个方程组，并称平稳调和形式在模去来自无穷远提升的解后给出独立解；在给定系数素数处，Selmer 类又界定了同一商空间的秩。摘要还表示，Artin 扭曲的阶可决定每个有限 Galois 扩张上的完整 Selmer 特征。该结果尚待独立核验。",
+        "keyPoints": [
+          "研究对象为数域上权 −1 的半单几何 Galois 表示及其中心 L 值消失阶。",
+          "作者声称中心消失阶等于 Bloch–Kato Selmer 群维数，并用算术张量曲线上的方程组给出下界。",
+          "摘要表示 Artin 扭曲的阶可决定各有限 Galois 扩张上的完整 Selmer 特征。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "dbdb5fed712673e1",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XIII. 混合互反律与 Bloch–Kato 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XIII. Mixed reciprocity and the Bloch–Kato conjecture",
+      "abstractEnglish": "We prove the Bloch–Kato conjecture on the order of vanishing for geometric Galois representations over number fields. For such a representation X , the order at zero of the finite L -function of its Tate dual equals the dimension of the Selmer group of X minus the dimension of the Galois invariants in X . Omitting Euler factors relaxes the Selmer conditions at exactly those places. After extension of scalars to ℂ, we construct a tensor equivalence with logarithmic connections on the arithmetic tensor curve preserving the full unfiltered Weil–Deligne functors at finite places. We exhibit the freedom left in this equivalence even after identifying all first extensions of pure objects.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XIII. 混合互反律与 Bloch–Kato 猜想",
+      "details": {
+        "overview": "该稿件声称证明了数域上几何 Galois 表示的 Bloch–Kato 猜想：其 Tate 对偶的有限 L-函数在零点的消失阶，等于该表示的 Selmer 群维数减去 Galois 不变子空间维数。作者还称，省略 Euler 因子会恰好在相应位置放宽 Selmer 条件；标量扩张到 ℂ 后，可构造与算术张量曲线上对数联络的张量等价，并保持有限处的未过滤 Weil–Deligne 函子。摘要还表示，即使识别所有纯对象的一阶扩张，该等价仍留有自由度。",
+        "keyPoints": [
+          "稿件声称证明数域上几何 Galois 表示的 Bloch–Kato 消失阶猜想。",
+          "摘要表示，省略 Euler 因子会恰好在对应位置放宽 Selmer 条件。",
+          "作者称构造了保持有限处未过滤 Weil–Deligne 函子的张量等价，并刻画其剩余自由度。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "e1cd9d069b38265a",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XIV. 算术张量曲线上作为杯积的 Selmer 高度",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XIV. Selmer heights as cup products on the arithmetic tensor curve",
+      "abstractEnglish": "We associate stationary harmonic forms on the arithmetic tensor curve to individual classes in a common rational realization of the Bloch–Kato Selmer groups for pure geometric coefficients of weight −1. Their cup product recovers the arithmetic height. For an abelian variety and its dual the construction gives the Néron–Tate pairing of points. We also recover the free point lattice and describe the Cassels–Tate pairing on the Tate–Shafarevich groups.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XIV. 算术张量曲线上作为杯积的 Selmer 高度",
+      "details": {
+        "overview": "该稿件研究算术张量曲线上的稳态调和形式，并将其与权重为−1的纯几何系数 Bloch–Kato Selmer 群在共同有理实现中的各个类对应。作者声称，这些形式的杯积可恢复算术高度；对阿贝尔簇及其对偶，该构造给出点的 Néron–Tate 配对，并进一步恢复自由点格、描述 Tate–Shafarevich 群上的 Cassels–Tate 配对。摘要表示这些结果尚待独立核验。",
+        "keyPoints": [
+          "将算术张量曲线上的稳态调和形式与 Bloch–Kato Selmer 群中的类对应。",
+          "作者声称杯积可恢复算术高度，并在阿贝尔簇及其对偶情形给出 Néron–Tate 配对。",
+          "摘要还声称恢复自由点格并描述 Tate–Shafarevich 群上的 Cassels–Tate 配对。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "c8e7210c9dc1f287",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XV. 阿贝尔簇的首项与算术体积",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XV. Leading terms and arithmetic volumes for abelian varieties",
+      "abstractEnglish": "For an abelian variety over a number field, the regularized determinant on the nonstationary forms of the arithmetic tensor curve gives the leading term of its L -function up to an explicit power of 2π. The numerical Birch and Swinnerton-Dyer formula identifies this determinant with a ratio of Haar volumes. For the whole first homology we construct a signed integral generator of the inverse determinant of compactly supported cohomology. A determinant basis for the regular representation of any finite Galois quotient extends to a compatible system. Its values on Artin representations after one fixed twist determine such a system uniquely.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XV. 阿贝尔簇的首项与算术体积",
+      "details": {
+        "overview": "稿件研究数域上阿贝尔簇的L函数首项与算术体积。作者声称，算术张量曲线非平稳形式上的正则化行列式给出L函数首项，仅差2π的显式幂；数值Birch和Swinnerton-Dyer公式将该行列式与Haar体积之比对应。稿件还构造紧支上同调逆行列式的带符号整生成元，并讨论有限Galois商正则表示的行列式基如何延拓为相容系统。",
+        "keyPoints": [
+          "作者声称正则化行列式给出L函数首项，误差为2π的显式幂。",
+          "数值Birch和Swinnerton-Dyer公式将行列式识别为Haar体积之比。",
+          "构造紧支上同调逆行列式的带符号整生成元，并讨论相容行列式基系统。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "94f7cc4ff2b8c574",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XV.A. Artin L-函数的带符号特殊值",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XV.A. Signed special values of Artin L-functions",
+      "abstractEnglish": "Let V be an Artin representation over a number field with coefficient field E . At every integer the leading coefficients of L ( V , s ) under all embeddings of E are the period and regulator evaluations of one vector over E , with their signs and phases. At each prime a single system of integral determinant bases realizes these vectors in compactly supported Galois cohomology for all V , number fields and integers.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XV.A. Artin L-函数的带符号特殊值",
+      "details": {
+        "overview": "稿件研究数域上Artin表示V的L-函数在整数点的特殊值。摘要表示，在系数域E的所有嵌入下，L(V,s)在各整数点的首项系数可由E上一个向量的周期与调节子赋值统一给出，并包含其符号与相位；对每个素数，作者声称存在一套整系数行列式基，可在紧支撑Galois上同调中同时实现这些向量。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称，L(V,s)在整数点的首项系数可由E上一个向量的周期与调节子赋值统一描述。",
+          "摘要表示，该描述同时涵盖各嵌入下的符号与相位信息。",
+          "作者声称，对每个素数存在一套整系数行列式基，可在紧支撑Galois上同调中实现这些向量。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "95178b3b967f9b69",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XV.B. 代数Hecke L-函数的周期与带符号首项",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XV.B. Periods and signed leading terms of algebraic Hecke L-functions",
+      "abstractEnglish": "For a pure potentially abelian coefficient on a marked arithmetic tensor curve and an integer j , we express the leading term of the finite L -function at j , at every complex embedding, by evaluating a single vector over the coefficient field. At each prime one integral orientation, fixed by Artin representations, gives these vectors for all coefficients and all j . We describe which mixed coefficients inherit the comparison.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XV.B. 代数Hecke L-函数的周期与带符号首项",
+      "details": {
+        "overview": "该稿件研究带标记算术张量曲线上纯潜在阿贝尔系数对应的有限L-函数，作者声称可在每个复嵌入下，通过求值系数域上的单个向量来表达该L-函数在整数j处的首项。稿件还称，在每个素数处，由Artin表示固定的一个整定向可同时给出所有系数和所有j对应的这些向量，并描述了哪些混合系数继承这一比较。摘要未给出具体证明细节，所称结果尚待独立核验。",
+        "keyPoints": [
+          "稿件以带标记算术张量曲线上的纯潜在阿贝尔系数为对象，研究有限L-函数在整数j处的首项。",
+          "作者声称可用系数域上的单个向量，在每个复嵌入下表达该首项。",
+          "由Artin表示固定的整定向被用于统一给出所有系数与j的向量，并讨论混合系数的继承。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d57845fd6aef831c",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVI. Abel–Jacobi 像与 Selmer 类的支撑",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVI. Abel–Jacobi images and the support of Selmer classes",
+      "abstractEnglish": "Fix a smooth projective variety X over a number field K . For all sufficiently large p and every finite extension E / K , each discrete Selmer class in degree 2 m − 1 and twist m has an absolute representative on X E supported in codimension at least m − 1. Support in codimension at least m singles out the image of the ℚ p -span of Abel–Jacobi classes of cycles on X E . At every prime we recover the Selmer groups at every finite precision from higher Chow classes over the cyclotomic tower with a trivialization at one good fibre, imposing the Bloch–Kato local conditions on descent.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVI. Abel–Jacobi 像与 Selmer 类的支撑",
+      "details": {
+        "overview": "稿件研究数域 K 上光滑射影簇 X 的 Selmer 类。摘要声称，对充分大的 p 及任意有限扩张 E/K，次数 2m−1、扭曲 m 的离散 Selmer 类在 X_E 上都有支撑余维至少 m−1 的绝对代表；若支撑余维至少 m，则恰好刻画 X_E 上循环的 Abel–Jacobi 类的 ℚ_p 张成之像。作者还声称可在各素数处由分圆塔上的高阶 Chow 类恢复任意有限精度的 Selmer 群，并在下降时施加 Bloch–Kato 局部条件。结果尚待独立核验。",
+        "keyPoints": [
+          "摘要声称离散 Selmer 类在 X_E 上存在支撑余维至少 m−1 的绝对代表。",
+          "支撑余维至少 m 被用来刻画 Abel–Jacobi 类 ℚ_p 张成的像。",
+          "作者声称借助分圆塔上的高阶 Chow 类与 Bloch–Kato 局部条件恢复各精度 Selmer 群。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "bcef9a5135f014da",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVI.A. 扩张的最低高阶 Chow 次数",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVI.A. The least higher Chow degree of an extension",
+      "abstractEnglish": "For a nonzero extension of the unit by a coefficient of strictly negative weights in rational geometric realizations over a number field, we determine the least higher Chow degree of a cycle whose Abel–Jacobi class pushes out to the given extension. It is d − 1 if the smallest supporting subobject has lowest weight − d . One smooth rational affine cubic attains all the individual minima in any finite-dimensional space of classes. We also determine the degree for embeddings of the coefficient and characterize when the same cycle can be used in both directions. All three minima can differ for a single class.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVI.A. 扩张的最低高阶 Chow 次数",
+      "details": {
+        "overview": "稿件研究数域上有理几何实现中，由严格负权系数对单位作非零扩张的情形，确定其 Abel–Jacobi 类推出该扩张的循环的最低高阶 Chow 次数。作者声称，若最小支撑子对象的最低权为 −d，则该次数为 d−1；并称一条光滑有理仿射三次曲线可在任意有限维类空间中同时达到各个最小值。稿件还讨论系数嵌入对应的次数，以及同一循环能否双向使用；作者指出单个类的三个最小值可能不同。结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称最低高阶 Chow 次数由最小支撑子对象的最低权决定，为 d−1。",
+          "一条光滑有理仿射三次曲线可在任意有限维类空间中同时达到各个最小值。",
+          "稿件刻画同一循环能否双向使用，并指出单个类的三个最小值可能不同。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "10deffa5875c2e35",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVI.B. 单素数处的 Galois 密度与正扭曲扩张",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.B/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVI.B. Galois density at one prime and extensions by positive twists",
+      "abstractEnglish": "For simultaneous realizations of algebraic pairs over a number field, the global Galois image in any one ℓ-adic realization is Zariski dense in the Betti tensor group over ℚ ℓ . For subquotients of finite sums of relative homologies with a positive Tate twist, all geometric extensions of the unit at each prime come by extension of scalars from one rational space. This holds also with the Bloch–Kato finite condition outside any given set of finite places. Over the reals the extension space is described by regulators and local residues subject only to product formulas.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVI.B. 单素数处的 Galois 密度与正扭曲扩张",
+      "details": {
+        "overview": "稿件研究数域上代数对的同步实现：作者声称，在任一 ℓ-adic 实现中，全局 Galois 像在 ℚ_ℓ 上的 Betti 张量群中 Zariski 稠密。对于带正 Tate 扭曲的相对同调有限和的子商，作者声称每个素数处单位的所有几何扩张都来自同一个有理空间的标量扩张，并在给定有限位点集之外满足 Bloch–Kato 有限条件；实数域上的扩张空间由调节子和局部留数描述，仅受乘积公式约束。",
+        "keyPoints": [
+          "作者声称全局 Galois 像在任一 ℓ-adic 实现的 Betti 张量群中 Zariski 稠密。",
+          "带正 Tate 扭曲的相对同调子商中，单位扩张来自同一有理空间的标量扩张。",
+          "实数域上的扩张空间由调节子和局部留数描述，仅受乘积公式约束。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "66cd0d6823660869",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVI.C. 有理数域上椭圆曲线乘积的高阶调节子的满射性",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.C/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVI.C. Surjectivity of the higher regulator on products of elliptic curves over the rationals",
+      "abstractEnglish": "For a product X = E × E ′ of elliptic curves over ℚ, the regulator from CH 2 ( X , 1) ⊗ ℚ ℓ to H 1 g (ℚ, H 2 ( X ℚ̅ , ℚ ℓ )(2)) is surjective for every prime ℓ. Under a fixed Künneth inclusion, the Abel–Jacobi classes of rational higher cycles on X realize every extension of the unit by H 1 ( E ) ⊗ H 1 ( E ′) in the rational tensor category of realizations generated by cohomology of algebraic pairs over ℚ and Tate twists. When the curves are nonisogenous over ℚ or have complex multiplication, degree and addition determine CH 0 ( X ) ℚ .",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVI.C. 有理数域上椭圆曲线乘积的高阶调节子的满射性",
+      "details": {
+        "overview": "稿件研究有理数域上两条椭圆曲线乘积 X=E×E′ 的高阶调节子。摘要声称，从 CH₂(X,1)⊗ℚℓ 到 H¹_g(ℚ,H²(X_ℚ̄,ℚℓ)(2)) 的调节子对每个素数 ℓ 都满射；在固定 Künneth 嵌入下，有理高阶循环的 Abel–Jacobi 类可实现由单位到 H¹(E)⊗H¹(E′) 的所有扩张。作者还声称，当两曲线在 ℚ 上非同源或具有复乘时，次数与加法决定 CH₀(X)_ℚ。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称，对每个素数 ℓ，所研究的高阶调节子映射均为满射。",
+          "在固定 Künneth 嵌入下，有理高阶循环的 Abel–Jacobi 类可实现特定扩张。",
+          "当两曲线非同源或具复乘时，作者声称次数与加法决定 CH₀(X)_ℚ。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "6c023e724a094310",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVI.D. 迭代椭圆扩张的几何起源",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.D/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVI.D. Geometric origin of iterated elliptic extensions",
+      "abstractEnglish": "Let L /ℚ ℓ be finite and V a continuous finite-dimensional L -representation of the absolute Galois group of ℚ, unramified outside finitely many primes and de Rham at ℓ. Suppose its simple constituents are Tate twists of the first homologies of elliptic curves over ℚ. We realize V by a subquotient over L of a rational system generated by cohomologies of algebraic pairs and Tate twists. We determine exactly when untwisted homology or cohomology suffices. For additional Tate twists of trivial or quadratic characters we give a sufficient condition on sums of products of points in Chow groups.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVI.D. 迭代椭圆扩张的几何起源",
+      "details": {
+        "overview": "稿件研究数域上绝对伽罗瓦群的有限维连续表示：该表示在有限多个素数外不分歧、在ℓ处为de Rham，且其单成分是椭圆曲线第一同调的Tate扭曲。作者声称可将该表示实现为某个由代数对的上同调与Tate扭曲生成的有理系统的子商，并精确判定何时无需扭曲的同调或上同调即可；对平凡或二次特征的额外Tate扭曲，则给出Chow群中点的乘积之和的充分条件。结果尚待独立核验。",
+        "keyPoints": [
+          "研究对象是绝对伽罗瓦群的有限维连续表示，其单成分为椭圆曲线第一同调的Tate扭曲。",
+          "作者声称用代数对上同调与Tate扭曲生成的有理系统的子商实现该表示。",
+          "精确判定何时无扭曲同调或上同调足够，并给出Chow群条件的充分性。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "de8abc93048c9ec7",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVII. Hodge–Tate 权为 0 和 1 时的 Fontaine–Mazur 猜想",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVII. The Fontaine–Mazur conjecture in Hodge–Tate weights zero and one",
+      "abstractEnglish": "Over any number field, an irreducible geometric ℓ-adic Galois representation whose Hodge–Tate weights over all embeddings form the set {0, 1} is a summand of the rational Tate module of a simple abelian variety after extension of scalars. The variety is unique up to isogeny over the given field. In arbitrary weights we characterize tensor generation by Tate modules using the Hodge–Tate cocharacters of the monodromy group. For fixed ℓ and varying number field we reduce the remaining cases of the Fontaine–Mazur conjecture to geometric lifts of fundamental representations of individual simple groups. For rational quotients of finite type of the Betti tensor group of pure systems, we characterize adelic openness after finite extension by an integral condition on cocharacters.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVII. Hodge–Tate 权为 0 和 1 时的 Fontaine–Mazur 猜想",
+      "details": {
+        "overview": "稿件研究数域上的不可约几何 ℓ-adic Galois 表示。摘要声称，若其在所有嵌入下的 Hodge–Tate 权恰为 {0,1}，则经标量扩张后是某个单阿贝尔簇有理 Tate 模的直和项，且该簇在给定域上同源意义下唯一。作者还用单值群的 Hodge–Tate 余特征刻画 Tate 模的张量生成，并将 Fontaine–Mazur 猜想的剩余情形归约到单群的几何提升。",
+        "keyPoints": [
+          "摘要声称 Hodge–Tate 权为 {0,1} 的不可约几何表示对应单阿贝尔簇的 Tate 模直和项。",
+          "作者用单值群的 Hodge–Tate 余特征刻画 Tate 模的张量生成。",
+          "稿件将 Fontaine–Mazur 猜想的剩余情形归约到单群基本表示的几何提升。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "3132e715cb6294a0",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XVIII. 算术谱流与有理点的高度",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XVIII. Arithmetic spectral flow and the heights of rational points",
+      "abstractEnglish": "For an elliptic curve of rank r over ℚ without complex multiplication, we vary the Euler factors at good primes. On one marked surface the Kummer class of every nontorsion rational point has r nonzero orthogonal components, one on each branch of the central zero. Their squared norms sum to twice the canonical height. For r ≥ 3 the share on any one branch determines the rational line of the point.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XVIII. 算术谱流与有理点的高度",
+      "details": {
+        "overview": "稿件研究无复乘的ℚ上秩为r的椭圆曲线，通过改变好素数处的欧拉因子，考察一个标记曲面上的Kummer类。作者声称，每个非挠有理点的Kummer类在中心零点的各分支上都有r个非零正交分量，其平方范数之和等于两倍典范高度；当r≥3时，任一分支上的份额即可确定该有理点所在的ℚ直线。该结果尚待独立核验。",
+        "keyPoints": [
+          "稿件通过改变好素数处的欧拉因子，研究无复乘椭圆曲线的Kummer类。",
+          "作者声称非挠有理点的Kummer类在中心零点各分支上有r个非零正交分量。",
+          "摘要表示各分量平方范数之和为两倍典范高度，且r≥3时单分支份额可确定有理直线。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a308cbb6837442ab",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XIX. 自守形式上的非线性泊松求和与转移",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XIX. Nonlinear Poisson summation and transfer on automorphic forms",
+      "abstractEnglish": "We prove a spectral form of Braverman–Kazhdan Poisson summation for positively graded data on products of general linear groups and their inner forms over number fields. Each rational boundary point contributes a functional of the adelic germ of the test. We construct transfer operators to split general linear groups without a grading condition on the transfer. Starting with any nonzero smooth vector in a unitary cuspidal representation, we obtain the entire target standard module by varying the test. The proof uses all-place reciprocity, temperedness and the critical-line divisor from earlier papers in this series.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XIX. 自守形式上的非线性泊松求和与转移",
+      "details": {
+        "overview": "稿件提出一种谱形式的Braverman–Kazhdan泊松求和，适用于数域上一般线性群乘积及其内形式上的正分级数据。作者声称，每个有理边界点对应测试函数adelic芽的一个泛函，并构造转移算子以在不要求转移满足分级条件的情况下分裂一般线性群。摘要表示，从酉尖点表示中任一非零光滑向量出发，通过改变测试函数可得到整个目标标准模；证明依赖全位互反律、温性及前文中的临界线除子。",
+        "keyPoints": [
+          "提出适用于数域上一般线性群乘积及其内形式正分级数据的谱形式泊松求和。",
+          "构造转移算子，使一般线性群的分裂不再要求转移满足分级条件。",
+          "摘要称从酉尖点表示的非零光滑向量出发，改变测试函数可得到整个目标标准模。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a9d5c78cb5ed20ab",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XX. 有界秩的所有尖点 L-函数在一个四次点计数中",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XX. All cuspidal L-functions of bounded rank in one quartic point count",
+      "abstractEnglish": "For each rank bound we construct a smooth quartic hypersurface over ℤ. Counting all its positive integral points by their largest coordinate determines all zeros of the completed standard L -functions of unitary cuspidal representations over ℚ in that range. Each centered representation gives one vertical line of poles of the height zeta function. These poles determine the representation and the zero multiplicities. Our proof uses the correspondence and critical line on the arithmetic tensor curve.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XX. 有界秩的所有尖点 L-函数在一个四次点计数中",
+      "details": {
+        "overview": "稿件提出：对每个秩上界构造一个定义在整数环上的光滑四次超曲面，并按最大坐标统计其全部正整数点，从而确定该范围内有理数域上酉尖点表示的标准完备 L-函数的所有零点。作者声称，每个中心化表示对应高度 zeta 函数的一条极点竖直线，这些极点可确定表示及零点重数；证明使用算术张量曲线上的对应与临界线。该结果尚待独立核验。",
+        "keyPoints": [
+          "对每个秩上界构造整数环上的光滑四次超曲面，并按最大坐标统计正整数点。",
+          "作者声称该计数可确定相应范围内酉尖点表示的标准完备 L-函数全部零点。",
+          "高度 zeta 函数的极点竖直线被用于确定表示与零点重数，证明依赖算术张量曲线上的对应和临界线。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "0be9470e8780399f",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXI. 约化群的拉马努金问题",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXI. Ramanujan for reductive groups",
+      "abstractEnglish": "Let π be an irreducible unitary automorphic representation of a connected reductive group over a number field, weakly contained in automorphic L 2 . We prove that temperedness at one spherical place implies temperedness at all spherical places. We give an exact test in terms of one adjoint Satake eigenvalue. In the discrete spectrum and for constituents of normalized unitary induction from discrete data, a Whittaker model at one place or temperedness at infinitely many places implies temperedness everywhere.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXI. 约化群的拉马努金问题",
+      "details": {
+        "overview": "稿件研究数域上连通约化群的自守表示，对象是弱包含于自守L²中的不可约酉自守表示。作者声称，若π在一个球面位点满足tempered性，则在所有球面位点都满足；并给出用单个伴随Satake特征值判定的精确检验。对于离散谱中的表示，以及由离散数据经归一化酉诱导所得成分，作者还声称一个位点存在Whittaker模型或在无穷多个位点tempered，即可推出处处tempered。该结果尚待独立核验。",
+        "keyPoints": [
+          "研究对象为数域上连通约化群的不可约酉自守表示，且弱包含于自守L²。",
+          "作者声称一个球面位点的tempered性可推出所有球面位点的tempered性，并给出伴随Satake特征值检验。",
+          "对离散谱及归一化酉诱导成分，作者声称Whittaker模型或无穷多个位点的tempered性可推出处处tempered。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "631beb6b474ee9fc",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXII. 严格转移与算术重数公式",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXII. Strict transfer and the arithmetic multiplicity formula",
+      "abstractEnglish": "For every finite extension E / F of number fields we prove strict transfer of automorphic subquotients under admissible L -homomorphisms, from any connected reductive group over F to quasi-split groups of types A through D and G₂ over E . A single subquotient realizes the prescribed local Langlands parameters at all places, including monodromy at the finite places. For connected reductive groups we give a weighted formula on the arithmetic tensor curve for the discrete multiplicity of an individual representation. In the classical and G₂ cases it is a sum of dimensions of spaces of invariants.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXII. 严格转移与算术重数公式",
+      "details": {
+        "overview": "该稿件研究数域有限扩张 E/F 上的自守表示。作者声称，对任意 F 上的连通约化群到 E 上 A 至 D 型及 G₂ 型拟分裂群的可容许 L-同态，可证明自守子商的严格转移，并由单个子商在所有位置实现给定的局部 Langlands 参数，包括有限位置的单值性。稿件还给出算术张量曲线上单个表示离散重数的加权公式，在经典群与 G₂ 情形下为不变量空间维数之和。结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称对 A 至 D 型及 G₂ 型拟分裂群证明自守子商的严格转移。",
+          "单个自守子商可在所有位置实现给定局部 Langlands 参数，含有限位置单值性。",
+          "给出算术张量曲线上离散重数的加权公式，经典与 G₂ 情形为不变量空间维数之和。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "fef75dd66229fce9",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXIII. 通用尖点转移与尖锐基变换",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXIII. Universal cuspidal transfer and sharp base change",
+      "abstractEnglish": "We characterize the L -homomorphisms into a prescribed group of classical type that transfer every cuspidal representation to a cuspidal representation, with the full local parameters, over every finite extension of a number field. Under sharp restrictions on the degree of the normal closure, we give a weighted lower bound for each cuspidal multiplicity after base change. The bound uses one system of local weights for the cuspidal and discrete spectra.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXIII. 通用尖点转移与尖锐基变换",
+      "details": {
+        "overview": "该稿件研究数域任意有限扩张上的L-同态，刻画其将每个尖点表示连同完整局部参数转移为尖点表示的条件，并针对正规闭包次数给出尖锐限制。作者声称在此条件下得到基变换后每个尖点重数的加权下界，且该界使用同一套局部权重处理尖点谱与离散谱。摘要未给出具体群、权重构造或证明细节，所称结果尚待独立核验。",
+        "keyPoints": [
+          "稿件刻画将每个尖点表示连同完整局部参数转移为尖点表示的L-同态。",
+          "在正规闭包次数的尖锐限制下，作者声称给出基变换后尖点重数的加权下界。",
+          "该下界使用同一套局部权重处理尖点谱与离散谱。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "5660229b22dedc13",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXIV. 严格转移约化为分裂 E₈ 的两个检验",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXIV. Strict transfer reduced to two tests for split E₈",
+      "abstractEnglish": "Langlands transfer to every quasi-split group over number fields, with the full local parameter prescribed at every place, is equivalent to two existence assertions for split E₈. One concerns embeddings of L -groups, the other base change along primitive nonnormal extensions. Both need only be tested on globally generic, everywhere tempered cuspidal representations. Neither assertion is settled here.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXIV. 严格转移约化为分裂 E₈ 的两个检验",
+      "details": {
+        "overview": "该稿件讨论数域上向任意准分裂群的 Langlands 转移，并在每个位点指定完整局部参数。摘要表示，这一转移等价于关于分裂 E₈ 的两个存在性断言：一个涉及 L-群的嵌入，另一个涉及沿本原非正规扩张的基变换。作者声称，两者只需在全局泛型且处处缓增的尖点表示上检验；但摘要明确说明，这两个断言均未在此解决。",
+        "keyPoints": [
+          "稿件将数域上带完整局部参数的 Langlands 转移约化为分裂 E₈ 的两个存在性断言。",
+          "两个断言分别涉及 L-群嵌入和沿本原非正规扩张的基变换。",
+          "作者称只需在全局泛型、处处缓增的尖点表示上检验，且未解决这两个断言。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "1bbd406add107345",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXV. p进局部朗兰兹对应中的整系数表示包",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXV. Integral packets in the p-adic local Langlands correspondence",
+      "abstractEnglish": "We give a fully faithful derived transform of smooth p -power torsion representations of a marked inner form over a p -adic field. Over each completed residual profile, a coherent sheaf and its endomorphism order describe the integral packets. Torsion in the ordinary fibers of the sheaf controls the lifting of packet functionals. With the full Galois action we identify the quotient on which the locally analytic transform is fully faithful. With coefficients in a finite extension of ℚ p , the mixed correspondence realizes every map from an analytic image to the specialization of an integral image.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXV. p进局部朗兰兹对应中的整系数表示包",
+      "details": {
+        "overview": "稿件研究p进域上带标记内形式的光滑p幂挠表示的导出变换。作者声称，在每个完备剩余轮廓上，用凝聚层及其自同态序描述整性包，并称该层普通纤维中的挠控制包泛函的提升；借助完整伽罗瓦作用，作者识别出局部解析变换完全忠实的商。系数取ℚp的有限扩张时，混合对应实现从解析像到整性像特殊化的所有映射。结果尚待独立核验。",
+        "keyPoints": [
+          "稿件给出带标记内形式光滑p幂挠表示的完全忠实导出变换。",
+          "作者声称凝聚层及其自同态序描述整性包，普通纤维挠控制包泛函提升。",
+          "系数取ℚp有限扩张时，混合对应实现解析像到整性像特殊化的所有映射。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "cd75900fd3d41e1d",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXVI. 数域上的整系数 Hecke 作用与互反律",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXVI. Integral Hecke actions and reciprocity over number fields",
+      "abstractEnglish": "We describe the integral cochains of arithmetic quotients of GL n over a number field, with their Hecke operators and boundary maps, in terms of Galois parameters and local representations. For an absolutely irreducible balanced parameter modulo p , we determine the first Hecke eigenspace at any prescribed level. For this parameter every system of eigenvalues of commuting Hecke operators in higher degrees already occurs in that eigenspace. Conversely, from the cochains in any infinite set of ranks, with specified wild inertia operators at one place above p , we recover the absolute Galois group.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXVI. 数域上的整系数 Hecke 作用与互反律",
+      "details": {
+        "overview": "该稿件研究数域上 GL_n 算术商的整系数上链，结合 Hecke 算子与边界映射，用 Galois 参数和局部表示加以刻画。作者声称，对模 p 的绝对不可约平衡参数，可在任意指定层确定首个 Hecke 特征空间，且更高次数的交换 Hecke 算子特征值系统已出现在该空间中；反过来，由任意无限多个秩的上链及 p 上方某处的指定野惯性算子，可恢复绝对 Galois 群。结果尚待独立核验。",
+        "keyPoints": [
+          "稿件以 Galois 参数和局部表示描述 GL_n 算术商的整系数上链、Hecke 算子及边界映射。",
+          "作者声称对模 p 绝对不可约平衡参数，可在任意指定层确定首个 Hecke 特征空间。",
+          "作者声称由无限多个秩的上链和指定野惯性算子可恢复绝对 Galois 群。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a3713af3f50ac72d",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXVI.A. 例外群的重数权与向分裂 F₄ 的转移",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXVI.A. Multiplicity weights for exceptional groups and transfer to split F₄",
+      "abstractEnglish": "For regular root-integral elliptic Weil parameters of bounded image, we prove that the ordinary multiplicity weight in type F₄ is one. We obtain the same conclusion in types E₆, E₇, E₈ under explicit integral Hecke identities. We also give a transfer criterion for split F₄. For an irreducible automorphic subquotient and an admissible L -map with regular root-integral output at infinity, the criterion gives an automorphic subquotient over the original field realizing the prescribed parameters at every place. It requires a separate comparison of signed Euler ranks at the prime 2 only if the projected L -map has proper Zariski closure and a bounded elliptic ordinary parameter realizing the tuple has one of three specified Zariski closures.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXVI.A. 例外群的重数权与向分裂 F₄ 的转移",
+      "details": {
+        "overview": "该稿件研究例外型群中正则根整椭圆 Weil 参数的重数权问题。作者声称，对有界像的正则根整椭圆 Weil 参数，F₄ 型中的普通重数权为 1；在显式整 Hecke 恒等式条件下，E₆、E₇、E₈ 型也得到相同结论。稿件还给出分裂 F₄ 的转移判据：对不可约自守子商和无穷处输出正则根整的可容许 L-映射，可在原域上构造实现各处置定参数的自守子商，仅在特定 Zariski 闭包情形下需额外比较素数 2 处的带符号 Euler 秩。",
+        "keyPoints": [
+          "作者声称 F₄ 型正则根整椭圆 Weil 参数的有界像情形下普通重数权为 1。",
+          "在显式整 Hecke 恒等式条件下，E₆、E₇、E₈ 型得到相同重数权结论。",
+          "给出分裂 F₄ 转移判据，并说明仅在特定 Zariski 闭包情形下需比较素数 2 处的带符号 Euler 秩。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "1b915eaa9d985796",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXVII. 局部包与有序特征簇的维数",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXVII. Local packets and the dimensions of ordered eigenvarieties",
+      "abstractEnglish": "For GL n over a number field, we determine the action of the group at p on the lowest-degree Hecke eigenspace in completed cohomology attached to an absolutely irreducible p -adic Galois representation. We determine which ordered characters occur at finite slope and in which degrees. Using higher periods, we prove Hansen's dimension formula for every branch through a point with absolutely irreducible odd geometric Galois parameter.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXVII. 局部包与有序特征簇的维数",
+      "details": {
+        "overview": "稿件研究数域上GL_n的完备上同调，考察与绝对不可约p进伽罗瓦表示相关的、最低次数的Hecke特征空间，并确定p处群的作用。作者声称确定了有限斜率下哪些有序特征出现及其所在次数，并借助高阶周期证明：对具有绝对不可约奇几何伽罗瓦参数的点，经过该点的每个分支都满足Hansen维数公式。该结果涉及有序特征簇的局部结构与维数，但尚待独立核验。",
+        "keyPoints": [
+          "研究对象是数域上GL_n完备上同调中最低次数的Hecke特征空间及其p处群作用。",
+          "作者声称确定有限斜率下出现的有序特征及其次数。",
+          "利用高阶周期，作者声称对相关点经过的每个分支证明Hansen维数公式。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "441f4c72b8bc1c14",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXVIII. Shimura塔上的Hecke作用及其整系数上同调",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXVIII. Hecke actions on Shimura towers and their integral cohomology",
+      "abstractEnglish": "For every pure Shimura datum and every prime p , we compute compactly supported cochains modulo p by a pairing on a stack of Galois parameters. With small central levels fixed, we obtain the Galois and derived Hecke actions as neat level varies at a suitable finite set of primes. If a mod p Hecke system at the other primes occurs outside the middle degree or on integral torsion, some matching residual parameter normalizes a proper parabolic of the dual group. Using definite automorphic forms and rank-one comparisons, we recover the integral map forgetting compact supports. Over totally real fields, bounded ordinary parameters in E₇ sc (ℂ) with Zariski-dense image and principal infinitesimal character have weight one in the discrete multiplicity formula. On a Hilbert modular surface we exhibit an obstruction to lifting the derived endomorphism algebra to any bounded-below local realization with Galois support.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXVIII. Shimura塔上的Hecke作用及其整系数上同调",
+      "details": {
+        "overview": "该稿件研究纯Shimura数据与素数p下Shimura塔的模p紧支上链，通过在Galois参数栈上构造配对来计算这些上链。作者声称，在固定小中心层并让neat层在适当有限素数集上变化时，可得到Galois作用与导出Hecke作用；若模p Hecke系统出现在中间次数之外或整系数挠上，则存在匹配的剩余参数正规化对偶群的某个真抛物子群。稿件还利用定自守形式与秩一比较恢复遗忘紧支的整映射，并在全实域上讨论E₇^{sc}(ℂ)中有界普通参数，最后在Hilbert模曲面上给出导出自同态代数提升的障碍。",
+        "keyPoints": [
+          "对任意纯Shimura数据与素数p，在Galois参数栈上配对计算模p紧支上链。",
+          "固定小中心层后，随neat层变化得到Galois与导出Hecke作用。",
+          "在全实域上讨论E₇^{sc}(ℂ)有界普通参数，并在Hilbert模曲面上给出提升障碍。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "a6da0875b131537c",
+      "section": "papers",
+      "category": "数论与算术几何",
+      "title": "XXIX. 周期、特殊值与算术张量曲线的选择",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "XXIX. Periods, special values, and the choice of arithmetic tensor curve",
+      "abstractEnglish": "We compare the arithmetic obtained from different choices of tensor price. For any family of admissible prices there is one rational tensor comparison that preserves entire period matrices and Galois actions at every place on systems supplying asymptotically all independent mixed period coordinates in a chosen exhaustion. We give a growth criterion for agreement on every system. On a fixed curve we study what the expansions of L -functions at integers add to the field of periods. We prove that Euler's constant and log(2π) are algebraically independent over the field of all mixed periods of the curve. In particular, Euler's constant is not a period in the sense of Kontsevich and Zagier, as they conjectured. At finite primes we show how signed central values on individual rank-zero summands of abelian homology can force higher logarithmic coefficients of p -adic Artin L -functions.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "XXIX. 周期、特殊值与算术张量曲线的选择",
+      "details": {
+        "overview": "稿件比较不同张量价格选择所得的算术结构。作者声称，对任意容许价格族，存在一个有理张量比较，在所选穷尽中提供渐近全部独立混合周期坐标的系统上，于每个位置保持完整周期矩阵与伽罗瓦作用，并给出逐系统一致的增长率判据。在固定曲线上，作者研究整数处L函数展开对周期域的贡献，声称欧拉常数与log(2π)在该曲线全部混合周期域上代数独立，从而欧拉常数不是Kontsevich–Zagier意义下的周期；还讨论有限素数处阿贝尔同调秩零分量的带符号中心值如何迫使p进Artin L函数更高对数系数。",
+        "keyPoints": [
+          "作者声称存在有理张量比较，可在各位置保持周期矩阵与伽罗瓦作用。",
+          "给出增长率判据，用于判断各系统上的一致性。",
+          "声称欧拉常数与log(2π)在曲线混合周期域上代数独立，故欧拉常数非周期。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f729540dc82c3baf",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 I：真空中弱宇宙审查与强宇宙审查的失效",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse I: Failure of weak and strong cosmic censorship in vacuum",
+      "abstractEnglish": "We construct an open set of smooth vacuum data in four spacetime dimensions for which weak and strong cosmic censorship both fail. No black hole forms in the maximal Cauchy development. Light from arbitrarily large curvature reaches every direction at infinity before a finite last Bondi time in that direction. Almost every freely falling observer receives such signals and crosses a smooth part of the Cauchy horizon. The development admits a continuum of conformally inequivalent maximal smooth vacuum extensions. Along any one axis the observer's tidal readings agree to all orders at the crossing and distinguish every pair of extensions arbitrarily soon afterwards. Incoming gravitational waves can produce this collapse from an exactly flat early past.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 I：真空中弱宇宙审查与强宇宙审查的失效",
+      "details": {
+        "overview": "该稿件在四维时空中构造了一组开集的平滑真空初值数据，作者声称弱宇宙监督与强宇宙监督同时失效。其最大柯西发展中不形成黑洞；来自任意大曲率的光在有限末邦迪时间前到达无穷远各方向，几乎所有自由落体观察者都会接收到这类信号并穿过柯西视界的平滑部分。该发展还存在连续多个共形不等价的极大平滑真空延拓，且沿任一轴观察者的潮汐读数在穿越时各阶一致、随后很快区分不同延拓。作者还称入射引力波可从完全平坦的早期过去产生这种坍缩。",
+        "keyPoints": [
+          "作者构造开集平滑真空初值，声称弱、强宇宙监督同时失效且不形成黑洞。",
+          "任意大曲率光信号在有限末邦迪时间前到达无穷远各方向，多数自由落体观察者会穿越平滑柯西视界。",
+          "发展存在连续共形不等价极大平滑延拓，潮汐读数穿越时各阶一致、随后可区分。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "f1f2058d0f27cb04",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 II：引力辐射与零无穷远的终点",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse II: Gravitational radiation and the endpoints of null infinity",
+      "abstractEnglish": "We give a physical test for completeness of future null infinity, a central condition in weak cosmic censorship. In an optical neighborhood of a last cut, the limiting affine lengths of transverse light rays measure the remaining Bondi time up to normalization, even at a continuous conformal boundary. We prove stability of past causal geodesic completeness and of the exterior through a prescribed outgoing cut. Near a smooth regular past with a Schwarzschild end, we construct maximal smooth retarded vacuum spacetimes for an open set of incoming Schwartz news. They are unique for given news in a fixed Bondi frame. Compact pulses are dense and give an exactly flat early past.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 II：引力辐射与零无穷远的终点",
+      "details": {
+        "overview": "该稿件研究弱宇宙监督中的核心条件——未来零无穷远的完备性，并提出一种物理检验方法。作者声称，在最后截面的光学邻域中，横向光线的极限仿射长度可在归一化意义下度量剩余Bondi时间，即使共形边界连续也成立。稿件还证明过去因果测地完备性及指定出射截面外部的稳定性，并在带Schwarzschild端的正则过去附近，为开集入射Schwartz新闻构造极大光滑推迟真空时空，且固定Bondi标架下唯一。",
+        "keyPoints": [
+          "提出检验未来零无穷远完备性的物理判据，以横向光线极限仿射长度度量剩余Bondi时间。",
+          "证明过去因果测地完备性与指定出射截面外部的稳定性。",
+          "为开集入射Schwartz新闻构造极大光滑推迟真空时空，并称固定Bondi标架下唯一。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "fce68815e312cfb3",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 III：真空波与光的聚焦",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse III: Vacuum waves and the focusing of light",
+      "abstractEnglish": "We construct vacuum gravitational waves that focus light as a gas of massless particles would. Transverse displacements converge through caustics. Between caustics the missing null Ricci curvature reappears in the mean squared shear along each ray. In our discretely self-similar vacuum spacetimes a light ray encounters unbounded curvature in finite affine time. A beam along this ray collapses at two distinct rates without a conjugate point. Signals from arbitrarily late on the ray can reach every point of a second, regular similarity horizon. This focusing is a local ingredient of the counterexamples to cosmic censorship in [Paper I](preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf).",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 III：真空波与光的聚焦",
+      "details": {
+        "overview": "稿件构造了能像无质量粒子气体那样聚焦光线的真空引力波：横向位移经焦散会聚，焦散之间缺失的零Ricci曲率以沿每条光线的剪切均方形式重新出现。作者声称，在其离散自相似真空时空中，光线会在有限仿射时间内遇到无界曲率；沿该光线的光束以两种不同速率坍缩，却不出现共轭点。该聚焦被描述为论文I中宇宙监督反例的局部要素，结果尚待独立核验。",
+        "keyPoints": [
+          "构造真空引力波，使横向位移经焦散会聚，类似无质量粒子气体的聚焦。",
+          "焦散之间，缺失的零Ricci曲率以沿光线的剪切均方形式重新出现。",
+          "在离散自相似真空中，光线有限仿射时间内遇无界曲率，光束以两种速率坍缩且无共轭点。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "32cfe05bf6dfc8ed",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 IV：聚焦引力波对坍缩的稳定化",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse IV: Stabilization by focused gravitational waves",
+      "abstractEnglish": "We use focused gravitational waves to stabilize vacuum collapse, a step in constructing an open set of counterexamples to cosmic censorship. In the discretely self-similar spacetimes we construct, the linearized evolution in the collapsing region decays exponentially at fixed incoming profile and frame rates. The loss of one derivative is independent of the number of echoes. In the expanding region we can prescribe the quadratic return on any finite number of neutral modes. For each m ≥ 1 we thus obtain one interior with exactly 2 m nearby nonisometric exteriors periodic under the same echo, all attracting small perturbations at fixed inflow.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 IV：聚焦引力波对坍缩的稳定化",
+      "details": {
+        "overview": "该稿件研究如何用聚焦引力波稳定真空引力坍缩，作为构造宇宙监督猜想反例开集的一步。作者声称，在所构造的离散自相似时空中，坍缩区的线性化演化在固定入射剖面与帧率下指数衰减，且损失一个导数与回声次数无关；在膨胀区可对任意有限个中性模规定二次返回。由此对每个 m≥1 得到一个内部对应恰好 2m 个邻近非等距外部，且均吸引固定流入下的小扰动。结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称坍缩区线性化演化在固定入射剖面与帧率下指数衰减。",
+          "损失一个导数与回声次数无关，膨胀区可规定有限个中性模的二次返回。",
+          "每个 m≥1 得到一个内部对应 2m 个邻近非等距外部，均吸引小扰动。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "cdadd506437cc359",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 V：真空坍缩中的稳定吸引子与曲率增长",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse V: Stable attractors and curvature growth in vacuum collapse",
+      "abstractEnglish": "We construct stable attractors for vacuum collapse in four spacetime dimensions. Near the singularity the rescaled metric approaches the same discretely self-similar geometry for a whole open set of asymptotically flat data. Nonlinear wave interactions regenerate the incoming radiation. In each basin a family of freely falling observers measures a common oscillating curvature profile in remaining proper time. The profile and its blowup exponent are intrinsic to the spacetime. Across basins the exponents are dense in an interval above two. Weak cosmic censorship fails throughout each basin. In every direction, light from arbitrarily large curvature reaches future null infinity before a finite last Bondi time.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 V：真空坍缩中的稳定吸引子与曲率增长",
+      "details": {
+        "overview": "该稿件研究四维时空中的真空引力坍缩，声称对一大类渐近平坦初值构造了稳定吸引子：在奇点附近，重标度度规趋于同一离散自相似几何，非线性波相互作用会再生入射辐射。作者表示，同一吸引域内的自由落体观测者会测得共同的振荡曲率剖面，其爆破指数为时空内禀量；不同吸引域的指数在大于2的某区间内稠密。摘要还声称弱宇宙监督在各吸引域内失效，且来自任意大曲率的光可在有限最后Bondi时间前到达未来零无穷。上述结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称对开放集的渐近平坦初值构造了稳定吸引子，奇点附近重标度度规趋于同一离散自相似几何。",
+          "作者表示同一吸引域内自由落体观测者测得共同振荡曲率剖面，爆破指数为时空内禀量。",
+          "摘要声称弱宇宙监督在各吸引域内失效，且任意大曲率的光可在有限最后Bondi时间前到达未来零无穷。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "5abb789afe918b21",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "真空引力坍缩 VI：黑洞形成与真空奇点的隐匿",
+      "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf",
+      "date": "2026-12-30",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Vacuum gravitational collapse VI: Black hole formation and the concealment of vacuum singularities",
+      "abstractEnglish": "We construct an open set of smooth, asymptotically flat vacuum data in four dimensions for which a black hole forms and weak cosmic censorship fails. We vary a late gravitational wave, keeping the geometry near the singularity fixed. Between the thresholds for formation and concealment, the area of the event horizon grows without bound and future null infinity ends at finite Bondi time in every direction. At the second threshold null infinity is complete, yet light from arbitrarily large curvature still reaches the whole sky. Only beyond it is the Kretschmann scalar bounded in the visible region.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "真空引力坍缩 VI：黑洞形成与真空奇点的隐匿",
+      "details": {
+        "overview": "该稿件在四维渐近平坦真空条件下构造了一组光滑初值数据，作者声称其中会形成黑洞且弱宇宙监督失效。研究通过调节晚期引力波、保持奇点附近几何不变，考察黑洞形成与奇点隐匿之间的阈值区间：事件视界面积无界增长，未来零无穷在有限邦迪时间终止；在第二阈值处零无穷完整，但任意大曲率的光仍可到达全天区。作者据此认为只有越过该阈值，可见区域的克雷奇曼标量才有界。",
+        "keyPoints": [
+          "稿件构造四维渐近平坦真空初值数据，声称黑洞形成且弱宇宙监督失效。",
+          "调节晚期引力波并固定奇点附近几何，比较形成与隐匿阈值之间的行为。",
+          "阈值区间内视界面积无界增长，未来零无穷在有限邦迪时间终止。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d7e6c5d597464508",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "牛顿爆炸与超双曲逃逸的精确相体积阈值",
+      "url": "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+      "date": "2026-12-29",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Sharp phase-volume thresholds for Newtonian explosion and superhyperbolic escape",
+      "abstractEnglish": "For six or more gravitating bodies, noncollision singularities occur on a set of positive phase volume for every choice of positive masses, in the plane and in space. The diameter tends to infinity in finite time. This disproves Simon's conjecture of almost-everywhere global existence. Up to five bodies the conjecture holds. Complete motions with superlinear escape have positive volume starting at five bodies. With at most four, almost surely each body's mean velocity converges. We determine the joint support of lifetimes and growth rates at both ends, even at fixed energy and angular momentum. The construction carries positive flux through infinitely many encounters of a traveling binary. It uses two companion theorems and depends on four computer checks in the three-body proof.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "牛顿爆炸与超双曲逃逸的精确相体积阈值",
+      "details": {
+        "overview": "该稿件研究多体引力系统中非碰撞奇点与超线性逃逸的相体积阈值。作者声称，对六个及以上引力体，无论质量如何选择，在平面和空间中非碰撞奇点都占据正相体积，且直径在有限时间内趋于无穷，从而否定Simon的几乎处处全局存在猜想；五体及以下该猜想成立。稿件还声称五体起超线性逃逸的完整运动具有正体积，四体及以下平均速度几乎必然收敛，并给出寿命与增长率的联合支撑。相关结果尚待独立核验。",
+        "keyPoints": [
+          "作者声称六体及以上非碰撞奇点具有正相体积，直径在有限时间内趋于无穷。",
+          "摘要表示五体及以下Simon猜想成立，四体及以下平均速度几乎必然收敛。",
+          "构造通过移动双星的无限次相遇传递正通量，三体证明依赖四次计算机检查。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "85ba0fabcdfba662",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "牛顿三体问题中的辛逼近与散射",
+      "url": "https://github.com/openai/math/blob/main/preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+      "date": "2026-12-29",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Symplectic approximation and scattering in the Newtonian three-body problem",
+      "abstractEnglish": "Fix three positive masses and a negative energy. In the plane or in space, a common positive iterate of a regularized Newtonian return map approximates prescribed symplectic embeddings of finitely many disjoint balls with disjoint images, to any prescribed finite derivative order. The angular momentum can be arbitrarily small. For a finite list of elementary maps we can fix the angular momentum and section once and improve accuracy by passing to smaller scales. Orbits through this section match binary shapes at infinity. Compact returns distinguish changes in mass ratios and angular momentum. The proof is computer-assisted.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "牛顿三体问题中的辛逼近与散射",
+      "details": {
+        "overview": "稿件研究固定三个正质量与负能量下的牛顿三体问题，在平面或空间中考察正则化牛顿回归映射的某个共同正迭代。摘要表示，该迭代可在任意有限导数阶上逼近若干互不相交球体的指定辛嵌入，且角动量可任意小；对有限个初等映射，可固定角动量和截面，通过缩小尺度提高精度。作者还声称，穿过该截面的轨道在无穷远处匹配双星形状，紧致回归可区分质量比与角动量的变化。证明为计算机辅助，结果尚待独立核验。",
+        "keyPoints": [
+          "稿件声称正则化牛顿回归映射的共同正迭代可逼近指定辛嵌入，达到任意有限导数阶。",
+          "摘要表示角动量可任意小，并可在固定角动量与截面后通过缩小尺度提高精度。",
+          "作者声称轨道在无穷远处匹配双星形状，紧致回归可区分质量比和角动量变化。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "d4e883f2a676d2e5",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "牛顿N体问题中的潮汐观测与操控",
+      "url": "https://github.com/openai/math/blob/main/preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+      "date": "2026-12-29",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Tidal observation and steering in the Newtonian N-body problem",
+      "abstractEnglish": "Under separation and orientation hypotheses, a close Newtonian triple can recover the mass ratios and relative motions of distant bodies from their tide, up to rotation and similarity. The encounter can use these measurements to permute cells of a small section box. Both the error and the flux lost in the permutation on each regular joint level of energy and angular momentum can be smaller than any prescribed inverse power of the separation. We estimate the phase volume available for prescribing the binary orbit shape and the relative speed and longitude of escape. The results hold for arbitrary positive masses in the plane and in space.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "牛顿N体问题中的潮汐观测与操控",
+      "details": {
+        "overview": "稿件研究牛顿N体问题中一个紧密三体系统如何通过潮汐效应观测远处天体。摘要表示，在分离与取向假设下，该系统可从潮汐中恢复远处天体的质量比和相对运动，但只能确定到旋转与相似变换；随后可利用这些测量置换小截面盒中的单元。作者声称，在能量和角动量的每个正则联合能级上，置换误差与通量损失可小于分离度的任意给定负幂，并估计了用于规定双星轨道形状及逃逸相对速度与经度的相体积。结果适用于平面和空间中的任意正质量。",
+        "keyPoints": [
+          "紧密牛顿三体可借潮汐恢复远处天体的质量比与相对运动，但仅确定到旋转和相似变换。",
+          "作者声称，在能量与角动量的正则联合能级上，置换误差和通量损失可小于分离度的任意给定负幂。",
+          "摘要估计了规定双星轨道形状及逃逸相对速度与经度可用的相体积，并称结果适用于平面和空间中的任意正质量。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "09bb9af62d214847",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "牛顿引力中的通用计算与算法随机性",
+      "url": "https://github.com/openai/math/blob/main/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+      "date": "2026-12-29",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Universal computation and algorithmic randomness in Newtonian gravity",
+      "abstractEnglish": "For six equal Newtonian masses with standard Gaussian initial data, the probability of surviving to time one is a Chaitin halting probability. Decoding one position coordinate then gives the exact output law of a universal prefix-free machine, with no output on failure to survive. With positive probability the explosion time is Martin-Löf random given the launch. These results hold from six bodies on. For two to five bodies the decoded law is computable. Yet with five bodies, tests of one growth exponent have probabilities random relative to arbitrarily high finite iterates of the halting problem. We allow arbitrary positive masses in the plane and in space, with computation relative to the mass ratios.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "牛顿引力中的通用计算与算法随机性",
+      "details": {
+        "overview": "该稿件研究牛顿引力多体系统与算法随机性的联系。作者声称，对六个等质量牛顿质点采用标准高斯初始数据时，存活至时刻1的概率是Chaitin停机概率；解码一个位置坐标可得到通用前缀无关机器的精确输出律，未存活则无输出。作者还声称爆炸时间在给定发射条件下以正概率为Martin-Löf随机，且这些结果从六体起成立；二至五体时解码律可计算，但五体情形下某增长指数检验的概率相对于停机问题的任意高有限迭代是随机的。稿件允许平面和空间中任意正质量，计算相对于质量比进行。",
+        "keyPoints": [
+          "作者声称六体等质量牛顿系统存活至时刻1的概率是Chaitin停机概率。",
+          "解码一个位置坐标可得到通用前缀无关机器的输出律，未存活时无输出。",
+          "作者声称爆炸时间以正概率为Martin-Löf随机，且二至五体时解码律可计算。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
+      "interest": []
+    },
+    {
+      "id": "605136a490866947",
+      "section": "papers",
+      "category": "数学物理",
+      "title": "牛顿爆炸与半经典极限中的超线性逃逸",
+      "url": "https://github.com/openai/math/blob/main/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf",
+      "date": "2026-12-29",
+      "source": "OpenAI 数学仓库",
+      "recommended": false,
+      "titleEn": "Newtonian explosions and superlinear escape in the semiclassical limit",
+      "abstractEnglish": "For Newtonian ensembles with zero collision probability, the semiclassical mass at infinity in both position and momentum equals the probability of explosion by the observation time. With position divided by elapsed time, the minimum mass at joint infinity over all diverging time scales also counts complete orbits of superlinear growth. In both the plane and space, the positive-volume thresholds are six bodies for explosion and five for superlinear escape. For six equal masses, take pure product states with a standard Gaussian classical limit. At every fixed positive time the entanglement entropy across every particle bipartition diverges as ℏ → 0. Each bounded rational detector window has a computable limiting probability at time one. Choosing window sizes to recover survival to arbitrary accuracy is equivalent to solving the halting problem.",
+      "sourceRepository": "https://github.com/openai/math",
+      "license": "Apache-2.0",
+      "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+      "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+      "titleZh": "牛顿爆炸与半经典极限中的超线性逃逸",
+      "details": {
+        "overview": "该稿件研究零碰撞概率的牛顿多体系统在半经典极限下的行为。摘要表示，位置与动量同时趋于无穷的半经典质量等于观测时间前发生爆炸的概率；将位置除以经过时间后，联合无穷处的最小质量还能计入超线性增长的完整轨道。作者声称，在平面和空间中，爆炸的正体积阈值均为六体，超线性逃逸为五体。对六个等质量粒子，作者还讨论纯乘积态、纠缠熵发散及检测窗口概率的可计算性。",
+        "keyPoints": [
+          "摘要称，位置与动量联合无穷处的半经典质量等于观测时间前的爆炸概率。",
+          "作者声称，平面和空间中爆炸的正体积阈值为六体，超线性逃逸为五体。",
+          "六个等质量粒子的纯乘积态在固定正时间下，各粒子二分纠缠熵随ℏ→0发散。"
+        ],
+        "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+      },
       "interest": []
     }
   ]

@@ -1,0 +1,27 @@
+{
+  "id": "a4d7c1ba7c1e0927",
+  "section": "papers",
+  "category": "数论与算术几何",
+  "title": "VII. 大黎曼假设与广义拉马努金猜想",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+  "date": "2026-12-30",
+  "source": "OpenAI 数学仓库",
+  "recommended": false,
+  "titleEn": "VII. The grand Riemann hypothesis and the generalized Ramanujan conjecture",
+  "abstractEnglish": "For any number field F , any n ≥ 1 and any unitary cuspidal automorphic representation π of GL n (𝔸 F ), we prove that all zeros of its completed standard L -function lie on the critical line and that π is tempered at every place. In particular we prove Selberg's 1/4 eigenvalue conjecture for congruence subgroups. From the Hecke action we construct a coefficient V π on the arithmetic tensor curve. The order of each zero is the dimension of the corresponding space of harmonic one-forms with coefficients in V π ∨ .",
+  "sourceRepository": "https://github.com/openai/math",
+  "license": "Apache-2.0",
+  "status": "AI 产生的研究手稿，所称结果尚待独立核验。仓库收录不代表已同行评议。",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "titleZh": "VII. 大黎曼假设与广义拉马努金猜想",
+  "details": {
+    "overview": "该稿件声称，对任意数域F、任意n≥1以及GL_n(𝔸_F)的任意酉尖点自守表示π，其完备标准L函数的所有零点都位于临界线上，且π在每个位点都是tempered的；作者还声称由此证明了同余子群的Selberg 1/4特征值猜想。稿件进一步利用Hecke作用在算术张量曲线上构造系数V_π，并称每个零点的阶等于以V_π^∨为系数的调和1-形式空间的维数。上述结果尚待独立核验。",
+    "keyPoints": [
+      "作者声称证明完备标准L函数零点均在临界线上，且π处处tempered。",
+      "摘要表示由此推出同余子群的Selberg 1/4特征值猜想。",
+      "利用Hecke作用构造系数V_π，并将零点阶数与调和1-形式空间维数对应。"
+    ],
+    "editorialNote": "根据所链接原始材料整理，中文为辅助阅读，请以原文为准。"
+  },
+  "interest": []
+}
