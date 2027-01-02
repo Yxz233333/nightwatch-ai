@@ -1,0 +1,22 @@
+{
+  "id": "3f23920cf3d7db4c",
+  "section": "news",
+  "category": "工具动态",
+  "title": "Hugging Face 介绍 ARD 1.0 与 Banyan 数据发现服务",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "date": "2026-12-31",
+  "source": "Hugging Face 原作者博客",
+  "recommended": false,
+  "titleZh": "Hugging Face 介绍 ARD 1.0 与 Banyan 数据发现服务",
+  "summary": "ARD 1.0 和开放知识格式 OKF 为智能体查找数据提供统一方式。Banyan 使用两者建立可检索的目录。",
+  "details": {
+    "overview": "ARD 1.0 和开放知识格式 OKF 为智能体查找数据提供统一方式。Banyan 使用两者建立可检索的目录。",
+    "keyPoints": [
+      "目录覆盖世界银行、欧盟统计局等机构的超过 12.5 万个公开变量。",
+      "目录描述数据来源，智能体可从发布机构直接获取数据。文章未注明具体发布时间。"
+    ]
+  },
+  "status": "已发布",
+  "publicationTimeNote": "原始材料仅提供日期，具体发布时间未详。",
+  "interest": []
+}
